@@ -645,6 +645,8 @@
                 "tourism_portal",
                 "venue_official",
                 "culture_portal",
+                "travel_guide",
+                "encyclopedia",
                 "institutional_publication",
                 "open_map"
               ]
@@ -662,7 +664,8 @@
                 "embedded_page_json",
                 "browser_accessibility",
                 "overpass_json",
-                "osm_api_xml"
+                "osm_api_xml",
+                "osm_pbf_extract"
               ]
             },
             "fields": {

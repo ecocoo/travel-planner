@@ -179,5 +179,59 @@
     "name": "Рязанский музей путешественников г. Уфы",
     "url": "https://www.culture.ru/institutes/104391/ryazanskii-muzei-puteshestvennikov-g-ufy",
     "reason": "source_title_city_conflict"
+  },
+  {
+    "city_id": "dombay",
+    "name": "Маршруты Алибек, Аманауз и Домбай-Ульген",
+    "url": "https://tgpbz.ru/spisok-dokumentov-dlya-oznakomleniya/",
+    "reason": "Тебердинский нацпарк опубликовал приказ от 12 ноября 2026 года о закрытии маршрутов на зимний сезон."
+  },
+  {
+    "city_id": "kungur",
+    "name": "Кунгурская ледяная пещера",
+    "url": "https://travel.yandex.ru/journal/progulyatsya-po-kungurskoy-ledyanoy-peshchere/",
+    "reason": "Пещера закрыта для туристических посещений по состоянию на дату проверки. Срок открытия требует сверки."
+  },
+  {
+    "city_id": "ufa",
+    "name": "Памятник Салавату Юлаеву",
+    "url": "https://www.gsrb.ru/ru/press-center/news/214311/",
+    "reason": "Памятник демонтирован на время реставрации. Открытие запланировано на октябрь 2027 года."
+  },
+  {
+    "city_id": "sochi",
+    "name": "Смотровая башня на горе Большой Ахун",
+    "url": "https://elliteyachtssochi.ru/zhurnal/bashnya-ahun-zakryta-2026/",
+    "reason": "По опубликованной информации башня закрыта на реконструкцию. Подтверждение возобновления посещений требует сверки."
+  },
+  {
+    "city_id": "port-baikal",
+    "name": "Кругобайкальская железная дорога — пеший маршрут",
+    "url": "https://baikal-1.ru/marshruty-vremenno-zakryty/",
+    "reason": "Парк вводил ограничения на пеший маршрут. Станция Байкал и информация о поездке на поезде добавлены отдельно."
+  },
+  {
+    "city_id": "listvyanka",
+    "name": "Большая Байкальская тропа: Листвянка — Большое Голоустное",
+    "url": "https://baikal-1.ru/medvedi-v-natsionalnom-parke-poseshhenie-eshhyo-dvuh-marshrutov-priostanovleno/",
+    "reason": "Парк объявлял о приостановке посещения. Актуальное возобновление пешего маршрута требует подтверждения."
+  },
+  {
+    "city_id": "peschanaya-bay",
+    "name": "Пеший маршрут через Бакланий Камень до Бугульдейки",
+    "url": "https://baikal-1.ru/medvedi-v-natsionalnom-parke-poseshhenie-eshhyo-dvuh-marshrutov-priostanovleno/",
+    "reason": "Дирекция объявляла о закрытии пешего маршрута. У бухт сохранены отдельные карточки с условиями доступа."
+  },
+  {
+    "city_id": "ust-barguzin",
+    "name": "Бухта Змеиная — самостоятельная пешая тропа",
+    "url": "https://1baikal.ru/novosti/zabaykalskiy-natspark-zakryli-dlya-samostoyatelnykh-turistov-iz-za-medvedey",
+    "reason": "Введены временные ограничения на самостоятельные экскурсии. Проверка возобновления самостоятельного доступа остаётся открытой."
+  },
+  {
+    "city_id": "verkhnyaya-pyshma",
+    "name": "Выставочный центр «Буран»",
+    "url": "https://mkugmk.ru/",
+    "reason": "Музей сообщил о временном закрытии экспозиции с 21 сентября."
   }
 ]

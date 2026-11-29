@@ -142,16 +142,19 @@ def template_factory(postgres_database: Engine, imported_templates: list[dict]):
 
 @pytest.mark.integration
 @pytest.mark.usefixtures("imported_templates")
-def test_public_template_list_filters_and_pagination(api_client: httpx.Client) -> None:
+def test_public_template_list_filters_and_pagination(
+    api_client: httpx.Client, imported_templates: list[dict]
+) -> None:
+    expected_total = len(imported_templates)
     response = api_client.get("/api/v1/route-templates", params={"limit": 200})
     assert response.status_code == 200, response.text
     result = response.json()
-    assert result["total"] == 48
-    assert len(result["items"]) == 48
+    assert result["total"] == expected_total
+    assert len(result["items"]) == min(expected_total, 200)
     assert all(t["status"] == "draft" and not t["route_ready"] for t in result["items"])
     first = api_client.get("/api/v1/route-templates?limit=2").json()
     second = api_client.get("/api/v1/route-templates?limit=2&offset=2").json()
-    assert first["total"] == second["total"] == 48
+    assert first["total"] == second["total"] == expected_total
     assert [t["id"] for t in first["items"] + second["items"]] == [
         t["id"] for t in result["items"][:4]
     ]
