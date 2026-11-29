@@ -8251,5 +8251,4380 @@
     "items_reviewed": true,
     "method": "direct_html",
     "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saratov",
+    "city_name": "Саратов",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "d812dba58e70eae0de0867c46e1851eb9c6077874747e3ef18f4f929eb1767dd"
+  },
+  {
+    "city_id": "tyumen",
+    "city_name": "Тюмень",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "1174cdb863e0eba756fc3abfaef272043eab00319ec129f8b3e4a2bfc1a6bd10"
+  },
+  {
+    "city_id": "tolyatti",
+    "city_name": "Тольятти",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D0%BE%D0%BB%D1%8C%D1%8F%D1%82%D1%82%D0%B8",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "a1b0fa9b8c84d247d1e6fe5957e35d06332f41147e4b6c8eb64b3d7d1fbfbf48"
+  },
+  {
+    "city_id": "makhachkala",
+    "city_name": "Махачкала",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9C%D0%B0%D1%85%D0%B0%D1%87%D0%BA%D0%B0%D0%BB%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "a77aa2b69e460a21de3251b4e9ae2cafd626df45ba0c0e2fa89772b090523a2d"
+  },
+  {
+    "city_id": "barnaul",
+    "city_name": "Барнаул",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%91%D0%B0%D1%80%D0%BD%D0%B0%D1%83%D0%BB",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "9adcfff8ced6b51f8461c6f43b2e9e6fd22badf203b30dd9cf78aa93b3a2d949"
+  },
+  {
+    "city_id": "izhevsk",
+    "city_name": "Ижевск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%98%D0%B6%D0%B5%D0%B2%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "58bcddd4599200d5bd835f8c67c2ba74229d50661f70d6f47be94cc5a1250774"
+  },
+  {
+    "city_id": "khabarovsk",
+    "city_name": "Хабаровск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f5205797e03942d7f7e534d661e05156463679742dc67d878a3970b6a07ff119"
+  },
+  {
+    "city_id": "ulyanovsk",
+    "city_name": "Ульяновск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A3%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f7705d661eff3d25cfa3658c7dcd0e1be3c416a45df55df09da0d1baa0871e10"
+  },
+  {
+    "city_id": "irkutsk",
+    "city_name": "Иркутск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "130ed27027e5d87639cdd8a045ec14e7915e412ff82e996ec756afebbf841b34"
+  },
+  {
+    "city_id": "vladivostok",
+    "city_name": "Владивосток",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "265c88a986a884a5ac6918b1d5103c870111e3f0b597d6d7249bac0ea1c453f4"
+  },
+  {
+    "city_id": "yaroslavl",
+    "city_name": "Ярославль",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BB%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "8b3b8a87bdf0ff64f166bfddc944a65c161b9a7a9e4c6835b9f550cc9c4863be"
+  },
+  {
+    "city_id": "stavropol",
+    "city_name": "Ставрополь",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D1%82%D0%B0%D0%B2%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "7afa3f7d0e5786138f5ce8c327180d7486ab41616a008e5927bc00733ff014c7"
+  },
+  {
+    "city_id": "naberezhnye-chelny",
+    "city_name": "Набережные Челны",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9D%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5_%D0%A7%D0%B5%D0%BB%D0%BD%D1%8B",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "b34b67ff5a6e7830fc371ed976c64cb2947f035bbcd5de7e981be7001c8cde5d"
+  },
+  {
+    "city_id": "tomsk",
+    "city_name": "Томск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D0%BE%D0%BC%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "ae9643f543ec8f6fc166721f27096f236b85044ec9883682c8e9ed48ba128e32"
+  },
+  {
+    "city_id": "balashikha",
+    "city_name": "Балашиха",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%91%D0%B0%D0%BB%D0%B0%D1%88%D0%B8%D1%85%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "8ba4de6836df585e28e7f655a8616c7d01474082f3a35e96a46d3a19a14e3163"
+  },
+  {
+    "city_id": "kemerovo",
+    "city_name": "Кемерово",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%B5%D0%BC%D0%B5%D1%80%D0%BE%D0%B2%D0%BE",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "8194767bec35bab9d411c6d507d98c13e9c26c2e789627d4a6925825aaad0e88"
+  },
+  {
+    "city_id": "orenburg",
+    "city_name": "Оренбург",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9E%D1%80%D0%B5%D0%BD%D0%B1%D1%83%D1%80%D0%B3",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "873032ee7c5880e93ce9ba6e9d67033d72663980c71831d7370f79c0cb536e89"
+  },
+  {
+    "city_id": "novokuznetsk",
+    "city_name": "Новокузнецк",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D0%BA%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "a0607b9b1f0c725f60101e43a696d8c1a143c59aff4781cb3577f833e61d87e5"
+  },
+  {
+    "city_id": "ryazan",
+    "city_name": "Рязань",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "fad42265d0196a9a740adba8a1088027c94b22465ee00ee038a2538413adf2d6"
+  },
+  {
+    "city_id": "sochi",
+    "city_name": "Сочи",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%BE%D1%87%D0%B8",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "6bfc12efa0b1a51512d5c234d430a7d3141a35e0cc2bd208f4a699c551ec77e3"
+  },
+  {
+    "city_id": "kaliningrad",
+    "city_name": "Калининград",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "29df5e31b5e3fd6d86c84923d074b5c7caf2cd420064cd037769ad456e1ba7c4"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "e0db4e24856f0174f653164f0d9f0624ef585a27cd0ac3cf82ade9ec2cc21327"
+  },
+  {
+    "city_id": "cheboksary",
+    "city_name": "Чебоксары",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A7%D0%B5%D0%B1%D0%BE%D0%BA%D1%81%D0%B0%D1%80%D1%8B",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "08517910387c1d557015802ca634f165ba8a8c7b45220ca2d83d5ebfb2b5aca1"
+  },
+  {
+    "city_id": "penza",
+    "city_name": "Пенза",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9F%D0%B5%D0%BD%D0%B7%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "98d4f271ca219a026dd5ed62d76368a4c92a7cade8a68e27f98939674d1efe76"
+  },
+  {
+    "city_id": "lipetsk",
+    "city_name": "Липецк",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9B%D0%B8%D0%BF%D0%B5%D1%86%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "64a5ffab87e4079cf48608d1990ea7bfc2be9dc66350b5be2fab5e5d749a7c96"
+  },
+  {
+    "city_id": "kirov",
+    "city_name": "Киров",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%B8%D1%80%D0%BE%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "a959f4ebfb87b0ec4ec43c5acf13e9359fe94188d514339bd0847aaff03e9e5a"
+  },
+  {
+    "city_id": "astrakhan",
+    "city_name": "Астрахань",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "50805db5768b25292e859c4197a51ecaae76217cb8fb65344c7b406a358c2e45"
+  },
+  {
+    "city_id": "tula",
+    "city_name": "Тула",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D1%83%D0%BB%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "4351d3bcaedbbe74bb118cc08c8797a4d856ceffd831d11365ae928a73a888cc"
+  },
+  {
+    "city_id": "kursk",
+    "city_name": "Курск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "37a820b6a2b2fa71ad7468d5bebe72ea359fa23f4a605d73cc0c48e577231cdb"
+  },
+  {
+    "city_id": "surgut",
+    "city_name": "Сургут",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D1%83%D1%80%D0%B3%D1%83%D1%82",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "1d8698c6299e897ec93dafe5b1693a2607a309d4f8e6e5eeddfdf484e1c8d5ed"
+  },
+  {
+    "city_id": "tver",
+    "city_name": "Тверь",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D0%B2%D0%B5%D1%80%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "ea73ce98c68cfedde3a12783088cd41df56b632da7bfb014e2dd167694af460f"
+  },
+  {
+    "city_id": "magnitogorsk",
+    "city_name": "Магнитогорск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9C%D0%B0%D0%B3%D0%BD%D0%B8%D1%82%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "94f8e3087359d20fbdb1e80a41baf70c92fc8667f4406273723db0f90d255486"
+  },
+  {
+    "city_id": "bryansk",
+    "city_name": "Брянск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%91%D1%80%D1%8F%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f2c0aa6b95ce4e20f97d6dfc1d6a3b41fa6eddf46e9166c28c1c414d973c6613"
+  },
+  {
+    "city_id": "ivanovo",
+    "city_name": "Иваново",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "89e87204fce617a79a8ef0d366c3fd07ffe6e6924810b3867c7490d958257a46"
+  },
+  {
+    "city_id": "yakutsk",
+    "city_name": "Якутск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "83878a05b170b54e04502069437a542b63beab6104f9fa4ccabfe9cc369544f5"
+  },
+  {
+    "city_id": "vladimir",
+    "city_name": "Владимир",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "b0b84c8fb3ef7499ebfe9c4fb397a2165bbec5e3abaee3d47cb8260e94d19292"
+  },
+  {
+    "city_id": "belgorod",
+    "city_name": "Белгород",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "338c5297789812dd8341445491dc2191e25be9260e202492098a4e7643b56e4c"
+  },
+  {
+    "city_id": "nizhny-tagil",
+    "city_name": "Нижний Тагил",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%A2%D0%B0%D0%B3%D0%B8%D0%BB",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "18b105d2f0c6fcf1aeda27944876ea5d331f83ee2bd0dffe7140cd4c56067eab"
+  },
+  {
+    "city_id": "kaluga",
+    "city_name": "Калуга",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%B0%D0%BB%D1%83%D0%B3%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "325aac6234b72a9533a47734221b9c87dd4f3b809cddf71c22d681c03469ea48"
+  },
+  {
+    "city_id": "smolensk",
+    "city_name": "Смоленск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%BC%D0%BE%D0%BB%D0%B5%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "4aef3388ab0cda896d4fdb2eda2ab48863e758f94ca0591bbe03189e16b799ed"
+  },
+  {
+    "city_id": "chita",
+    "city_name": "Чита",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A7%D0%B8%D1%82%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "716134021c88af79a321371ac739a08ba1db55feaae33c109344e4d364a5e2fe"
+  },
+  {
+    "city_id": "arkhangelsk",
+    "city_name": "Архангельск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "cdbf5b9b72f3520636c5d6b214f085b865f1dcea6ddc905002b529c5f12863fb"
+  },
+  {
+    "city_id": "vologda",
+    "city_name": "Вологда",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%BE%D0%BB%D0%BE%D0%B3%D0%B4%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "6c48fd8c4f8bc9953079bc33aef42082556803fa82b5300afde201beeca97937"
+  },
+  {
+    "city_id": "murmansk",
+    "city_name": "Мурманск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9C%D1%83%D1%80%D0%BC%D0%B0%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "c0bba3694e1dacea6b5d17e97b62e539b2aee9a36d1b449b4c34965fc4235485"
+  },
+  {
+    "city_id": "petrozavodsk",
+    "city_name": "Петрозаводск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "b2277c1fd12eec7855090671e84c511fc85de6e94dfde73cd55107d4dd78b104"
+  },
+  {
+    "city_id": "ulan-ude",
+    "city_name": "Улан-Удэ",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A3%D0%BB%D0%B0%D0%BD-%D0%A3%D0%B4%D1%8D",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "89dcf7b4d8cbd9561a128577dc50ded858f8f598c797789a404d9acfa6e4d793"
+  },
+  {
+    "city_id": "grozny",
+    "city_name": "Грозный",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%93%D1%80%D0%BE%D0%B7%D0%BD%D1%8B%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "4d0ef23f26e94fa92ab5970248523b3c5d6d7814a542e094810e8b55b42237b6"
+  },
+  {
+    "city_id": "vladikavkaz",
+    "city_name": "Владикавказ",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BA%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "7ca78e5a516fb44c74ef0fd499786200764453b948aab7bbe5e02eccb41c36a7"
+  },
+  {
+    "city_id": "novorossiysk",
+    "city_name": "Новороссийск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "97536828043ca201e63a645faec5946a9a6a3d6bf2673f275dc789d13d35a50c"
+  },
+  {
+    "city_id": "yoshkar-ola",
+    "city_name": "Йошкар-Ола",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%99%D0%BE%D1%88%D0%BA%D0%B0%D1%80-%D0%9E%D0%BB%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "dbd97c03b9bcc2dfb8ace4230c0257d344151719943d535d8f1b74d30e5eeb21"
+  },
+  {
+    "city_id": "saransk",
+    "city_name": "Саранск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "2e624badaf722192ad1416240a055600e791c5f57272f300599bd3377ba8f4e6"
+  },
+  {
+    "city_id": "kostroma",
+    "city_name": "Кострома",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f20d951d5aa658b15fa0c9ec5c41dd188a61d882f5b7c47642e6ba28707e280f"
+  },
+  {
+    "city_id": "pskov",
+    "city_name": "Псков",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9F%D1%81%D0%BA%D0%BE%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "278396b6380622c25f6adfe7b13fa689cd95fef0ce924b3f41177d5fbe70bd1a"
+  },
+  {
+    "city_id": "veliky-novgorod",
+    "city_name": "Великий Новгород",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "396d1f719d5a2f23f2571b25fcae4f69b2f7cde4ca67e2f82d03794c9d603476"
+  },
+  {
+    "city_id": "podolsk",
+    "city_name": "Подольск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "67b434ade85b768f576c9c9b62d4e6ef3df14ed626507c083dbdd223de0cd6c0"
+  },
+  {
+    "city_id": "volzhsky",
+    "city_name": "Волжский",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%BE%D0%BB%D0%B6%D1%81%D0%BA%D0%B8%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "4542e0dd1cfdb1bd2c6edec9bcbe330ffd357147ca2ce4feaceb568e72443735"
+  },
+  {
+    "city_id": "kurgan",
+    "city_name": "Курган",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D1%83%D1%80%D0%B3%D0%B0%D0%BD",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "fa6e24fa3694f64261d39312ceb71d034a720aac1981ba58bb0e564d7e78a52c"
+  },
+  {
+    "city_id": "cherepovets",
+    "city_name": "Череповец",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A7%D0%B5%D1%80%D0%B5%D0%BF%D0%BE%D0%B2%D0%B5%D1%86",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f8c9b2e883c7f67fc785973cadd91f427d3714b0703c57ec97837ef9f4d8a59e"
+  },
+  {
+    "city_id": "nizhnevartovsk",
+    "city_name": "Нижневартовск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9D%D0%B8%D0%B6%D0%BD%D0%B5%D0%B2%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "36b43de66063c1373a82317be8a95e1e94665dc5f3d13bef66ab7fe1312e0a23"
+  },
+  {
+    "city_id": "oryol",
+    "city_name": "Орёл",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9E%D1%80%D1%91%D0%BB",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "bcb7260368e99592a531f13c9c6d78452325dde954e74498b630c9f2270df84a"
+  },
+  {
+    "city_id": "sterlitamak",
+    "city_name": "Стерлитамак",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D1%82%D0%B5%D1%80%D0%BB%D0%B8%D1%82%D0%B0%D0%BC%D0%B0%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "39d1c0699cc23627583aa5965e6f8957fc2c6ebbeffded234caf7e251f89fb29"
+  },
+  {
+    "city_id": "mytishchi",
+    "city_name": "Мытищи",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9C%D1%8B%D1%82%D0%B8%D1%89%D0%B8",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "566fafa2e09eb562149c73a43100bc566a7a569286afc638279f866bb74325f0"
+  },
+  {
+    "city_id": "khimki",
+    "city_name": "Химки",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A5%D0%B8%D0%BC%D0%BA%D0%B8",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "d6b4515ff3a7d7466e1986b707e5c0d76e81d433d7d767e338691f93f3eb4c18"
+  },
+  {
+    "city_id": "tambov",
+    "city_name": "Тамбов",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D0%B0%D0%BC%D0%B1%D0%BE%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "2374c4a6cfee7782e3f837f52d5c823862260e8164826d08705a3f9c13f61fc3"
+  },
+  {
+    "city_id": "nalchik",
+    "city_name": "Нальчик",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9D%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "a0ac92f626e1ae13b2fd1da0d680bd4161fa323a259551a13cabfa758ae0ce44"
+  },
+  {
+    "city_id": "taganrog",
+    "city_name": "Таганрог",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D1%80%D0%BE%D0%B3",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "60424b7b0c989db0843fac6deba8cc26f9cc9bb192cd2a4d4642b6904c557d1b"
+  },
+  {
+    "city_id": "blagoveshchensk",
+    "city_name": "Благовещенск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "4969e28330fca858715d996adc18e24659157f0167aae78a74e6fdad8a4e30af"
+  },
+  {
+    "city_id": "lyubertsy",
+    "city_name": "Люберцы",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9B%D1%8E%D0%B1%D0%B5%D1%80%D1%86%D1%8B",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "6624482bb3961bcfa29b6e7b5be4e5fa0470552ee2d989b68c4f83bd2b7f7706"
+  },
+  {
+    "city_id": "komsomolsk-na-amure",
+    "city_name": "Комсомольск-на-Амуре",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA-%D0%BD%D0%B0-%D0%90%D0%BC%D1%83%D1%80%D0%B5",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "0b36778f1fb9bd2918933a0b667830b9cd0190b819c1fe1d6bd83f2dfa5c02db"
+  },
+  {
+    "city_id": "korolyov",
+    "city_name": "Королёв",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%91%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "44245375c56029825adc839243dd2d5a1ab9de5894a75dc4cad29de2fa86097c"
+  },
+  {
+    "city_id": "engels",
+    "city_name": "Энгельс",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%AD%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "e90380cbc7db044d75c3f3873f28aeee3f5656ce1a21bc22b29ff4e65d99cd52"
+  },
+  {
+    "city_id": "bratsk",
+    "city_name": "Братск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%91%D1%80%D0%B0%D1%82%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "8cf16ecda126b715cd02eb73406011ebb566f91adda3bce66af6ca5756a459d1"
+  },
+  {
+    "city_id": "shakhty",
+    "city_name": "Шахты",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A8%D0%B0%D1%85%D1%82%D1%8B",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "4fe36d913a0fdd3ed6f6ae0e7f47e2686984d2e303ef63945ad823463363a8b5"
+  },
+  {
+    "city_id": "syktyvkar",
+    "city_name": "Сыктывкар",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D1%8B%D0%BA%D1%82%D1%8B%D0%B2%D0%BA%D0%B0%D1%80",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f3992eadd7021cda57979858dca846dcc14ff6ea38283e7b68e77befbb918e25"
+  },
+  {
+    "city_id": "angarsk",
+    "city_name": "Ангарск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%90%D0%BD%D0%B3%D0%B0%D1%80%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "db8be240d51fd6684d5d964740a1f37c6b2e33cb3768ed1a0d61f973c049ba7e"
+  },
+  {
+    "city_id": "stary-oskol",
+    "city_name": "Старый Оскол",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9_%D0%9E%D1%81%D0%BA%D0%BE%D0%BB",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "59c1f08c8f269a8090d86e9eb364ae6f5f50f14627204d42d9e54cebfb7c5c86"
+  },
+  {
+    "city_id": "dzerzhinsk",
+    "city_name": "Дзержинск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "c79874c4332b7585350ed4fe3b635963e3c116bf8d7aa5b848bf0b0aa1572d11"
+  },
+  {
+    "city_id": "krasnogorsk",
+    "city_name": "Красногорск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "6eda20b7b8f9073a6ea862fca00cc3b78d6b16099ef64b98d33c59cb9a515154"
+  },
+  {
+    "city_id": "odintsovo",
+    "city_name": "Одинцово",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2%D0%BE",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f6a37a726e41c520ce24d7d0ea9a75e4bd35bc78de58838a590fafaf209a3793"
+  },
+  {
+    "city_id": "abakan",
+    "city_name": "Абакан",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%90%D0%B1%D0%B0%D0%BA%D0%B0%D0%BD",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "e2d21c5766a0120df91843435602a223722ed3eec04cf10f0a8cba8ce7bc9127"
+  },
+  {
+    "city_id": "yuzhno-sakhalinsk",
+    "city_name": "Южно-Сахалинск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%AE%D0%B6%D0%BD%D0%BE-%D0%A1%D0%B0%D1%85%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "0e40228c0a9e276615e5ee011d8ebf01531f48083d9bb1fd4c71687e56650b1d"
+  },
+  {
+    "city_id": "biysk",
+    "city_name": "Бийск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%91%D0%B8%D0%B9%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "8a03918d335911f11d64a045b56c994555a0d7d4b77aa4d471bae845395dd155"
+  },
+  {
+    "city_id": "rybinsk",
+    "city_name": "Рыбинск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "ee3d60f695573606393fb96a48ff5eea1dad965ed946d004967b51de82cd113b"
+  },
+  {
+    "city_id": "petropavlovsk-kamchatsky",
+    "city_name": "Петропавловск-Камчатский",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA-%D0%9A%D0%B0%D0%BC%D1%87%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "d13e94a52d8274ba8d2a0bf6101344212017126fe25744ec4f7d3f44fd735d4b"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D1%81%D0%BA-%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "3f82723da33e2ca9c5d37d2f1436fb4756eff7cba547f567fc59e19969ef7e36"
+  },
+  {
+    "city_id": "miass",
+    "city_name": "Миасс",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9C%D0%B8%D0%B0%D1%81%D1%81",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "50c119d133528d0ffd5135fd593e1654fbc9d9956eeeabe38acdc2008d686aae"
+  },
+  {
+    "city_id": "zlatoust",
+    "city_name": "Златоуст",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D1%83%D1%81%D1%82",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "d3b4e9039f77b4a7cd202237f3af32d0414c37edffae8408d9289d0a3b2b7786"
+  },
+  {
+    "city_id": "pyatigorsk",
+    "city_name": "Пятигорск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9F%D1%8F%D1%82%D0%B8%D0%B3%D0%BE%D1%80%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "95c21429b67ebe76deaa3cd65a715afc54603e866e16d0bd6220a28ee8953ab7"
+  },
+  {
+    "city_id": "kislovodsk",
+    "city_name": "Кисловодск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%B8%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "95111eac8001d55b15435d0b29bf996e5353561df59eb362de98a4cdd10d02f3"
+  },
+  {
+    "city_id": "derbent",
+    "city_name": "Дербент",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%94%D0%B5%D1%80%D0%B1%D0%B5%D0%BD%D1%82",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f6662dbaf83173fd4abd49e64a3affc8c07ae00f0062da90ce0fbb42b33dbbed"
+  },
+  {
+    "city_id": "kolomna",
+    "city_name": "Коломна",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BC%D0%BD%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "018da4468488fa87103a9451d510d94196b9faf6d9203c142e23c71c35b68e30"
+  },
+  {
+    "city_id": "sergiev-posad",
+    "city_name": "Сергиев Посад",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B5%D0%B2_%D0%9F%D0%BE%D1%81%D0%B0%D0%B4",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "4c107eedd4c7823abc7c971cd31538dcb9fed0b94b0c26adb4b32dc60bb9ac9b"
+  },
+  {
+    "city_id": "suzdal",
+    "city_name": "Суздаль",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D1%83%D0%B7%D0%B4%D0%B0%D0%BB%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "3ec17a9ee7f10bf0b2103f98a16b6f7f12e1bbdb8a9371f738fd244140dff1e5"
+  },
+  {
+    "city_id": "vyborg",
+    "city_name": "Выборг",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "e98e22959ddbf43ab43eb595d481d311c813160ef9247f85069632702ea197ca"
+  },
+  {
+    "city_id": "sortavala",
+    "city_name": "Сортавала",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%BE%D1%80%D1%82%D0%B0%D0%B2%D0%B0%D0%BB%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "110e0a65cc4f60d7df8545f011fd864b433c9dc0eb743e52a81327b56687d4b5"
+  },
+  {
+    "city_id": "torzhok",
+    "city_name": "Торжок",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D0%BE%D1%80%D0%B6%D0%BE%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "2812851b362c72428d469945c567f850985c50a63941af33954adb85c5f76e9f"
+  },
+  {
+    "city_id": "murom",
+    "city_name": "Муром",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9C%D1%83%D1%80%D0%BE%D0%BC",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "a287db88f8da01fc9d3c0a1919a53e513b9f36acb045d2a1812a3ff3ad1b7c6e"
+  },
+  {
+    "city_id": "uglich",
+    "city_name": "Углич",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A3%D0%B3%D0%BB%D0%B8%D1%87",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "0327bf0e3fb1734e13b272a4dd5f341eb079f6a7d8357ce223194239f953c009"
+  },
+  {
+    "city_id": "rostov-veliky",
+    "city_name": "Ростов",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "3efdae594537abec4dff8b8e9e4793017bfd639be80bcf0320479efb54fa91f7"
+  },
+  {
+    "city_id": "pereslavl-zalessky",
+    "city_name": "Переславль-Залесский",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%BB%D0%B0%D0%B2%D0%BB%D1%8C-%D0%97%D0%B0%D0%BB%D0%B5%D1%81%D1%81%D0%BA%D0%B8%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "9e79a80fe71913215aa77941f33b1fdae2cec4103b2a0f3438fb28cf69e52954"
+  },
+  {
+    "city_id": "gelendzhik",
+    "city_name": "Геленджик",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%93%D0%B5%D0%BB%D0%B5%D0%BD%D0%B4%D0%B6%D0%B8%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "40d5a46c914e3e11df6ebb7d74f26c8b827763a1e337845bcbfb6062edbe48ff"
+  },
+  {
+    "city_id": "anapa",
+    "city_name": "Анапа",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%90%D0%BD%D0%B0%D0%BF%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "16f5aa1ada32575f293b4baa2f126d1800dc668b6fdbf2906e103aa2bd15ba60"
+  },
+  {
+    "city_id": "gorno-altaysk",
+    "city_name": "Горно-Алтайск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%93%D0%BE%D1%80%D0%BD%D0%BE-%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "be74807c707e2bba51e3783deb34dcce2be144edf13faeb2027adcf51f320603"
+  },
+  {
+    "city_id": "izborsk",
+    "city_name": "Изборск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%98%D0%B7%D0%B1%D0%BE%D1%80%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "71cf3e6f0041e49cd82cffba03b7b03e03893b47c2fce78018f9e71eb22d2dc4"
+  },
+  {
+    "city_id": "sviyazhsk",
+    "city_name": "Свияжск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%B2%D0%B8%D1%8F%D0%B6%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "fb4963cff283c55fe78449f75a4fbdb0654b1c17528d8b5b0ccac7be0ee54db2"
+  },
+  {
+    "city_id": "listvyanka",
+    "city_name": "Листвянка",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9B%D0%B8%D1%81%D1%82%D0%B2%D1%8F%D0%BD%D0%BA%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "be3fc9c85a3d3fabec735304ee8900e43890ca50a93c4cd02e17244a5711ef1a"
+  },
+  {
+    "city_id": "ruskeala",
+    "city_name": "Рускеала",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A0%D1%83%D1%81%D0%BA%D0%B5%D0%B0%D0%BB%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "0efd9251a05f0a570fa67ec9a32432849611b065e47b808ae58c7139dd6e145b"
+  },
+  {
+    "city_id": "dombay",
+    "city_name": "Домбай",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%94%D0%BE%D0%BC%D0%B1%D0%B0%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "b62b245d0935e4f9d45200203f6d1f5e470a0b6ec23ea532e32e454295f85aee"
+  },
+  {
+    "city_id": "arkhyz",
+    "city_name": "Архыз",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%90%D1%80%D1%85%D1%8B%D0%B7",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "0dbf6595051f7695cd55506d91a339d34cca5eb716122212a48e5c3a133ebb58"
+  },
+  {
+    "city_id": "teriberka",
+    "city_name": "Териберка",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D0%B5%D1%80%D0%B8%D0%B1%D0%B5%D1%80%D0%BA%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "b41db1286c60cc7db54d20b0c8108f1ba334448db9cd35f92148d88d993f7393"
+  },
+  {
+    "city_id": "arshan",
+    "city_name": "Аршан",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%90%D1%80%D1%88%D0%B0%D0%BD",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "8d0f06ab2fd2c797e818f3fbfb3b58b8c6ed5ff11f4b04b00f9d0c0295a4f81f"
+  },
+  {
+    "city_id": "kirovsk",
+    "city_name": "Кировск (Мурманская область)",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA_%28%D0%9C%D1%83%D1%80%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "d3cc95b8ef9095947e77cfe3d4d92579a5baf29b746f2c651019c741941cef40"
+  },
+  {
+    "city_id": "svetlogorsk",
+    "city_name": "Светлогорск (Калининградская область)",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BB%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA_%28%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%29",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "5348f969d5482807e9be5fa8c3b9f5da2f8b633e9af7a9a7b003274313674cdd"
+  },
+  {
+    "city_id": "zelenogradsk",
+    "city_name": "Зеленоградск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "ed097a3a91910cb4c00e1582e3aff1108f7892fcf5703ffe90565a751ce0b026"
+  },
+  {
+    "city_id": "kungur",
+    "city_name": "Кунгур",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D1%83%D0%BD%D0%B3%D1%83%D1%80",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "504affece9270d4eb7133af8adeb4952e19fbb86e577ef2cb69b36e4839209cf"
+  },
+  {
+    "city_id": "yelabuga",
+    "city_name": "Елабуга",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%95%D0%BB%D0%B0%D0%B1%D1%83%D0%B3%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "278b69256a72744d6ee1f36b8362ee231dcf899a81d2910b84f326a13cb8dc3f"
+  },
+  {
+    "city_id": "bolgar",
+    "city_name": "Болгар",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%91%D0%BE%D0%BB%D0%B3%D0%B0%D1%80",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "aaa73a695fc9352b42ad4189b88f317ee564d0d953738bc537c117d0c35122c0"
+  },
+  {
+    "city_id": "tobolsk",
+    "city_name": "Тобольск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "e525ab5ab82b37834e638820a7a0836bcaf59a0579981829482b9a325b82d460"
+  },
+  {
+    "city_id": "veliky-ustyug",
+    "city_name": "Великий Устюг",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9_%D0%A3%D1%81%D1%82%D1%8E%D0%B3",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "c013e758dfaf3c51ecab180063c934f74ab416fde0a802ef7899c984230427dd"
+  },
+  {
+    "city_id": "tutaev",
+    "city_name": "Тутаев",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A2%D1%83%D1%82%D0%B0%D0%B5%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "8085dff63ed6aa64697c52979c79b3ec04d97f0d2e86d841dda1f5a9e3126399"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://uniip.ru/deyatelnost/proekt/architecture/proekty/pamyatniki-arhitektury/usadba-dom-kuptsa-sevastyanova-po-pr/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://heritage-institute.ru/wp-content/uploads/2020/03/Петрова-Е.-С._Памятники-конструктивизма.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://dommetenkova.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://m-i-e.ru/l52-filial",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://v16.sofp.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://museum-planeta.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://ekaterinburg.myhistorypark.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://www.ursmu.ru/sveden/files/aiu/Pologhenie_ob_Ur.geologicheskom_muzee_2024.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://egd.ru/upload/iblock/db7/nx11djfxid8qzx4o3rgqte86m0p75zmu.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://www.culture.ru/institutes/32569/uralskii-centr-narodnogo-iskusstva",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "culture_portal"
+  },
+  {
+    "city_id": "kislovodsk",
+    "city_name": "Кисловодск",
+    "url": "https://kispark.ru/places/landshaftnaya-planirovka-dolina-roz/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kislovodsk",
+    "city_name": "Кисловодск",
+    "url": "https://33ways.ru/rossija/park-kislovodskiy/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "kislovodsk",
+    "city_name": "Кисловодск",
+    "url": "https://base.garant.ru/414260887/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "kislovodsk",
+    "city_name": "Кисловодск",
+    "url": "https://kispark.ru/directions/nature.php",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kislovodsk",
+    "city_name": "Кисловодск",
+    "url": "https://kispark.ru/upload/iblock/28a/28abb40935b91074a3b8be5347f8b304.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "kislovodsk",
+    "city_name": "Кисловодск",
+    "url": "https://kispark.ru/places/?direction=6&section=vodnye-obekty&special_version=Y",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kislovodsk",
+    "city_name": "Кисловодск",
+    "url": "https://kispark.ru/about/history/khram_vozdukha/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://turizmkamensk.ru/sight/prirodnye-obekty/kamennye-vorota",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://turizmkamensk.ru/sight/prirodnye-obekty/isetskij-kanon",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://turizmkamensk.ru/sight/prirodnye-obekty/skala-mamont",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://turizmkamensk.ru/sight/prirodnye-obekty/tropa-karpinskogo",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://www.architecture-kamensk.ru/kontakty",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://turizmkamensk.ru/city/pyatkov-i-k-dostoyanie-srednego-urala",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://turizmkamensk.ru/sight/prirodnye-obekty/porog-revun-i-skaly-na-reke-iset",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kamensk-uralsky",
+    "city_name": "Каменск-Уральский",
+    "url": "https://turizmkamensk.ru/media/docs/katalog_kamensk-uralskiy_turisticheskiy_leto-2019.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "miass",
+    "city_name": "Миасс",
+    "url": "https://silkinclub.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "miass",
+    "city_name": "Миасс",
+    "url": "https://npural.chelreglib.ru/places/view/miass-muzey-pelmenya",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "miass",
+    "city_name": "Миасс",
+    "url": "https://www.uralazmuzeum.ru/services/index.php",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "miass",
+    "city_name": "Миасс",
+    "url": "https://banimira.ru/kontakty/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "miass",
+    "city_name": "Миасс",
+    "url": "https://www.vmiass.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "miass",
+    "city_name": "Миасс",
+    "url": "https://vmiass.ru/tour",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "4aae43c8cb29af3f86a9258c568b6f095d4dade08c4e67802ca4f05e9674f062"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "b9f6f9d1effb0d7c457a722ae57fa8d00cd470aafb3a61b4436b405145a66b42"
+  },
+  {
+    "city_id": "novosibirsk",
+    "city_name": "Новосибирск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "2ecdbdc7547854654a143aa9b3667964ce2d6590ea69489c0d455ee4f8c40733"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "3fa6b6def870ec7ff2832262cbf51196d9c2ccd0ad09871f7d8a7001473ef7ee"
+  },
+  {
+    "city_id": "nizhny-novgorod",
+    "city_name": "Нижний Новгород",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "6cbf36cf02978eda77f4da781ae13ebe6f3b66c035ae727329401b53e2376ed0"
+  },
+  {
+    "city_id": "chelyabinsk",
+    "city_name": "Челябинск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "370b4922be72e11f48a8f6742080b24efbc7b660d36db88233fc08d91d30bd6c"
+  },
+  {
+    "city_id": "samara",
+    "city_name": "Самара",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "0bae7fc9d4fe5d68f18b13e6bb2bbbc41f9961a9c2359d3e4d41008640d49e37"
+  },
+  {
+    "city_id": "ufa",
+    "city_name": "Уфа",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A3%D1%84%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "c32a9839221eae9c6385021fcf6407cbcc25f88c81f9ad93d0b8eec77595ea71"
+  },
+  {
+    "city_id": "krasnoyarsk",
+    "city_name": "Красноярск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "791ea96e66076339d5c2730d4e205b82933dbfb3d8f1f287b83a6454fe78d39f"
+  },
+  {
+    "city_id": "krasnodar",
+    "city_name": "Краснодар",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "f81600e48ad96748543303842119071821c1c29a05e8e89b6d6043596b2934e3"
+  },
+  {
+    "city_id": "rostov-on-don",
+    "city_name": "Ростов-на-Дону",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "15acb2e0c132c01a6d48a0d6894b31d7ae03a5a5da85911c9dc33157b1a297a4"
+  },
+  {
+    "city_id": "omsk",
+    "city_name": "Омск",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9E%D0%BC%D1%81%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "2cce21aa78ac9aed84fe4f40e999a00f2a2f22e6be07d7154e4b207ef7bc5edf"
+  },
+  {
+    "city_id": "voronezh",
+    "city_name": "Воронеж",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "d94da52e9b6aae3ba9244bebe49fcecb5d2116cec448e39a82c087adf9c4b672"
+  },
+  {
+    "city_id": "perm",
+    "city_name": "Пермь",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%9F%D0%B5%D1%80%D0%BC%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "224728c3996596bdeb4248a252ac15fe12b33c0f76d17e8b1215f3e397254e72"
+  },
+  {
+    "city_id": "volgograd",
+    "city_name": "Волгоград",
+    "url": "https://ru.wikivoyage.org/wiki/%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4",
+    "checked_on": "2026-11-29",
+    "purpose": "structured_place_listings",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "community_travel_guide",
+    "sections": [
+      "see",
+      "do"
+    ],
+    "content_sha256": "a90fca92ac244ab3a4ff287c26871449dd15182e407d5a2ce7299168fb81f8d3"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://kreml.ru/ru",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://peterhofmuseum.ru/objects/peterhof/nizhniy_park/info",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "suzdal",
+    "city_name": "Суздаль",
+    "url": "https://vladmuseum.ru/ru/excursion/seansy/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "petropavlovsk-kamchatsky",
+    "city_name": "Петропавловск-Камчатский",
+    "url": "https://visitkamchatka.ru/activities/khalaktyrskiy-plyazh/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://tsaritsyno-museum.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D0%B8%D1%86%D1%8B%D0%BD%D0%BE_%28%D0%BC%D1%83%D0%B7%D0%B5%D0%B9-%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://parkgorkogo.ru/about/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%28%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://parkgorkogo.ru/areas/muzeon/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://parkgorkogo.ru/tours/vorobevy-gory-priroda-istoriya-i-smotrovaya-ploshhadka/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://www.columbista.com/ru/showplace/vorobevy-gory",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://kreml.ru/ru/museums",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9E%D1%80%D1%83%D0%B6%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B0%D0%BB%D0%B0%D1%82%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://www.newhollandsp.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F_%D0%93%D0%BE%D0%BB%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://sevcableport.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://atlas.polisinstitute.ru/pdf/cluster-298.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://visit-petersburg.ru/leisure/places/tp-194473-kreyser-avrora/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%80%D0%BE%D1%80%D0%B0_%28%D0%BA%D1%80%D0%B5%D0%B9%D1%81%D0%B5%D1%80%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://tzar.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://igardens.ru/gardens-of-russian-museum/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%82%D0%BD%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://rusmuseum.ru/pages/for-visitors/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "novosibirsk",
+    "city_name": "Новосибирск",
+    "url": "https://www.nebo-nsk.ru/contact",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "novosibirsk",
+    "city_name": "Новосибирск",
+    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0%D1%80%D0%B8%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "novosibirsk",
+    "city_name": "Новосибирск",
+    "url": "https://ru.wikipedia.org/wiki/Выставочный_центр_железнодорожной_техники_имени_Н._А._Акулинина",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "novosibirsk",
+    "city_name": "Новосибирск",
+    "url": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D1%86%D0%B5%D0%BD%D1%82%D1%80_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%D0%B9_%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%9D._%D0%90._%D0%90%D0%BA%D1%83%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://www.ekbredline.ru/001-square1905.html",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://egd.ru/about/news/30727/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://go.kzn.ru/places/staro-tatarskaia-sloboda",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%BE-%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://go.kzn.ru/articles/top-20-dostoprimecatelnostei-kazani",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%91%D0%B0%D1%83%D0%BC%D0%B0%D0%BD%D0%B0_%28%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://go.kzn.ru/routes/po-staro-tatarskoi-slobode",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://travelbelka.ru/ekskursii/mesta/ozero-kaban/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B0%D0%BC_%D0%B2%D1%81%D0%B5%D1%85_%D1%80%D0%B5%D0%BB%D0%B8%D0%B3%D0%B8%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://go.kzn.ru/places/dvorec-zemledelcev",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D0%B7%D0%B5%D0%BC%D0%BB%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D1%86%D0%B5%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://tugan-avilim.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://experience.tripster.ru/sights/9093-tugan-avylym/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "nizhny-novgorod",
+    "city_name": "Нижний Новгород",
+    "url": "https://visitnn.ru/dostoprimechatelnosti/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "nizhny-novgorod",
+    "city_name": "Нижний Новгород",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%B0_%28%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "nizhny-novgorod",
+    "city_name": "Нижний Новгород",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "nizhny-novgorod",
+    "city_name": "Нижний Новгород",
+    "url": "https://tonkosti.ru/MTS/nizhegorodskaya-oblast/mys-strelka/pakgauzy-na-strelke",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "nizhny-novgorod",
+    "city_name": "Нижний Новгород",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D1%8F%D1%80%D0%BC%D0%B0%D1%80%D0%BA%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "chelyabinsk",
+    "city_name": "Челябинск",
+    "url": "https://visit-chelyabinsk.ru/ru/places/kirovka",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "samara",
+    "city_name": "Самара",
+    "url": "https://www.samaracosmos.ru/ru/splanirovat-vizit",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "samara",
+    "city_name": "Самара",
+    "url": "https://samara.bebeshka.info/samara/gudok-680483/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "samara",
+    "city_name": "Самара",
+    "url": "https://ru.wikipedia.org/wiki/Ладья_(монумент)",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "samara",
+    "city_name": "Самара",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B4%D1%8C%D1%8F_%28%D0%BC%D0%BE%D0%BD%D1%83%D0%BC%D0%B5%D0%BD%D1%82%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "ufa",
+    "city_name": "Уфа",
+    "url": "https://yakutov.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "ufa",
+    "city_name": "Уфа",
+    "url": "https://www.tourister.ru/world/europe/russia/city/ufa/parks/28227",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "ufa",
+    "city_name": "Уфа",
+    "url": "https://www.gorodufa.ru/city/tourism/file/Gid_Administraciya_2024.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "ufa",
+    "city_name": "Уфа",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%8F%D0%BB%D1%8F-%D0%A2%D1%8E%D0%BB%D1%8C%D0%BF%D0%B0%D0%BD",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "ufa",
+    "city_name": "Уфа",
+    "url": "https://tur-ray.ru/ufa-gde-pogulyat.html",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "krasnoyarsk",
+    "city_name": "Красноярск",
+    "url": "https://kras-stolby.ru/posetitelyam/kak-dobratsya/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "krasnoyarsk",
+    "city_name": "Красноярск",
+    "url": "https://kras-stolby.ru/posetitelyam/marshruty/laletinskaya-doroga-1/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "krasnodar",
+    "city_name": "Краснодар",
+    "url": "https://ru.wikipedia.org/wiki/Красная_улица_(Краснодар)",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "krasnodar",
+    "city_name": "Краснодар",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%28%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "rostov-on-don",
+    "city_name": "Ростов-на-Дону",
+    "url": "https://tourism.rostov-gorod.ru/meet-rostov-on-don/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "rostov-on-don",
+    "city_name": "Ростов-на-Дону",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%28%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "rostov-on-don",
+    "city_name": "Ростов-на-Дону",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%28%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "omsk",
+    "city_name": "Омск",
+    "url": "https://kiosk.admomsk.ru/web/guest/city/walk",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "omsk",
+    "city_name": "Омск",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9B%D1%8E%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "omsk",
+    "city_name": "Омск",
+    "url": "https://experience.tripster.ru/sights/63565-tarskie-vorota/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "omsk",
+    "city_name": "Омск",
+    "url": "https://special.omskportal.ru/oiv/mpr/otrasl/ekspertiza/ohrana/PG.html",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "omsk",
+    "city_name": "Омск",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D1%82%D0%B8%D1%87%D1%8C%D1%8F_%D0%B3%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "voronezh",
+    "city_name": "Воронеж",
+    "url": "https://visit-voronezh.ru/guide/chto-posetit/turisticheskie-obektyi/voronezhskij-czentralnyij-park.html",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "voronezh",
+    "city_name": "Воронеж",
+    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B8%D0%B9_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "perm",
+    "city_name": "Пермь",
+    "url": "https://visitperm.ru/press/articles/top-mest-ot-anzheliki-stubaylo-ili-kak-provesti-vremya-v-permi-po-versii-shou-trevel-igry-kto-kuda/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "perm",
+    "city_name": "Пермь",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%28%D0%9F%D0%B5%D1%80%D0%BC%D1%8C%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "perm",
+    "city_name": "Пермь",
+    "url": "https://ru.wikipedia.org/wiki/%D0%AD%D1%81%D0%BF%D0%BB%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0_%28%D0%9F%D0%B5%D1%80%D0%BC%D1%8C%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "perm",
+    "city_name": "Пермь",
+    "url": "https://museumperm.ru/branch/khokhlovka",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "perm",
+    "city_name": "Пермь",
+    "url": "https://travelbelka.ru/ekskursii/mesta/hohlovka/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "volgograd",
+    "city_name": "Волгоград",
+    "url": "https://volgaland.volsu.ru/ru/object/25",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "volgograd",
+    "city_name": "Волгоград",
+    "url": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0%D1%80%D0%B8%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "volgograd",
+    "city_name": "Волгоград",
+    "url": "https://visitvlg.ru/?page=156",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "volgograd",
+    "city_name": "Волгоград",
+    "url": "https://tripse.ru/sights/russia/city-volgograd",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "sochi",
+    "city_name": "Сочи",
+    "url": "https://www.dksochi.ru/gsochi/culture/s-concert-halls",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "sochi",
+    "city_name": "Сочи",
+    "url": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%28%D0%A1%D0%BE%D1%87%D0%B8%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "sochi",
+    "city_name": "Сочи",
+    "url": "https://ru.wikipedia.org/wiki/Морской_вокзал_(Сочи)",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "sochi",
+    "city_name": "Сочи",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%28%D0%A1%D0%BE%D1%87%D0%B8%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "vladivostok",
+    "city_name": "Владивосток",
+    "url": "https://visit-primorye.ru/what-to-do/naberezhnaya-cesarevicha",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "vladivostok",
+    "city_name": "Владивосток",
+    "url": "https://orgeo.ru/place/11346",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "vladivostok",
+    "city_name": "Владивосток",
+    "url": "https://visitvl.ru/sportivnaya-naberezhnaya/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kaliningrad",
+    "city_name": "Калининград",
+    "url": "https://visit-kaliningrad.ru/entertainment/sights/sightseeings/rybnaya-derevnya/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kaliningrad",
+    "city_name": "Калининград",
+    "url": "https://koihm.ru/museums/fort-5",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kaliningrad",
+    "city_name": "Калининград",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D1%82_%E2%84%96_5_%E2%80%94_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%8C_%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85_%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC_III",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "yaroslavl",
+    "city_name": "Ярославль",
+    "url": "https://www.tourister.ru/world/europe/russia/city/yaroslavl/placeofinterest/32518",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "yaroslavl",
+    "city_name": "Ярославль",
+    "url": "https://yesgo.io/ru/russia/yaroslavl/yaroslavl-volga-embankment",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "irkutsk",
+    "city_name": "Иркутск",
+    "url": "https://irkutsk.ru/ru/marshruty/istoricheskiy-tsentr/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "irkutsk",
+    "city_name": "Иркутск",
+    "url": "https://experience.tripster.ru/sights/65225-nizhnyaya-naberezhnaya/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "voronezh",
+    "city_name": "Воронеж",
+    "url": "https://www.firstship.ru/mob/officially/about_museum/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://m.kosmo-museum.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%B8%D0%BA%D0%B8_%28%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://vdnh.ru/events/tsentr-kosmonavtika-i-aviatsiya/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://e-news.su/in-russia/301202-pavilon-kosmos-na-vdnh.html",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://www.darwinmuseum.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "moscow",
+    "city_name": "Москва",
+    "url": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%94%D0%B0%D1%80%D0%B2%D0%B8%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://rzd-museum.ru/visiting/tickets",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D1%85_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://cmzt.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%B6%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://grandmaket.com/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "saint-petersburg",
+    "city_name": "Санкт-Петербург",
+    "url": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%BD%D0%B4_%D0%9C%D0%B0%D0%BA%D0%B5%D1%82_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://corporate-museum.ru/project/ad0a37c3/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://elar.usfeu.ru/bitstream/123456789/3027/1/Vlasenko.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://academvestnik.ru/wp-content/uploads/2022/12/06_av4-202255.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "yekaterinburg",
+    "city_name": "Екатеринбург",
+    "url": "https://www.tourister.ru/world/europe/russia/city/ekaterinburg/parks/21669",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://chak-chak.museum/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%87%D0%B0%D0%BA-%D1%87%D0%B0%D0%BA%D0%B0",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://kazantea.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://go.kzn.ru/places/muzei-caia",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://cityrater.ru/museums/muzei-kazani/muzej-chaya/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://go.kzn.ru/places/molodeznyi-ekstrim-park-uram",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://orgeo.ru/place/8515",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://kazzoobotsad.ru/posetitelyam/contacts/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://845-93.ru/kazan/otdyh-i-razvlecheniya-kazan/zoopark-kazan/reka-zambezi-kazanskij-zoobotanicheskij-sad-zoopark-kazan-ulitsa-hadi-taktasha-120/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "novosibirsk",
+    "city_name": "Новосибирск",
+    "url": "https://csbg-nsk.ru/posetitel",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "novosibirsk",
+    "city_name": "Новосибирск",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "tyumen",
+    "city_name": "Тюмень",
+    "url": "https://visittyumen.ru/sights/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "tyumen",
+    "city_name": "Тюмень",
+    "url": "https://www.tourister.ru/world/europe/russia/city/tyumen/museum/28128",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "tyumen",
+    "city_name": "Тюмень",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%C2%AB%D0%94%D0%BE%D0%BC_%D0%9C%D0%B0%D1%88%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%C2%BB",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "tyumen",
+    "city_name": "Тюмень",
+    "url": "https://visittyumen.ru/places/gilevskaya-roshcha/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "tyumen",
+    "city_name": "Тюмень",
+    "url": "https://orgeo.ru/place/3155",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "irkutsk",
+    "city_name": "Иркутск",
+    "url": "https://imd38.ru/about/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "irkutsk",
+    "city_name": "Иркутск",
+    "url": "https://ru.wikipedia.org/wiki/%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "irkutsk",
+    "city_name": "Иркутск",
+    "url": "https://talci-irkutsk.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "irkutsk",
+    "city_name": "Иркутск",
+    "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BB%D1%8C%D1%86%D1%8B_%28%D0%BC%D1%83%D0%B7%D0%B5%D0%B9%29",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "perm",
+    "city_name": "Пермь",
+    "url": "https://spontanno.space/perm/place/permskiy-planetariy",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "perm",
+    "city_name": "Пермь",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0%D1%80%D0%B8%D0%B9",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "yaroslavl",
+    "city_name": "Ярославль",
+    "url": "https://www.orlovmuseum.ru/for_guests/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "yaroslavl",
+    "city_name": "Ярославль",
+    "url": "https://nashural.ru/russia/muzej-imeni-vadima-orlova-yaroslavl/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "vladivostok",
+    "city_name": "Владивосток",
+    "url": "https://www.botsad.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "vladivostok",
+    "city_name": "Владивосток",
+    "url": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4-%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_%D0%94%D0%92%D0%9E_%D0%A0%D0%90%D0%9D",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "encyclopedia"
+  },
+  {
+    "city_id": "sochi",
+    "city_name": "Сочи",
+    "url": "https://skypark.ru/getting-here/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "tula",
+    "city_name": "Тула",
+    "url": "https://www.oktavaklaster.ru/museum/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "khuzhir",
+    "city_name": "Хужир",
+    "url": "https://baikal-1.ru/4sitedoc/routes/passport/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%20%D0%9E%D0%BB%D1%8C%D1%85%D0%BE%D0%BD%D0%B0.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "khuzhir",
+    "city_name": "Хужир",
+    "url": "https://baikal-1.ru/tourism/routes-and-maps/north-of-olkhon/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "khuzhir",
+    "city_name": "Хужир",
+    "url": "https://baikal-1.ru/tourism/entrance-pass/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "khuzhir",
+    "city_name": "Хужир",
+    "url": "https://baikal-1.ru/o-situatsii-s-medvedyami/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "khuzhir",
+    "city_name": "Хужир",
+    "url": "https://baikal-1.ru/interactive-exposition/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "listvyanka",
+    "city_name": "Листвянка",
+    "url": "https://baikal-1.ru/4sitedoc/routes/passport/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C%20%D0%A7%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "listvyanka",
+    "city_name": "Листвянка",
+    "url": "https://baikal-1.ru/tourism/routes-and-maps/chersky-stone-2/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "listvyanka",
+    "city_name": "Листвянка",
+    "url": "https://baikal-1.ru/tourism/entrance-pass/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "listvyanka",
+    "city_name": "Листвянка",
+    "url": "https://baikal-1.ru/o-situatsii-s-medvedyami/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "port-baikal",
+    "city_name": "Порт Байкал",
+    "url": "https://www.irkppk.ru/tourism/kb",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "port-baikal",
+    "city_name": "Порт Байкал",
+    "url": "https://www.tutu.ru/poezda/station/map/2054658/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "port-baikal",
+    "city_name": "Порт Байкал",
+    "url": "https://baikal-1.ru/marshruty-vremenno-zakryty/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "port-baikal",
+    "city_name": "Порт Байкал",
+    "url": "https://baikal-1.ru/4sitedoc/routes/passport/%D0%9F%D0%BE%D1%81%D0%B5%D0%BB%D0%BE%D0%BA%20%D0%91%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%20%28%D0%BF%D0%BE%D1%80%D1%82%29%20-%20%D0%B8%D1%81%D1%82%D0%BE%D0%BA%20%D1%80%D0%B5%D0%BA%D0%B8%20%D0%90%D0%BD%D0%B3%D0%B0%D1%80%D0%B0.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "port-baikal",
+    "city_name": "Порт Байкал",
+    "url": "https://baikal-1.ru/medvedi-v-natsionalnom-parke-poseshhenie-eshhyo-dvuh-marshrutov-priostanovleno/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "port-baikal",
+    "city_name": "Порт Байкал",
+    "url": "https://baikal-1.ru/tourism/entrance-pass/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "port-baikal",
+    "city_name": "Порт Байкал",
+    "url": "https://baikal-1.ru/o-situatsii-s-medvedyami/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "slyudyanka",
+    "city_name": "Слюдянка",
+    "url": "https://www.gorod-sludyanka.ru/page/rubrics-turistam",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "slyudyanka",
+    "city_name": "Слюдянка",
+    "url": "https://travelbelka.ru/ekskursii/mesta/slyudyanka-vokzal/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "slyudyanka",
+    "city_name": "Слюдянка",
+    "url": "https://www.irkppk.ru/tourism/kb",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "slyudyanka",
+    "city_name": "Слюдянка",
+    "url": "https://travelbelka.ru/ekskursii/mesta/muzey-mineralov-slyudyanka/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "bolshoye-goloustnoye",
+    "city_name": "Большое Голоустное",
+    "url": "https://baikal-1.ru/4sitedoc/routes/passport/%D0%9E%D0%B7%D0%B5%D1%80%D0%BE%20%D0%A1%D1%83%D1%85%D0%BE%D0%B5.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "bolshoye-goloustnoye",
+    "city_name": "Большое Голоустное",
+    "url": "https://baikal-1.ru/tourism/entrance-pass/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "bolshoye-goloustnoye",
+    "city_name": "Большое Голоустное",
+    "url": "https://baikal-1.ru/o-situatsii-s-medvedyami/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "bolshoye-goloustnoye",
+    "city_name": "Большое Голоустное",
+    "url": "https://baikal-1.ru/4sitedoc/routes/passport/%D0%9F%D0%BE%D1%81%D0%B5%D0%BB%D0%BE%D0%BA%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B5%20%D0%93%D0%BE%D0%BB%D0%BE%D1%83%D1%81%D1%82%D0%BD%D0%BE%D0%B5%20-%20%D0%B3%D0%BE%D1%80%D0%B0%20%D0%93%D1%80%D0%B5%D0%B1%D0%B5%D1%88%D0%BE%D0%BA%20%28%D0%A1%D0%B2%D1%8F%D1%82%D0%B0%D1%8F%29.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "bolshoye-goloustnoye",
+    "city_name": "Большое Голоустное",
+    "url": "https://baikal-1.ru/tourism/routes-and-maps/goloustnoe-grebeshok/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "peschanaya-bay",
+    "city_name": "Бухта Песчаная",
+    "url": "https://baikalfund.com/wonders_vote/nature_monuments/peschanaya.wbp",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "peschanaya-bay",
+    "city_name": "Бухта Песчаная",
+    "url": "https://chemezova.ru/travel/buhta-peschanaya-babushka-akademicheskaya-na-baikale/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "peschanaya-bay",
+    "city_name": "Бухта Песчаная",
+    "url": "https://baikal-1.ru/tourism/routes-and-maps/cormorant-stone-buguldeika/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "peschanaya-bay",
+    "city_name": "Бухта Песчаная",
+    "url": "https://baikal-1.ru/medvedi-v-natsionalnom-parke-poseshhenie-eshhyo-dvuh-marshrutov-priostanovleno/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "peschanaya-bay",
+    "city_name": "Бухта Песчаная",
+    "url": "https://baikal-1.ru/tourism/entrance-pass/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "peschanaya-bay",
+    "city_name": "Бухта Песчаная",
+    "url": "https://baikal-1.ru/o-situatsii-s-medvedyami/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "peschanaya-bay",
+    "city_name": "Бухта Песчаная",
+    "url": "https://33ways.ru/rossija/buhta-peschanaya-baikal/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "ust-barguzin",
+    "city_name": "Усть-Баргузин",
+    "url": "https://base.garant.ru/414292146/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "search_index_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "ust-barguzin",
+    "city_name": "Усть-Баргузин",
+    "url": "https://zapovednoe-podlemorye.ru/files/6612/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "ust-barguzin",
+    "city_name": "Усть-Баргузин",
+    "url": "https://1baikal.ru/novosti/zabaykalskiy-natspark-zakryli-dlya-samostoyatelnykh-turistov-iz-za-medvedey",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "ust-barguzin",
+    "city_name": "Усть-Баргузин",
+    "url": "https://base.garant.ru/414292156/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "search_index_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "verkhnyaya-pyshma",
+    "city_name": "Верхняя Пышма",
+    "url": "https://mkugmk.ru/en/visitors/navigation",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "verkhnyaya-pyshma",
+    "city_name": "Верхняя Пышма",
+    "url": "https://www.komandirovka.ru/sights/verhnaypishma/museum-voennoy-i-avtomobilnoy-tehniki-ugmk_9pe4a/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "verkhnyaya-pyshma",
+    "city_name": "Верхняя Пышма",
+    "url": "https://www.svrpk.ru/for-passengers/travel-with-us/verxniaia-pyshma/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "verkhnyaya-pyshma",
+    "city_name": "Верхняя Пышма",
+    "url": "https://rvio.ru/activities/monumens/stela-verhnyaya-pyshma-gorod-trudovoj-doblesti",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "verkhnyaya-pyshma",
+    "city_name": "Верхняя Пышма",
+    "url": "https://www.history-vp.ru/contacts",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "verkhnyaya-pyshma",
+    "city_name": "Верхняя Пышма",
+    "url": "https://www.gorodlesnoy.ru/city/socs/sports/inklyuzivnyy-turizm.php",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "search_index_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "yalutorovsk",
+    "city_name": "Ялуторовск",
+    "url": "https://visittyumen.ru/places/yalutorovskiy-ostrog/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "yalutorovsk",
+    "city_name": "Ялуторовск",
+    "url": "https://www.komandirovka.ru/sights/yalutorovsk/yalutorovskiy-ostrog/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "yalutorovsk",
+    "city_name": "Ялуторовск",
+    "url": "https://visittyumen.ru/autotourism/dvesti-kilometrov-vpechatleniy-br-avtomarshrut-tyumen-yalutorovsk-zavodoukovsk/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "yalutorovsk",
+    "city_name": "Ялуторовск",
+    "url": "https://xn--80aabjhkiabkj9b0amel2g.xn--p1ai/post/yalutorovskiy-muzeynyy-kompleks-3796",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "yalutorovsk",
+    "city_name": "Ялуторовск",
+    "url": "https://autotravel.ru/town.php/1693",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "nizhnevartovsk",
+    "city_name": "Нижневартовск",
+    "url": "https://www.n-vartovsk.ru/town/devel_territory/plandocs/plandocsmain/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "nizhnevartovsk",
+    "city_name": "Нижневартовск",
+    "url": "https://tur-ray.ru/nizhnevartovsk-dostoprimechatelnosti.html",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "nizhnevartovsk",
+    "city_name": "Нижневартовск",
+    "url": "https://ugralit.okrlib.ru/sites/default/files/fulltext/14.03.14_moy_nizhnevartovsk.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "nizhnevartovsk",
+    "city_name": "Нижневартовск",
+    "url": "https://maps.me/maps/country-rossiyskaya-federaciya/city-nizhnevartovsk-191774769/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "grozny",
+    "city_name": "Грозный",
+    "url": "https://grozmer.ru/upload/docs/-63-ot-26-11-2025-pdf6a05c2c9235761778762441_182.pdf",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "grozny",
+    "city_name": "Грозный",
+    "url": "https://chechnya.bebeshka.info/groznyy/park-materinskoy-slavy-854674/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "grozny",
+    "city_name": "Грозный",
+    "url": "https://grozmer.ru/turizm/turizm-v-gorode.html",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "grozny",
+    "city_name": "Грозный",
+    "url": "https://tripse.ru/excursions/russia/grozny/sight-groznenskii-okeanarium-4538",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "vladivostok",
+    "city_name": "Владивосток",
+    "url": "https://fortressvl.ru/events/poseshhenie-novosilcevskoj-batarei/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "vladivostok",
+    "city_name": "Владивосток",
+    "url": "https://tripse.ru/excursions/russia/vladivostok/sight-batareia-novosiltsevskaia-2001",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://go.kzn.ru/places/tatarskii-gosudarstvennyi-akademiceskii-teatr-imeni-galiasgara-kamala-novoe-zdanie",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "tourism_portal"
+  },
+  {
+    "city_id": "kazan",
+    "city_name": "Казань",
+    "url": "https://archi.ru/projects/world/18517/teatr-kamala-v-kazani",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "ufa",
+    "city_name": "Уфа",
+    "url": "https://lemonarium.ru/index.php/dlya-posetitelej/pravila-poseshchenij",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "ufa",
+    "city_name": "Уфа",
+    "url": "https://autotravel.ru/otklik.php/35904",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "samara",
+    "city_name": "Самара",
+    "url": "https://www.museum.ssau.ru/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "venue_official"
+  },
+  {
+    "city_id": "samara",
+    "city_name": "Самара",
+    "url": "https://samara.bebeshka.info/samara/muzey-aviatsii-i-kosmonavtiki-136797/",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
+  },
+  {
+    "city_id": "omsk",
+    "city_name": "Омск",
+    "url": "https://special.omskportal.ru/oiv/mpr/otrasl/ekspertiza/ohrana/genze.html",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "institutional_publication"
+  },
+  {
+    "city_id": "omsk",
+    "city_name": "Омск",
+    "url": "https://ecopri.ru/journal/article.php?id=16142",
+    "checked_on": "2026-11-29",
+    "purpose": "selected_place_research",
+    "status": "http_accessible",
+    "items_reviewed": true,
+    "publisher_role": "travel_guide"
   }
 ]

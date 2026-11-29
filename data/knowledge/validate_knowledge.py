@@ -34,16 +34,21 @@ def validate():
     city_ids = {city["id"] for city in cities}
     category_ids = {category["id"] for category in categories}
     check(len(place_ids) == len(places), "Duplicate place IDs")
-    check(len(city_ids) == len(cities) == 16, "Expected 16 unique cities")
+    check(len(city_ids) == len(cities), "Duplicate city IDs")
+    check(manifest["counts"]["cities"] == len(cities), "Manifest city count mismatch")
     check(len({route["id"] for route in routes}) == len(routes), "Duplicate route IDs")
     places_by_id = {place["id"]: place for place in places}
     counts = Counter(place["city_id"] for place in places)
     route_counts = Counter(route["city_id"] for route in routes)
     for city in cities:
         city_id = city["id"]
-        check(counts[city_id] >= 30, f"Too few places for {city_id}")
+        check(counts[city_id] >= city["target_places_min"], f"Too few places for {city_id}")
         check(counts[city_id] == city["places_collected"], f"City count mismatch for {city_id}")
-        check(route_counts[city_id] == 3, f"Expected 3 route templates for {city_id}")
+        check(
+            route_counts[city_id] == city["target_route_templates"]
+            == city["route_templates_collected"],
+            f"Route template count mismatch for {city_id}",
+        )
     for place in places:
         check(place["city_id"] in city_ids, f"Unknown city for {place['id']}")
         check(set(place["categories"]) <= category_ids, f"Unknown category for {place['id']}")
@@ -72,9 +77,16 @@ def validate():
     check(len(map_by_id) == len(map_candidates), "Duplicate OSM candidate IDs")
     map_sources = read_json("map_sources.json")
     check(map_sources["license"] == "ODbL-1.0", "Missing OSM licence")
-    check({item["city_id"] for item in map_sources["cities"] if item["status"] == "ok"} == city_ids, "Incomplete city map sources")
+    map_sources_by_city = {item["city_id"]: item for item in map_sources["cities"]}
+    check(len(map_sources_by_city) == len(map_sources["cities"]), "Duplicate city map sources")
+    check(set(map_sources_by_city) == city_ids, "Incomplete city map sources")
+    for source in map_sources_by_city.values():
+        check(source["status"] in {"ok", "not_collected"}, "Invalid map source status")
+        if source["status"] == "not_collected":
+            check(source["objects"] == 0, "Uncollected map source contains objects")
     for candidate in map_candidates:
         check(candidate["city_id"] in city_ids, "Unknown map candidate city")
+        check(map_sources_by_city[candidate["city_id"]]["status"] == "ok", "Missing map source for candidate")
         check(candidate["source_url"].startswith("https://www.openstreetmap.org/"), "Invalid OSM source URL")
     matched_ids = set()
     for match in read_json("map_matches.json"):
@@ -92,6 +104,7 @@ def validate():
     check(manifest["counts"]["map_imported_places"] == sum(place["record_status"] == "map_imported" for place in places), "Map import count mismatch")
     for place in places:
         if place["record_status"] == "map_imported":
+            check(map_sources_by_city[place["city_id"]]["status"] == "ok", "Missing map source for imported place")
             check(place.get("external_ids", {}).get("osm"), "Imported map place has no OSM ID")
             check(any(source.get("license") == "ODbL-1.0" for source in place["sources"]), "Imported map place has no licence attribution")
     signatures = set()
@@ -124,6 +137,14 @@ def validate():
     totals = manifest["counts"]
     check(totals["places"] == len(places) and totals["route_templates"] == len(routes), "Manifest totals mismatch")
     check(totals["by_city"] == dict(counts), "Manifest city counts mismatch")
+    if "featured_places.json" in manifest["files"]:
+        featured_items = read_json("featured_places.json")["items"]
+        check(len(featured_items) == totals["featured_places"], "Featured place count mismatch")
+        check(len({item["id"] for item in featured_items}) == len(featured_items), "Duplicate featured place")
+        for item in featured_items:
+            check(item["place_id"] is None or item["place_id"] in place_ids, "Unknown featured place ID")
+            check(item["visit_type"] in {"city_visit", "day_trip", "expedition"}, "Unknown featured visit type")
+            check(item["sources"] and all(FormatChecker().conforms(url, "uri") for url in item["sources"]), "Invalid featured place source")
     actual_files = {path.name for path in ROOT.iterdir() if path.is_file()}
     check(set(manifest["files"]) == actual_files, "Manifest file list mismatch")
     print(f"Validated {len(cities)} cities, {len(places)} places and {len(routes)} route templates")
