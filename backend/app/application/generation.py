@@ -82,7 +82,13 @@ def make_candidate(
     mode = choice.get("visit_mode") or place["visit_mode"]
     if choice.get("pinned"):
         # Preserve the UUID, notes and persisted duration even when it is null.
-        identity = {"id": choice["id"], "pinned": True, "notes": choice["notes"]}
+        identity = {
+            "id": choice["id"],
+            "pinned": True,
+            "notes": choice["notes"],
+            "description": choice.get("description", ""),
+            "recommendations": choice.get("recommendations", ""),
+        }
     else:
         identity = {}
     admission = place["admission"]
@@ -106,6 +112,28 @@ def make_candidate(
             or bool(admission["timed_entry"])
         ),
         **identity,
+    )
+
+
+def make_pinned_candidate(stop: RowMapping) -> Candidate:
+    if stop["place"] is not None:
+        return make_candidate(stop["place"], dict(stop))
+    return Candidate(
+        place_id=f"custom:{stop['id']}",
+        name=stop["name"],
+        coordinates=(stop["latitude"], stop["longitude"]),
+        hours={},
+        seasonal_months=None,
+        duration=stop["duration_minutes"] or 60,
+        visit_mode=stop["visit_mode"] or "outdoor",
+        notes=stop["notes"],
+        id=stop["id"],
+        pinned=True,
+        is_custom=True,
+        description=stop["description"],
+        recommendations=stop["recommendations"],
+        preferred_day=stop["day_number"],
+        stored_duration=stop["duration_minutes"],
     )
 
 
@@ -163,7 +191,11 @@ def serialize_day(day: date, number: int, stops: list[ScheduledStop]) -> dict[st
         visits.append(
             {
                 "id": candidate.id,
-                "place_id": candidate.place_id,
+                "place_id": None if candidate.is_custom else candidate.place_id,
+                "latitude": candidate.coordinates[0] if candidate.is_custom else None,
+                "longitude": candidate.coordinates[1] if candidate.is_custom else None,
+                "description": candidate.description,
+                "recommendations": candidate.recommendations,
                 "name": candidate.name,
                 "pinned": candidate.pinned,
                 "duration_minutes": (
@@ -338,7 +370,7 @@ class RouteGenerationService:
         preferences = await self._preferences(source, data)
         model_ms = round((perf_counter() - model_start) * 1000, 2) if data.wishes else 0
         candidates, template, template_ids = ranked_candidates(source, preferences)
-        pinned = [make_candidate(row["place"], dict(row)) for row in source.pinned]
+        pinned = [make_pinned_candidate(row) for row in source.pinned]
         pinned_ids = {stop.place_id for stop in pinned}
         if len(pinned_ids) > MAX_ROUTING_POINTS:
             raise ConflictError("Too many pinned places for one planning request")
@@ -407,7 +439,8 @@ class RouteGenerationService:
                 dict.fromkeys(
                     row["place_id"]
                     for row in source.pinned
-                    if excluded_place(row["place"], preferences)
+                    if row["place"] is not None
+                    and excluded_place(row["place"], preferences)
                 )
             ),
         }

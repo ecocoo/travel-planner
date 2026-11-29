@@ -163,6 +163,7 @@ trips = Table(
     Column("end_date", Date, nullable=False),
     Column("revision", Integer, nullable=False, server_default=text("1")),
     Column("source_template", JSONB),
+    Column("source_author_route", JSONB),
     Column(
         "created_at", DateTime(timezone=True), nullable=False, server_default=func.now()
     ),
@@ -183,7 +184,12 @@ trip_stops = Table(
     Column("trip_id", Uuid, ForeignKey("trips.id", ondelete="CASCADE"), nullable=False),
     Column("day_number", Integer, nullable=False),
     Column("position", Integer, nullable=False),
-    Column("place_id", String, ForeignKey("places.id"), nullable=False),
+    Column("place_id", String, ForeignKey("places.id")),
+    Column("name", String(200)),
+    Column("latitude", Float),
+    Column("longitude", Float),
+    Column("description", String(4000), nullable=False, server_default=""),
+    Column("recommendations", String(2000), nullable=False, server_default=""),
     Column("duration_minutes", Integer),
     Column("notes", String(2000), nullable=False, server_default=""),
     Column("pinned", Boolean, nullable=False, server_default=text("false")),
@@ -197,4 +203,171 @@ trip_stops = Table(
     CheckConstraint(
         "duration_minutes BETWEEN 1 AND 1440", name="valid_trip_stop_duration"
     ),
+    CheckConstraint(
+        "latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180",
+        name="valid_trip_stop_coordinates",
+    ),
+    CheckConstraint(
+        "(place_id IS NOT NULL AND name IS NULL "
+        "AND latitude IS NULL AND longitude IS NULL) OR "
+        "(place_id IS NULL AND name IS NOT NULL "
+        "AND latitude IS NOT NULL AND longitude IS NOT NULL)",
+        name="valid_trip_stop_source",
+    ),
+)
+
+
+guide_profiles = Table(
+    "guide_profiles",
+    metadata,
+    Column(
+        "user_id", Uuid, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    ),
+    Column("description", String(2000), nullable=False, server_default=""),
+    Column("photo_url", String(2083)),
+    Column("telegram_username", String(32)),
+    Column("phone", String(16)),
+    Column("revision", Integer, nullable=False, server_default=text("1")),
+    Column(
+        "created_at", DateTime(timezone=True), nullable=False, server_default=func.now()
+    ),
+    Column(
+        "updated_at", DateTime(timezone=True), nullable=False, server_default=func.now()
+    ),
+    CheckConstraint("revision > 0", name="positive_guide_profile_revision"),
+)
+
+guide_profile_cities = Table(
+    "guide_profile_cities",
+    metadata,
+    Column(
+        "user_id",
+        Uuid,
+        ForeignKey("guide_profiles.user_id", ondelete="CASCADE"),
+        primary_key=True,
+    ),
+    Column("city_id", String, ForeignKey("cities.id"), primary_key=True),
+)
+
+guide_profile_categories = Table(
+    "guide_profile_categories",
+    metadata,
+    Column(
+        "user_id",
+        Uuid,
+        ForeignKey("guide_profiles.user_id", ondelete="CASCADE"),
+        primary_key=True,
+    ),
+    Column("category_id", String, ForeignKey("categories.id"), primary_key=True),
+)
+
+
+author_routes = Table(
+    "author_routes",
+    metadata,
+    Column("id", Uuid, primary_key=True),
+    Column(
+        "owner_id",
+        Uuid,
+        ForeignKey("users.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
+    ),
+    Column("city_id", String, ForeignKey("cities.id"), nullable=False),
+    Column("title", String(200), nullable=False),
+    Column("description", String(10000), nullable=False, server_default=""),
+    Column("cover_url", String(2083)),
+    Column("status", String(20), nullable=False, server_default="draft"),
+    Column("days_count", Integer, nullable=False, server_default=text("1")),
+    Column("revision", Integer, nullable=False, server_default=text("1")),
+    Column(
+        "created_at", DateTime(timezone=True), nullable=False, server_default=func.now()
+    ),
+    Column(
+        "updated_at", DateTime(timezone=True), nullable=False, server_default=func.now()
+    ),
+    Column("published_version", Integer, nullable=False, server_default=text("0")),
+    Column("published_revision", Integer),
+    CheckConstraint(
+        "status IN ('draft', 'published')", name="author_route_draft_status"
+    ),
+    CheckConstraint("published_version >= 0", name="valid_published_version"),
+    CheckConstraint("days_count BETWEEN 1 AND 366", name="valid_author_route_days"),
+    CheckConstraint("revision > 0", name="positive_author_route_revision"),
+)
+
+author_route_categories = Table(
+    "author_route_categories",
+    metadata,
+    Column(
+        "route_id",
+        Uuid,
+        ForeignKey("author_routes.id", ondelete="CASCADE"),
+        primary_key=True,
+    ),
+    Column("category_id", String, ForeignKey("categories.id"), primary_key=True),
+)
+
+author_route_stops = Table(
+    "author_route_stops",
+    metadata,
+    Column("id", Uuid, primary_key=True),
+    Column(
+        "route_id",
+        Uuid,
+        ForeignKey("author_routes.id", ondelete="CASCADE"),
+        nullable=False,
+    ),
+    Column("day_number", Integer, nullable=False),
+    Column("position", Integer, nullable=False),
+    Column("place_id", String, ForeignKey("places.id")),
+    Column("name", String(200)),
+    Column("latitude", Float),
+    Column("longitude", Float),
+    Column("description", String(4000), nullable=False, server_default=""),
+    Column("recommendations", String(2000), nullable=False, server_default=""),
+    Column("duration_minutes", Integer),
+    Column("visit_mode", String(20)),
+    UniqueConstraint(
+        "route_id", "day_number", "position", name="unique_author_stop_position"
+    ),
+    CheckConstraint(
+        "day_number BETWEEN 1 AND 366 AND position > 0",
+        name="valid_author_stop_position",
+    ),
+    CheckConstraint(
+        "duration_minutes BETWEEN 1 AND 1440", name="valid_author_stop_duration"
+    ),
+    CheckConstraint(
+        "latitude BETWEEN -90 AND 90 AND longitude BETWEEN -180 AND 180",
+        name="valid_author_coordinates",
+    ),
+    CheckConstraint(
+        "(place_id IS NOT NULL AND name IS NULL "
+        "AND latitude IS NULL AND longitude IS NULL) OR "
+        "(place_id IS NULL AND name IS NOT NULL "
+        "AND latitude IS NOT NULL AND longitude IS NOT NULL)",
+        name="valid_author_stop_source",
+    ),
+)
+
+
+author_route_publications = Table(
+    "author_route_publications",
+    metadata,
+    Column(
+        "route_id",
+        Uuid,
+        ForeignKey("author_routes.id", ondelete="CASCADE"),
+        primary_key=True,
+    ),
+    Column("version", Integer, primary_key=True),
+    Column("payload", JSONB, nullable=False),
+    Column(
+        "published_at",
+        DateTime(timezone=True),
+        nullable=False,
+        server_default=func.now(),
+    ),
+    CheckConstraint("version > 0", name="positive_publication_version"),
 )

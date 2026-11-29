@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field, model_validator
 
 from backend.app.api.schemas.catalog import Attribution
 from backend.app.api.schemas.common import SourceTemplate
-from backend.app.api.schemas.trips import StopInput, TripInput
+from backend.app.api.schemas.trips import TripInput
 from backend.app.application.preferences import TravelPreferences
 from backend.app.domain.itinerary import MAX_PLAN_DAYS, VisitMode
 from backend.app.domain.opening_hours import HoursStatus
@@ -44,8 +44,15 @@ class RebuildRouteInput(PreviewInput):
     expected_revision: int = Field(ge=1)
 
 
-class PlannedStop(StopInput):
+class PlannedStop(BaseModel):
     id: UUID
+    place_id: str | None
+    latitude: float | None = None
+    longitude: float | None = None
+    duration_minutes: int | None
+    notes: str
+    description: str = ""
+    recommendations: str = ""
     name: str
     pinned: bool
     planned_duration_minutes: int
