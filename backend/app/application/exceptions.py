@@ -11,6 +11,11 @@ class InvalidRequestError(ApplicationError):
     status_code = 422
 
 
+class ForbiddenError(ApplicationError):
+    error_code = "forbidden"
+    status_code = 403
+
+
 class ConflictError(ApplicationError):
     error_code = "conflict"
     status_code = 409

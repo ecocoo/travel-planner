@@ -70,8 +70,9 @@ async def replace_itinerary(
     # Null explicitly clears the visit mode. Omitting it preserves existing data.
     for day, input_day in zip(days, data.days, strict=True):
         for stop, input_stop in zip(day["stops"], input_day.stops, strict=True):
-            if "visit_mode" not in input_stop.model_fields_set:
-                del stop["visit_mode"]
+            for key in ("visit_mode", "description", "recommendations"):
+                if key not in input_stop.model_fields_set:
+                    del stop[key]
     return TripDetail.model_validate(
         await service.replace_itinerary(trip_id, guest_id, data.expected_revision, days)
     )

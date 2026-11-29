@@ -23,7 +23,7 @@ async def list_stops(
 ) -> Sequence[RowMapping]:
     result = await connection.execute(
         select(trip_stops, places.c.payload.label("place"))
-        .join(places, trip_stops.c.place_id == places.c.id)
+        .outerjoin(places, trip_stops.c.place_id == places.c.id)
         .where(trip_stops.c.trip_id == trip_id)
         .order_by(trip_stops.c.day_number, trip_stops.c.position)
     )
@@ -75,7 +75,7 @@ async def has_incompatible_stops(
 ) -> bool:
     stop_id = await connection.scalar(
         select(trip_stops.c.id)
-        .join(places, trip_stops.c.place_id == places.c.id)
+        .outerjoin(places, trip_stops.c.place_id == places.c.id)
         .where(
             trip_stops.c.trip_id == trip_id,
             (trip_stops.c.day_number > day_count) | (places.c.city_id != city_id),
@@ -132,6 +132,8 @@ async def read_stop_preferences(
             trip_stops.c.pinned,
             trip_stops.c.visit_mode,
             trip_stops.c.place_id,
+            trip_stops.c.description,
+            trip_stops.c.recommendations,
         ).where(
             trip_stops.c.trip_id == trip_id,
             trip_stops.c.id.in_(stop_ids),

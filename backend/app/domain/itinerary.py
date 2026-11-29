@@ -26,6 +26,9 @@ class Candidate:
     preferred_day: int | None = None
     stored_duration: int | None = None
     needs_booking: bool = False
+    is_custom: bool = False
+    description: str = ""
+    recommendations: str = ""
 
 
 @dataclass(frozen=True, slots=True)

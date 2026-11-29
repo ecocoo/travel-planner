@@ -12,7 +12,12 @@ from backend.app.application.exceptions import (
 )
 from backend.app.domain.route_templates import copy_template_days
 from backend.app.domain.trips import trip_day_count, validate_date_range
-from backend.app.infrastructure.repositories import catalog, route_templates, trips
+from backend.app.infrastructure.repositories import (
+    catalog,
+    publications,
+    route_templates,
+    trips,
+)
 
 
 class TripService:
@@ -132,7 +137,10 @@ class TripService:
             for day in days
             for position, stop in enumerate(day["stops"], start=1)
         ]
-        await self._require_places(trip["city_id"], {row["place_id"] for row in rows})
+        await self._require_places(
+            trip["city_id"],
+            {row["place_id"] for row in rows if row["place_id"] is not None},
+        )
         if await trips.has_foreign_stop(
             self.connection, trip_id, [row["id"] for row in rows]
         ):
@@ -140,7 +148,11 @@ class TripService:
         unspecified = [
             row["id"]
             for row in rows
-            if row.get("pinned") is None or "visit_mode" not in row
+            if row.get("pinned") is None
+            or any(
+                key not in row
+                for key in ("visit_mode", "description", "recommendations")
+            )
         ]
         previous = (
             await trips.read_stop_preferences(self.connection, trip_id, unspecified)
@@ -158,6 +170,13 @@ class TripService:
                     if old is not None and old["place_id"] == row["place_id"]
                     else None
                 )
+            for key in ("description", "recommendations"):
+                if key not in row:
+                    row[key] = (
+                        old[key]
+                        if old is not None and old["place_id"] == row["place_id"]
+                        else ""
+                    )
         await trips.replace_stops(self.connection, trip_id, rows)
 
     async def edit_stop(
@@ -187,7 +206,15 @@ class TripService:
                 row["position"] = position
         elif place_id != stop["place_id"]:
             await self._require_places(trip["city_id"], {place_id})
-            stop.update(place_id=place_id, visit_mode=None)
+            stop.update(
+                place_id=place_id,
+                visit_mode=None,
+                name=None,
+                latitude=None,
+                longitude=None,
+                description="",
+                recommendations="",
+            )
 
         await trips.replace_stops(
             self.connection, trip_id, rows, day_number=stop["day_number"]
@@ -247,3 +274,82 @@ class TripService:
         trip = await self._owned_trip(trip_id, guest_id)
         self._check_revision(trip, expected_revision)
         await trips.remove(self.connection, trip_id)
+
+    async def create_from_publication(
+        self,
+        route_id: UUID,
+        owner_id: UUID,
+        version: int,
+        start: date,
+        end: date | None,
+        title: str | None,
+    ) -> dict[str, Any]:
+        publication = await publications.find_current(self.connection, route_id)
+        if publication is None:
+            raise NotFoundError("Published route not found")
+        if publication["version"] != version:
+            raise ConflictError(
+                "Published route changed. Fetch the current version and retry"
+            )
+        try:
+            finish = end or start + timedelta(days=publication["days_count"] - 1)
+            validate_date_range(start, finish)
+        except (ValueError, OverflowError) as error:
+            raise InvalidRequestError(str(error)) from error
+        if trip_day_count(start, finish) < publication["days_count"]:
+            raise InvalidRequestError(
+                "Trip dates must include all published route days"
+            )
+        await self._require_city(publication["city_id"])
+        trip = await trips.create(
+            self.connection,
+            uuid4(),
+            owner_id,
+            {
+                "title": title or publication["title"],
+                "city_id": publication["city_id"],
+                "start_date": start,
+                "end_date": finish,
+                "source_author_route": {
+                    key: publication[key]
+                    for key in (
+                        "id",
+                        "version",
+                        "author_id",
+                        "author_name",
+                        "title",
+                        "description",
+                        "cover_url",
+                    )
+                },
+            },
+        )
+        days = [
+            {
+                "day_number": day["day_number"],
+                "stops": [
+                    {
+                        **{
+                            key: stop[key]
+                            for key in (
+                                "place_id",
+                                "name",
+                                "latitude",
+                                "longitude",
+                                "description",
+                                "recommendations",
+                                "duration_minutes",
+                                "visit_mode",
+                            )
+                        },
+                        "id": uuid4(),
+                        "notes": "",
+                        "pinned": False,
+                    }
+                    for stop in day["stops"]
+                ],
+            }
+            for day in publication["days"]
+        ]
+        await self._replace_stops(trip, days)
+        return await self._trip_detail(trip)

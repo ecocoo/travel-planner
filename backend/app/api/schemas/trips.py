@@ -1,11 +1,12 @@
 from datetime import date, datetime
 from typing import Self
-from uuid import UUID, uuid4
+from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
+from backend.app.api.schemas.author_routes import AuthorStopInput
 from backend.app.api.schemas.catalog import Attribution, PlaceSummary
-from backend.app.api.schemas.common import SourceTemplate
+from backend.app.api.schemas.common import SourceAuthorRoute, SourceTemplate
 from backend.app.domain.itinerary import VisitMode
 from backend.app.domain.trips import validate_date_range
 
@@ -45,13 +46,9 @@ class TripUpdate(TripInput):
         return self
 
 
-class StopInput(TripInput):
-    id: UUID = Field(default_factory=uuid4)
-    place_id: str = Field(min_length=1, max_length=200)
-    duration_minutes: int | None = Field(default=None, ge=1, le=1440)
+class StopInput(AuthorStopInput):
     notes: str = Field(default="", max_length=2000)
     pinned: bool | None = None
-    visit_mode: VisitMode | None = None
 
 
 class StopPlaceUpdate(TripInput):
@@ -89,16 +86,23 @@ class TripSummary(BaseModel):
     created_at: datetime
     updated_at: datetime
     source_template: SourceTemplate | None = None
+    source_author_route: SourceAuthorRoute | None = None
 
 
 class TripStop(BaseModel):
     id: UUID
+    place_id: str | None
+    name: str | None
+    latitude: float | None
+    longitude: float | None
+    description: str
+    recommendations: str
     position: int
     duration_minutes: int | None
     notes: str
     pinned: bool
     visit_mode: VisitMode | None
-    place: PlaceSummary
+    place: PlaceSummary | None
 
 
 class TripDay(BaseModel):

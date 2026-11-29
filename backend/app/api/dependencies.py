@@ -4,15 +4,18 @@ from typing import Annotated
 from uuid import UUID
 
 import httpx
-from fastapi import Depends
+from fastapi import Depends, Response
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy.engine import RowMapping
 from sqlalchemy.ext.asyncio import AsyncConnection
 
 from backend.app.application.auth import AuthService, resolve_account, resolve_owner
+from backend.app.application.author_routes import AuthorRouteService
 from backend.app.application.catalog import CatalogService
-from backend.app.application.exceptions import InvalidGuestTokenError
+from backend.app.application.exceptions import ForbiddenError, InvalidGuestTokenError
 from backend.app.application.generation import RouteGenerationService
+from backend.app.application.guides import GuideService
+from backend.app.application.published_routes import PublishedRouteService
 from backend.app.application.route_templates import RouteTemplateService
 from backend.app.application.trips import TripService
 from backend.app.config.config import get_settings
@@ -95,3 +98,44 @@ def get_auth_service(connection: AuthTransaction) -> AuthService:
 
 Account = Annotated[RowMapping, Depends(get_account)]
 Auth = Annotated[AuthService, Depends(get_auth_service)]
+
+
+async def get_guide_account(
+    connection: Transaction,
+    response: Response,
+    credentials: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer)],
+) -> RowMapping:
+    account = await resolve_account(
+        connection, credentials.credentials if credentials else None
+    )
+    if account["role"] != "guide":
+        raise ForbiddenError("Enable the guide role to manage a guide profile")
+    response.headers["Cache-Control"] = "no-store"
+    return account
+
+
+def get_guide_service(connection: Transaction) -> GuideService:
+    return GuideService(connection)
+
+
+def get_public_guide_service(connection: ReadConnection) -> GuideService:
+    return GuideService(connection)
+
+
+GuideAccount = Annotated[RowMapping, Depends(get_guide_account)]
+Guides = Annotated[GuideService, Depends(get_guide_service)]
+PublicGuides = Annotated[GuideService, Depends(get_public_guide_service)]
+
+
+def get_author_route_service(connection: Transaction) -> AuthorRouteService:
+    return AuthorRouteService(connection)
+
+
+AuthorRoutes = Annotated[AuthorRouteService, Depends(get_author_route_service)]
+
+
+def get_published_route_service(connection: ReadConnection) -> PublishedRouteService:
+    return PublishedRouteService(connection)
+
+
+PublishedRoutes = Annotated[PublishedRouteService, Depends(get_published_route_service)]
