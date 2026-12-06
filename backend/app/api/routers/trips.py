@@ -11,6 +11,7 @@ from backend.app.api.schemas.trips import (
     StopPlaceUpdate,
     TripCreate,
     TripDetail,
+    TripPlanSave,
     TripSummary,
     TripUpdate,
 )
@@ -75,6 +76,21 @@ async def replace_itinerary(
                     del stop[key]
     return TripDetail.model_validate(
         await service.replace_itinerary(trip_id, guest_id, data.expected_revision, days)
+    )
+
+
+@router.put("/trips/{trip_id}/plan", response_model=TripDetail)
+async def save_trip_plan(
+    trip_id: UUID, data: TripPlanSave, guest_id: Guest, service: Trips
+) -> TripDetail:
+    return TripDetail.model_validate(
+        await service.save_plan(
+            trip_id,
+            guest_id,
+            data.expected_revision,
+            data.plan.model_dump(mode="json"),
+            data.itinerary().model_dump()["days"],
+        )
     )
 
 

@@ -164,6 +164,9 @@ trips = Table(
     Column("revision", Integer, nullable=False, server_default=text("1")),
     Column("source_template", JSONB),
     Column("source_author_route", JSONB),
+    Column("preferences", JSONB),
+    Column("saved_plan", JSONB),
+    Column("plan_stale", Boolean, nullable=False, server_default=text("false")),
     Column(
         "created_at", DateTime(timezone=True), nullable=False, server_default=func.now()
     ),

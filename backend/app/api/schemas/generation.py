@@ -5,8 +5,7 @@ from uuid import UUID
 from pydantic import BaseModel, Field, model_validator
 
 from backend.app.api.schemas.catalog import Attribution
-from backend.app.api.schemas.common import SourceTemplate
-from backend.app.api.schemas.trips import TripInput
+from backend.app.api.schemas.common import SourceTemplate, TripInput
 from backend.app.application.preferences import TravelPreferences
 from backend.app.domain.itinerary import MAX_PLAN_DAYS, VisitMode
 from backend.app.domain.opening_hours import HoursStatus

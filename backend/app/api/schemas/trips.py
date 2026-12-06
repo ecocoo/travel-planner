@@ -1,18 +1,16 @@
-from datetime import date, datetime
-from typing import Self
+from datetime import date, datetime, timedelta
+from typing import Literal, Self
 from uuid import UUID
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, Field, model_validator
 
 from backend.app.api.schemas.author_routes import AuthorStopInput
 from backend.app.api.schemas.catalog import Attribution, PlaceSummary
-from backend.app.api.schemas.common import SourceAuthorRoute, SourceTemplate
+from backend.app.api.schemas.common import SourceAuthorRoute, SourceTemplate, TripInput
+from backend.app.api.schemas.generation import RoutePreview
+from backend.app.application.preferences import TravelPreferences
 from backend.app.domain.itinerary import VisitMode
 from backend.app.domain.trips import validate_date_range
-
-
-class TripInput(BaseModel):
-    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
 
 class GuestSession(BaseModel):
@@ -25,6 +23,7 @@ class TripCreate(TripInput):
     city_id: str = Field(min_length=1, max_length=100)
     start_date: date
     end_date: date
+    preferences: TravelPreferences | None = None
 
     @model_validator(mode="after")
     def validate_dates(self) -> Self:
@@ -38,6 +37,7 @@ class TripUpdate(TripInput):
     city_id: str | None = Field(default=None, min_length=1, max_length=100)
     start_date: date | None = None
     end_date: date | None = None
+    preferences: TravelPreferences | None = None
 
     @model_validator(mode="after")
     def reject_null_changes(self) -> Self:
@@ -76,6 +76,59 @@ class ItineraryUpdate(TripInput):
         return self
 
 
+class TripPlanSave(TripInput):
+    expected_revision: int = Field(ge=1)
+    plan: RoutePreview
+
+    def itinerary(self) -> ItineraryUpdate:
+        return ItineraryUpdate(
+            expected_revision=self.expected_revision,
+            days=[
+                DayInput(
+                    day_number=day.day_number,
+                    stops=[
+                        StopInput(
+                            id=stop.id,
+                            place_id=stop.place_id,
+                            name=stop.name if stop.place_id is None else None,
+                            latitude=stop.latitude if stop.place_id is None else None,
+                            longitude=stop.longitude if stop.place_id is None else None,
+                            duration_minutes=stop.duration_minutes,
+                            notes=stop.notes,
+                            pinned=stop.pinned,
+                            visit_mode=stop.visit_mode,
+                            description=stop.description,
+                            recommendations=stop.recommendations,
+                        )
+                        for stop in day.stops
+                    ],
+                )
+                for day in self.plan.days
+            ],
+        )
+
+    @model_validator(mode="after")
+    def validate_program(self) -> Self:
+        self.itinerary()
+        days = self.plan.days
+        if not 1 <= len(days) <= 14:
+            raise ValueError("A saved plan must contain 1 to 14 days")
+        if [day.day_number for day in days] != list(range(1, len(days) + 1)):
+            raise ValueError("Plan days must be consecutive and ordered")
+        if any(
+            day.date != days[0].date + timedelta(days=index)
+            for index, day in enumerate(days)
+        ):
+            raise ValueError("Plan dates must be consecutive")
+        return self
+
+
+class SavedTripPlan(BaseModel):
+    saved_at: datetime
+    status: Literal["current", "stale"]
+    result: RoutePreview
+
+
 class TripSummary(BaseModel):
     id: UUID
     title: str
@@ -87,6 +140,8 @@ class TripSummary(BaseModel):
     updated_at: datetime
     source_template: SourceTemplate | None = None
     source_author_route: SourceAuthorRoute | None = None
+    preferences: TravelPreferences | None = None
+    plan_status: Literal["none", "current", "stale"] = "none"
 
 
 class TripStop(BaseModel):
@@ -113,4 +168,5 @@ class TripDay(BaseModel):
 
 class TripDetail(TripSummary):
     days: list[TripDay]
+    saved_plan: SavedTripPlan | None = None
     attribution: Attribution = Field(default_factory=Attribution)

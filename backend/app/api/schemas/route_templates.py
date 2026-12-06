@@ -4,8 +4,7 @@ from typing import Self
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from backend.app.api.schemas.catalog import Attribution, PlaceSummary
-from backend.app.api.schemas.common import SourceTemplate
-from backend.app.api.schemas.trips import TripInput
+from backend.app.api.schemas.common import SourceTemplate, TripInput
 from backend.app.domain.itinerary import VisitMode
 from backend.app.domain.trips import validate_date_range
 

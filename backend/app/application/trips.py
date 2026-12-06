@@ -1,4 +1,4 @@
-from datetime import date, timedelta
+from datetime import UTC, date, datetime, timedelta
 from typing import Any
 from uuid import UUID, uuid4
 
@@ -10,6 +10,7 @@ from backend.app.application.exceptions import (
     InvalidRequestError,
     NotFoundError,
 )
+from backend.app.application.preferences import TravelPreferences
 from backend.app.domain.route_templates import copy_template_days
 from backend.app.domain.trips import trip_day_count, validate_date_range
 from backend.app.infrastructure.repositories import (
@@ -57,10 +58,43 @@ class TripService:
         ]
         for stop in await trips.list_stops(self.connection, trip["id"]):
             days[stop["day_number"] - 1]["stops"].append(dict(stop))
-        return {**trip, "days": days}
+        status = self._plan_status(trip)
+        saved_plan = trip["saved_plan"]
+        return {
+            **trip,
+            "days": days,
+            "plan_status": status,
+            "saved_plan": {**saved_plan, "status": status} if saved_plan else None,
+        }
+
+    @staticmethod
+    def _plan_status(trip: RowMapping) -> str:
+        if trip["saved_plan"] is None:
+            return "none"
+        return "stale" if trip["plan_stale"] else "current"
+
+    async def _require_preferences(self, preferences: dict[str, Any] | None) -> None:
+        if preferences is None:
+            return
+        category_ids = {
+            row["id"] for row in await catalog.list_categories(self.connection)
+        }
+        chosen = set(preferences["preferred_categories"]) | set(
+            preferences["excluded_categories"]
+        )
+        if chosen - category_ids:
+            raise InvalidRequestError("Preferences contain an unknown category ID")
 
     async def create_trip(self, guest_id: UUID, data: dict[str, Any]) -> dict[str, Any]:
         await self._require_city(data["city_id"])
+        if data.get("preferences") is not None:
+            data = {
+                **data,
+                "preferences": TravelPreferences.model_validate(
+                    data["preferences"]
+                ).model_dump(mode="json"),
+            }
+        await self._require_preferences(data.get("preferences"))
         trip = await trips.create(self.connection, uuid4(), guest_id, data)
         return await self._trip_detail(trip)
 
@@ -70,7 +104,14 @@ class TripService:
         records, total = await trips.list_owned(
             self.connection, guest_id, limit, offset
         )
-        return {"items": records, "total": total, "limit": limit, "offset": offset}
+        return {
+            "items": [
+                {**row, "plan_status": self._plan_status(row)} for row in records
+            ],
+            "total": total,
+            "limit": limit,
+            "offset": offset,
+        }
 
     async def get_trip(self, trip_id: UUID, guest_id: UUID) -> dict[str, Any]:
         return await self._trip_detail(await self._owned_trip(trip_id, guest_id))
@@ -84,6 +125,13 @@ class TripService:
     ) -> dict[str, Any]:
         trip = await self._owned_trip(trip_id, guest_id)
         self._check_revision(trip, expected_revision)
+        if "preferences" in changes:
+            changes = {
+                **changes,
+                "preferences": TravelPreferences.model_validate(
+                    changes["preferences"]
+                ).model_dump(mode="json"),
+            }
         merged = {**trip, **changes}
         start, end = merged["start_date"], merged["end_date"]
         try:
@@ -98,6 +146,14 @@ class TripService:
                 "Existing stops conflict with the new dates or city. "
                 "Update the itinerary first"
             )
+        if "preferences" in changes:
+            await self._require_preferences(changes["preferences"])
+        calculation_changed = any(
+            key in changes and changes[key] != trip[key]
+            for key in ("city_id", "start_date", "end_date", "preferences")
+        )
+        if calculation_changed and trip["saved_plan"] is not None:
+            changes = {**changes, "plan_stale": True}
         updated = await trips.update_trip(
             self.connection, trip_id, trip["revision"], changes
         )
@@ -114,7 +170,58 @@ class TripService:
         self._check_revision(trip, expected_revision)
         await self._replace_stops(trip, days)
         updated = await trips.update_trip(
-            self.connection, trip_id, trip["revision"], {}
+            self.connection,
+            trip_id,
+            trip["revision"],
+            {"plan_stale": trip["saved_plan"] is not None},
+        )
+        return await self._trip_detail(updated)
+
+    async def save_plan(
+        self,
+        trip_id: UUID,
+        owner_id: UUID,
+        expected_revision: int,
+        plan: dict[str, Any],
+        days: list[dict[str, Any]],
+    ) -> dict[str, Any]:
+        trip = await self._owned_trip(trip_id, owner_id)
+        self._check_revision(trip, expected_revision)
+        if plan["trip_id"] is not None and plan["trip_id"] != str(trip_id):
+            raise InvalidRequestError("The preview belongs to another trip")
+        if (
+            plan["expected_revision"] is not None
+            and plan["expected_revision"] != expected_revision
+        ):
+            raise ConflictError("Preview is outdated. Rebuild the trip and retry")
+        expected_dates = [
+            (trip["start_date"] + timedelta(days=index)).isoformat()
+            for index in range(trip_day_count(trip["start_date"], trip["end_date"]))
+        ]
+        if (
+            plan["city_id"] != trip["city_id"]
+            or [day["date"] for day in plan["days"]] != expected_dates
+        ):
+            raise InvalidRequestError("Preview city and dates must match the trip")
+        if plan["timezone"] != await catalog.find_city_timezone(
+            self.connection, trip["city_id"]
+        ):
+            raise InvalidRequestError("Preview timezone must match the trip city")
+        await self._require_preferences(plan["preferences"])
+        await self._replace_stops(trip, days)
+        updated = await trips.update_trip(
+            self.connection,
+            trip_id,
+            trip["revision"],
+            {
+                "preferences": plan["preferences"],
+                "source_template": plan["template"] or trip["source_template"],
+                "saved_plan": {
+                    "saved_at": datetime.now(UTC).isoformat(),
+                    "result": plan,
+                },
+                "plan_stale": False,
+            },
         )
         return await self._trip_detail(updated)
 
@@ -220,7 +327,10 @@ class TripService:
             self.connection, trip_id, rows, day_number=stop["day_number"]
         )
         updated = await trips.update_trip(
-            self.connection, trip_id, trip["revision"], {}
+            self.connection,
+            trip_id,
+            trip["revision"],
+            {"plan_stale": trip["saved_plan"] is not None},
         )
         return await self._trip_detail(updated)
 

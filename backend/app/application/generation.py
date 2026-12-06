@@ -326,6 +326,14 @@ class RouteGenerationService:
                 raise NotFoundError("Trip not found")
             if trip["revision"] != revision:
                 raise ConflictError("Trip changed. Fetch the latest revision and retry")
+            if (
+                data.wishes is None
+                and data.preferences is None
+                and trip["preferences"] is not None
+            ):
+                data = PreferenceInput(
+                    None, TravelPreferences.model_validate(trip["preferences"])
+                )
             pinned = [
                 row
                 for row in await trips.list_stops(connection, trip_id)
