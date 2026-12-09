@@ -1,4 +1,5 @@
 import json
+import re
 from asyncio import run
 from collections.abc import AsyncIterator, Callable
 from contextlib import asynccontextmanager
@@ -11,7 +12,7 @@ import pytest
 from sqlalchemy.ext.asyncio import AsyncConnection
 
 from backend.app.api.dependencies import get_preview_guest, get_route_generation_service
-from backend.app.application.generation import RouteGenerationService
+from backend.app.application.generation import RouteGenerationService, matches_place
 from backend.app.config.config import Settings
 from backend.app.infrastructure.repositories import catalog
 from backend.app.main import create_app
@@ -99,6 +100,15 @@ def test_text_preferences_use_ollama_and_directed_walking_matrix(
             payload = json.loads(request.content)
             assert payload["stream"] is False
             assert payload["format"]["additionalProperties"] is False
+            properties = payload["format"]["properties"]
+            for name, default in (("day_start", "09:00"), ("day_end", "19:00")):
+                time_schema = properties[name]
+                assert "format" not in time_schema
+                assert time_schema["default"] == default
+                pattern = time_schema["pattern"]
+                assert re.fullmatch(pattern, "23:59")
+                for invalid_time in ("10:30:00.000Z", "10:30+03:00", "24:00"):
+                    assert not re.fullmatch(pattern, invalid_time)
             assert set(json.loads(payload["messages"][1]["content"])["categories"]) == {
                 "art",
                 "walking",
@@ -167,6 +177,22 @@ def test_osrm_no_table_does_not_estimate_an_unreachable_leg(
     plan = result.json()
     assert plan["routing_source"] == "osrm"
     assert plan["metrics"]["scheduled_visits"] == 1
+
+
+@pytest.mark.parametrize(
+    "term,expected",
+    [
+        ("kazan-kul-sharif", True),
+        ("кул шариф", True),
+        ("Кул-Шариф", True),
+        ("Кул\u2011Шариф", True),
+        ("Кул - Шариф", True),
+        ("-", False),
+    ],
+)
+def test_named_preference_matches_catalog_place(term: str, expected: bool) -> None:
+    place = {"id": "kazan-kul-sharif", "name": "Мечеть Кул Шариф"}
+    assert matches_place(term, place) is expected
 
 
 @pytest.mark.parametrize(

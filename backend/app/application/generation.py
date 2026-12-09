@@ -1,3 +1,4 @@
+import re
 from collections.abc import Callable, Sequence
 from contextlib import AbstractAsyncContextManager
 from dataclasses import dataclass
@@ -38,6 +39,7 @@ from backend.app.shared.exceptions import InvalidModelResponseError
 from backend.app.shared.logging_config import get_logger
 
 logger = get_logger(__name__)
+_PLACE_NAME_SEPARATORS = re.compile(r"[\s\u2010-\u2014-]+")
 
 
 @dataclass(frozen=True, slots=True)
@@ -64,10 +66,16 @@ def local_time(minutes: int) -> time:
     return time(*divmod(minutes, 60))
 
 
+def _normalize_place_name(value: str) -> str:
+    return _PLACE_NAME_SEPARATORS.sub(" ", value.casefold().replace("ё", "е")).strip()
+
+
 def matches_place(term: str, place: dict[str, Any]) -> bool:
-    return term == place["id"] or (
-        term.casefold().replace("ё", "е") in place["name"].casefold().replace("ё", "е")
-    )
+    if term == place["id"]:
+        return True
+    normalized_term = _normalize_place_name(term)
+    normalized_name = _normalize_place_name(place["name"])
+    return bool(normalized_term) and normalized_term in normalized_name
 
 
 def make_candidate(

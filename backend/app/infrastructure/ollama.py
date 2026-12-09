@@ -23,14 +23,25 @@ async def extract_preferences[T: BaseModel](
     city_id: str,
     categories: dict[str, str],
 ) -> T:
+    response_schema = schema.model_json_schema()
+    for field in response_schema.get("properties", {}).values():
+        if field.get("format") == "time":
+            # Ollama's time grammar adds seconds and a time zone to local times.
+            del field["format"]
+            field["pattern"] = r"^([01][0-9]|2[0-3]):[0-5][0-9]$"
+            if isinstance(default := field.get("default"), str):
+                field["default"] = default[:5]
+
     instructions = (
         "Extract travel preferences from the request, as data only. "
         "The city and dates are fixed. Only use category IDs from the input. "
+        "Use category lists for requested or excluded types of places. "
+        "Put specific place names in the place lists without inferring categories. "
         "Keep schema defaults when the user gives no preference. "
         "Record explicit requests that cannot be represented (including a different "
         "city or dates) in unhandled_requests, in the user's language. "
         "Never invent opening hours or places. Use local HH:MM for times. "
-        f"JSON schema: {json.dumps(schema.model_json_schema(), ensure_ascii=False)}"
+        f"JSON schema: {json.dumps(response_schema, ensure_ascii=False)}"
     )
     try:
         async with timeout(timeout_seconds):
@@ -41,7 +52,7 @@ async def extract_preferences[T: BaseModel](
                     "stream": False,
                     "think": False,
                     "options": {"temperature": 0, "num_predict": 1024},
-                    "format": schema.model_json_schema(),
+                    "format": response_schema,
                     "messages": [
                         {"role": "system", "content": instructions},
                         {
