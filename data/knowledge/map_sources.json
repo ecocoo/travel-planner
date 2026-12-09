@@ -1,0 +1,3551 @@
+{
+  "provider": "OpenStreetMap",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "license_url": "https://www.openstreetmap.org/copyright",
+  "checked_on": "2026-11-21",
+  "cities": [
+    {
+      "city_id": "moscow",
+      "city_name": "Москва",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        55.701659,
+        37.529221,
+        55.800473,
+        37.7048
+      ],
+      "centre": {
+        "latitude": 55.75106597511534,
+        "longitude": 37.61701047420502
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:25][bbox:55.701659,37.529221,55.800473,37.7048];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "objects": 1957,
+      "osm_base_timestamp": "2026-11-21T15:35:18Z",
+      "content_sha256": "6858bb423274adf22032df43effdc8c736943f898e10dd0c7c39f1354d326276",
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            55.720369369369365,
+            37.56357365381643,
+            55.78163063063063,
+            37.67242634618358
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/moscow-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "aae3f1650121c9e274f487c29c2cebc32e8593de230b5e1e10c766de9f7502a9",
+          "eligible_objects": 4753,
+          "boundary_verified": false
+        }
+      ]
+    },
+    {
+      "city_id": "saint-petersburg",
+      "city_name": "Санкт-Петербург",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        59.888837,
+        30.219196,
+        59.987652,
+        30.416456
+      ],
+      "centre": {
+        "latitude": 59.938244523813,
+        "longitude": 30.317826
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:25][bbox:59.888837,30.219196,59.987652,30.416456];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "objects": 1451,
+      "osm_base_timestamp": "2026-11-21T15:36:21Z",
+      "content_sha256": "ceebaff55be05da33a86015e6c7e14fca9ca41e64ca78273b9b6494af1caff68",
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            59.90436936936937,
+            30.258858838651253,
+            59.965630630630635,
+            30.381141161348747
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/saint_petersburg-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "e08929a18eb89bd8e9602a179eca1b0bf700484d250e07dd574aad83803af19f",
+          "eligible_objects": 4217,
+          "boundary_verified": false
+        }
+      ]
+    },
+    {
+      "city_id": "novosibirsk",
+      "city_name": "Новосибирск",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        54.973299,
+        82.83859,
+        55.072113,
+        83.010964
+      ],
+      "centre": {
+        "latitude": 55.022706,
+        "longitude": 82.924777
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:25][bbox:54.973299,82.83859,55.072113,83.010964];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "objects": 239,
+      "osm_base_timestamp": "2026-11-21T15:37:21Z",
+      "content_sha256": "730d6e2e43975955a7971fea1ac9001479b20a41c589ddb4f6ff0a09e9767316",
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            55.000369369369366,
+            82.86855582091144,
+            55.06163063063063,
+            82.97544417908856
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/novosibirsk_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "7c54cc6bf742774eabe12878ecac41e78bd97e7d92a3dc8d766774770e084ac3",
+          "eligible_objects": 651,
+          "boundary_verified": false
+        }
+      ]
+    },
+    {
+      "city_id": "yekaterinburg",
+      "city_name": "Екатеринбург",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        56.8,
+        60.54,
+        56.88,
+        60.68
+      ],
+      "centre": {
+        "latitude": 56.838405,
+        "longitude": 60.60649216175079
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:20];(nwr(56.8,60.54,56.88,60.68)[amenity=restaurant][name];nwr(56.8,60.54,56.88,60.68)[tourism=viewpoint][name];nwr(56.8,60.54,56.88,60.68)[leisure=sports_centre][name];nwr(56.8,60.54,56.88,60.68)[leisure=park][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:56.788998,60.516169,56.887812,60.696816];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=40)"
+        }
+      ],
+      "note": "Использована ранее успешно прочитанная небольшая выборка Екатеринбурга.",
+      "objects": 321,
+      "osm_base_timestamp": "2026-11-21T15:33:07Z",
+      "content_sha256": "0bf91a16ede9e2d5131b0b93c80aa4b20ad13d3502f8b5d1d03d3bc082c27fdb",
+      "supplementary_extracts": [
+        {
+          "scope": "district",
+          "bbox": [
+            56.791,
+            60.594,
+            56.807,
+            60.62
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "0178f7c523c0cffd5cbcd4a443c110e223ef46617221ffabd6b23848be9259ab",
+          "eligible_objects": 19,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.804,
+            60.626,
+            56.82,
+            60.652
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "0dd44d32c276d2d1808948dc287e33ed0dd3e2e08952d8f60276cca62168dedf",
+          "eligible_objects": 59,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.78,
+            60.63,
+            56.794,
+            60.65
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "bfe6bdf12dbe7b26b8f87542173e3a9bce951027d08ab7587063cdec0b4681fb",
+          "eligible_objects": 14,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.846,
+            60.66,
+            56.862,
+            60.686
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "d9233c35a4b3240d0c47ac8fd7782b2ebfb4dfacff95d9c2ac049564e2ca121f",
+          "eligible_objects": 17,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.757,
+            60.64,
+            56.773,
+            60.666
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "45ac6c81cf61ed393ae7271825bb75efe46281575ffa16dcdfb78c6b0463aaf8",
+          "eligible_objects": 2,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.879,
+            60.57,
+            56.895,
+            60.596
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "0b652f72ee86ee2d0982afbba482cd63e4129d08fd53e791770c4c3f5079e578",
+          "eligible_objects": 34,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.837,
+            60.581,
+            56.851,
+            60.601
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "a59d2ff5c4da7756adf54eb7de56b3b47f13bf72c483d729d145e4cedad6e7b9",
+          "eligible_objects": 89,
+          "boundary_verified": false
+        },
+        {
+          "scope": "small_city_centre_block",
+          "bbox": [
+            56.83,
+            60.592,
+            56.846,
+            60.618
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "ac2561687da0ef4da78c952e2918b7cf80c70014a8620b2b3dd1a5b23d0f02a3",
+          "eligible_objects": 374,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.827,
+            60.585,
+            56.847,
+            60.615
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "775c21530049fa4e94b9b4856da175ffcc93232ad91f53693ec6e26ccc10a292",
+          "eligible_objects": 464,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.894,
+            60.606,
+            56.91,
+            60.63
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "d2d24dfbaa1056b2e735385a87c6c4e98f499bc22e6f309aa3119914c62de102",
+          "eligible_objects": 20,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.858,
+            60.625,
+            56.874,
+            60.649
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "9b29e9ad914c77fb9c5659e076e662e7278db778e44df8b843644c2c9a43a4d2",
+          "eligible_objects": 16,
+          "boundary_verified": false
+        },
+        {
+          "scope": "district",
+          "bbox": [
+            56.827,
+            60.534,
+            56.843,
+            60.558
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "f247e28819d92a7c0d01015d211db542831963133d328b7e536bd857210acd41",
+          "eligible_objects": 33,
+          "boundary_verified": false
+        },
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            56.79295495495496,
+            60.52265196575448,
+            56.883045045045044,
+            60.68734803424552
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/ural_federal_district/sverdlovsk_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "6027d5489fa385aff752478d86fe91bc73113109604f062208d2cb1a09b2d23c",
+          "eligible_objects": 1324,
+          "boundary_verified": false
+        }
+      ]
+    },
+    {
+      "city_id": "kazan",
+      "city_name": "Казань",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        55.791979,
+        49.105141,
+        55.803979,
+        49.129141
+      ],
+      "centre": {
+        "latitude": 55.79797855624818,
+        "longitude": 49.11714141973568
+      },
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "query": "https://api.openstreetmap.org/api/0.6/map?bbox=49.105141%2C55.791979%2C49.129141%2C55.803979",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:55.748571,49.029246,55.847386,49.205037];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bbbox%3A55.748571%2C49.029246%2C55.847386%2C49.205037%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Bamenity%3Dmarketplace%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bna"
+        },
+        {
+          "query": "[out:json][timeout:20][bbox:55.748571,49.029246,55.847386,49.205037];(nwr[amenity=restaurant][name];nwr[tourism=viewpoint][name];nwr[leisure=sports_centre][name];nwr[leisure=park][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A20%5D%5Bbbox%3A55.748571%2C49.029246%2C55.847386%2C49.205037%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bname%5D%3Bnwr%5Bleisure%3Dsports_centre%5D%5B",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "bbox": [
+            55.748571,
+            49.029246,
+            55.847386,
+            49.205037
+          ]
+        }
+      ],
+      "objects": 155,
+      "method": "osm_api_bbox_xml",
+      "content_sha256": "7450bc47937c82db67786120fad8647d70bccedb29010dc3a1b6ef6487ff9997",
+      "response_sha256": "12f7d664203d72726893840723a98a0287eba7b56729b3415cf255619bcd645d",
+      "note": "Резервная небольшая выборка центрального квартала после сбоев Overpass. Геометрия части relation отсутствует. Полный охват города требует следующей выгрузки."
+    },
+    {
+      "city_id": "nizhny-novgorod",
+      "city_name": "Нижний Новгород",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        56.27447,
+        43.910518,
+        56.373284,
+        44.088723
+      ],
+      "centre": {
+        "latitude": 56.323876999999996,
+        "longitude": 43.99962065889548
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:25][bbox:56.27447,43.910518,56.373284,44.088723];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "objects": 297,
+      "osm_base_timestamp": "2026-11-21T15:38:20Z",
+      "content_sha256": "f78dce15c38d36ca40bba02a78f07c181ce36cfc27f51798e01a985e5977d1e1"
+    },
+    {
+      "city_id": "chelyabinsk",
+      "city_name": "Челябинск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        55.156059,
+        61.390008,
+        55.168059,
+        61.414008
+      ],
+      "centre": {
+        "latitude": 55.16205936179563,
+        "longitude": 61.40200779762267
+      },
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "query": "https://api.openstreetmap.org/api/0.6/map?bbox=61.390008%2C55.156059%2C61.414008%2C55.168059",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:55.112652,61.315519,55.211466,61.488496];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bbbox%3A55.112652%2C61.315519%2C55.211466%2C61.488496%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Bamenity%3Dmarketplace%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bna"
+        },
+        {
+          "query": "[out:json][timeout:20][bbox:55.112652,61.315519,55.211466,61.488496];(nwr[amenity=restaurant][name];nwr[tourism=viewpoint][name];nwr[leisure=sports_centre][name];nwr[leisure=park][name];);out center tags;",
+          "status": "failed",
+          "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=35)",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "bbox": [
+            55.112652,
+            61.315519,
+            55.211466,
+            61.488496
+          ]
+        }
+      ],
+      "objects": 79,
+      "method": "osm_api_bbox_xml",
+      "content_sha256": "71f7dcdf6b3d1b90b44d9ca7f0ab614242e8298bd2f2d0956ea364dc10ea0a29",
+      "response_sha256": "679e448426c735112482181c154459686d88cb406e29f0118e8ce6d047e34797",
+      "note": "Резервная небольшая выборка центрального квартала после сбоев Overpass. Геометрия части relation отсутствует. Полный охват города требует следующей выгрузки.",
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            55.129369369369364,
+            61.34738308454904,
+            55.19063063063063,
+            61.45461691545097
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/ural_federal_district/chelyabinsk_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "bf79e39318b36830cff3c8de43ea849648a03a57d78b0cc1e1aff27e09fbc715",
+          "eligible_objects": 647,
+          "boundary_verified": false
+        }
+      ]
+    },
+    {
+      "city_id": "samara",
+      "city_name": "Самара",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        53.145364,
+        50.025763,
+        53.244178,
+        50.190702
+      ],
+      "centre": {
+        "latitude": 53.19477120544957,
+        "longitude": 50.108232496096605
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:20][bbox:53.145364,50.025763,53.244178,50.190702];(nwr[amenity=restaurant][name];nwr[tourism=viewpoint][name];nwr[leisure=sports_centre][name];nwr[leisure=park][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:53.145364,50.025763,53.244178,50.190702];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bbbox%3A53.145364%2C50.025763%2C53.244178%2C50.190702%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Bamenity%3Dmarketplace%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bna"
+        }
+      ],
+      "objects": 160,
+      "osm_base_timestamp": "2026-11-21T15:42:27Z",
+      "content_sha256": "e383198eda07d3396945991737cacbadc88f4277356a86257083f7dfede79053"
+    },
+    {
+      "city_id": "ufa",
+      "city_name": "Уфа",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.720112,
+        55.939458,
+        54.732112,
+        55.963458
+      ],
+      "centre": {
+        "latitude": 54.7261115,
+        "longitude": 55.95145806402206
+      },
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "query": "https://api.openstreetmap.org/api/0.6/map?bbox=55.939458%2C54.720112%2C55.963458%2C54.732112",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:54.676704,55.865902,54.775519,56.037014];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bbbox%3A54.676704%2C55.865902%2C54.775519%2C56.037014%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Bamenity%3Dmarketplace%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bna"
+        },
+        {
+          "query": "[out:json][timeout:20][bbox:54.676704,55.865902,54.775519,56.037014];(nwr[amenity=restaurant][name];nwr[tourism=viewpoint][name];nwr[leisure=sports_centre][name];nwr[leisure=park][name];);out center tags;",
+          "status": "failed",
+          "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=35)",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "bbox": [
+            54.676704,
+            55.865902,
+            54.775519,
+            56.037014
+          ]
+        }
+      ],
+      "objects": 143,
+      "method": "osm_api_bbox_xml",
+      "content_sha256": "0c7013153436c371cb2b46131683956a4813adca83d2b56ed5fdc56f59d9e7cc",
+      "response_sha256": "ab9659c7bd5c1809ee20c222db77fff500c002fd25948ae3b2e3484f15663116",
+      "note": "Резервная небольшая выборка центрального квартала после сбоев Overpass. Геометрия части relation отсутствует. Полный охват города требует следующей выгрузки."
+    },
+    {
+      "city_id": "krasnoyarsk",
+      "city_name": "Красноярск",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        55.962442,
+        92.784501,
+        56.061256,
+        92.961264
+      ],
+      "centre": {
+        "latitude": 56.011849,
+        "longitude": 92.8728825
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:25][bbox:55.962442,92.784501,56.061256,92.961264];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "objects": 158,
+      "osm_base_timestamp": "2026-11-21T15:39:20Z",
+      "content_sha256": "166f626561eb68aad41e7cce277f12216cd373777da11546f64a9679563d9e1a"
+    },
+    {
+      "city_id": "krasnodar",
+      "city_name": "Краснодар",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        44.975457,
+        38.904844,
+        45.074271,
+        39.04465
+      ],
+      "centre": {
+        "latitude": 45.024864,
+        "longitude": 38.974747
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:25][bbox:44.975457,38.904844,45.074271,39.04465];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "objects": 245,
+      "osm_base_timestamp": "2026-11-21T15:39:20Z",
+      "content_sha256": "2237668d77568b842bd483652b9e528be3c1303ad48fb8347e064dee757bdfc0"
+    },
+    {
+      "city_id": "rostov-on-don",
+      "city_name": "Ростов-на-Дону",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        47.219738,
+        39.710849,
+        47.231738,
+        39.734849
+      ],
+      "centre": {
+        "latitude": 47.225738,
+        "longitude": 39.722849
+      },
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "query": "https://api.openstreetmap.org/api/0.6/map?bbox=39.710849%2C47.219738%2C39.734849%2C47.231738",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:47.176331,39.650096,47.275145,39.795602];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bbbox%3A47.176331%2C39.650096%2C47.275145%2C39.795602%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Bamenity%3Dmarketplace%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bna",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "bbox": [
+            47.176331,
+            39.650096,
+            47.275145,
+            39.795602
+          ]
+        }
+      ],
+      "objects": 129,
+      "method": "osm_api_bbox_xml",
+      "content_sha256": "97583d50dd2cd25ea1e12f3a00b347e94ccbdbe65b82cee2b5868e9b3eac0961",
+      "response_sha256": "50ae0fd5d91aef1b7ad0e924d038a14300db91ca8e71560e7fb5db63596c608a",
+      "note": "Резервная небольшая выборка центрального квартала после сбоев Overpass. Геометрия части relation отсутствует. Полный охват города требует следующей выгрузки."
+    },
+    {
+      "city_id": "omsk",
+      "city_name": "Омск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.978445,
+        73.361594,
+        54.990445,
+        73.385594
+      ],
+      "centre": {
+        "latitude": 54.984445,
+        "longitude": 73.37359366062634
+      },
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "query": "https://api.openstreetmap.org/api/0.6/map?bbox=73.361594%2C54.978445%2C73.385594%2C54.990445",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:54.935038,73.287488,55.033852,73.459699];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bbbox%3A54.935038%2C73.287488%2C55.033852%2C73.459699%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Bamenity%3Dmarketplace%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bna",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "bbox": [
+            54.935038,
+            73.287488,
+            55.033852,
+            73.459699
+          ]
+        }
+      ],
+      "objects": 104,
+      "method": "osm_api_bbox_xml",
+      "content_sha256": "20b7909d1f6ec21896922fd8bd005da0de22fcea3e41ddf9bf8e226bf7bc0686",
+      "response_sha256": "abeeaa4743846baccca665fb7abea01d0cd4eb7648c4ea9fb69099ad0cf765b4",
+      "note": "Резервная небольшая выборка центрального квартала после сбоев Overpass. Геометрия части relation отсутствует. Полный охват города требует следующей выгрузки."
+    },
+    {
+      "city_id": "voronezh",
+      "city_name": "Воронеж",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        51.660149,
+        39.192819,
+        51.672149,
+        39.216819
+      ],
+      "centre": {
+        "latitude": 51.66614900788697,
+        "longitude": 39.204819
+      },
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "query": "https://api.openstreetmap.org/api/0.6/map?bbox=39.192819%2C51.660149%2C39.216819%2C51.672149",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:51.616742,39.125161,51.715556,39.284477];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bbbox%3A51.616742%2C39.125161%2C51.715556%2C39.284477%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Bamenity%3Dmarketplace%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bna",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "bbox": [
+            51.616742,
+            39.125161,
+            51.715556,
+            39.284477
+          ]
+        }
+      ],
+      "objects": 133,
+      "method": "osm_api_bbox_xml",
+      "content_sha256": "8f4b6dd1d6d4c8a965856aa6dd2dc3296e57f8da75a7d9732ab54e867aad7067",
+      "response_sha256": "fd9b3b187fa67ba60fe4d03e7a71d34b6b52ceae03f3ce445611ae2387309d48",
+      "note": "Резервная небольшая выборка центрального квартала после сбоев Overpass. Геометрия части relation отсутствует. Полный охват города требует следующей выгрузки."
+    },
+    {
+      "city_id": "perm",
+      "city_name": "Пермь",
+      "scope": "city_centre_bbox",
+      "boundary_verified": false,
+      "bbox": [
+        57.962283,
+        56.150322,
+        58.061098,
+        56.336853
+      ],
+      "centre": {
+        "latitude": 58.011690456495614,
+        "longitude": 56.243587500000004
+      },
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "query": "[out:json][timeout:25][bbox:57.962283,56.150322,58.061098,56.336853];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "objects": 198,
+      "osm_base_timestamp": "2026-11-21T15:40:21Z",
+      "content_sha256": "ac1eb4a8f8b526e346d76bcfef974e3ffc673781f4c59153bcffa5308e153c02"
+    },
+    {
+      "city_id": "volgograd",
+      "city_name": "Волгоград",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        48.705336,
+        44.504679,
+        48.717336,
+        44.528679
+      ],
+      "centre": {
+        "latitude": 48.711336,
+        "longitude": 44.516679
+      },
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "query": "https://api.openstreetmap.org/api/0.6/map?bbox=44.504679%2C48.705336%2C44.528679%2C48.717336",
+      "checked_on": "2026-11-21",
+      "status": "ok",
+      "previous_attempts": [
+        {
+          "query": "[out:json][timeout:25][bbox:48.661929,44.441803,48.760743,44.591555];(nwr[amenity=restaurant][name];nwr[amenity=marketplace][name];nwr[tourism=viewpoint][name];nwr[tourism=zoo][name];nwr[tourism=theme_park][name];nwr[tourism=aquarium][name];nwr[leisure=park][name];nwr[leisure=sports_centre][name];nwr[leisure=water_park][name];nwr[leisure=ice_rink][name];nwr[shop=gift][name];);out center tags;",
+          "status": "failed",
+          "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bbbox%3A48.661929%2C44.441803%2C48.760743%2C44.591555%5D%3B%28nwr%5Bamenity%3Drestaurant%5D%5Bname%5D%3Bnwr%5Bamenity%3Dmarketplace%5D%5Bname%5D%3Bnwr%5Btourism%3Dviewpoint%5D%5Bna",
+          "endpoint": "https://overpass-api.de/api/interpreter",
+          "bbox": [
+            48.661929,
+            44.441803,
+            48.760743,
+            44.591555
+          ]
+        }
+      ],
+      "objects": 86,
+      "method": "osm_api_bbox_xml",
+      "content_sha256": "5642f7adecada195d7a32dac2521655e6c02920273ea055354831eeb79ef3a2e",
+      "response_sha256": "966e89a9d148902fb873c92727f7b17959d0996f2ea991fd3fabc011c3961ffc",
+      "note": "Резервная небольшая выборка центрального квартала после сбоев Overpass. Геометрия части relation отсутствует. Полный охват города требует следующей выгрузки."
+    },
+    {
+      "city_id": "saratov",
+      "city_name": "Саратов",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        51.524,
+        46.012,
+        51.54,
+        46.038
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "6b4a91dcce270507b48d092d43bbaf6ae113f28796d6b17745e57ffa3c356635",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "tyumen",
+      "city_name": "Тюмень",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        57.145,
+        65.521,
+        57.161,
+        65.547
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "9e79d0bd7c5820f942c302a649f37bb7095b02774942bbfaca15b0ddc3bbc403",
+      "supplementary_extracts": [],
+      "objects": 22
+    },
+    {
+      "city_id": "tolyatti",
+      "city_name": "Тольятти",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        53.5,
+        49.407,
+        53.516,
+        49.433
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "9924a12a3bd663bc8b752002e8d8eb260fbcb5cad78d9ae925be2766c53fdbf8",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "makhachkala",
+      "city_name": "Махачкала",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        42.975,
+        47.492,
+        42.991,
+        47.518
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "1deb326efe10d43d4f4cc2d276849c2a28fa2fb4c3cf5cdf4cc55ad293c9e196",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "barnaul",
+      "city_name": "Барнаул",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        53.332,
+        83.767,
+        53.348,
+        83.793
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "5e89eb280fa07b96eb24e24b2c441d78710a262c44a4378bb317ea47efcfbae3",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "izhevsk",
+      "city_name": "Ижевск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        56.843,
+        53.191,
+        56.859,
+        53.217
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "4565515afec34c7391e0c9e8ae10698e0957f55271940555008c1029fa91b86b",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "khabarovsk",
+      "city_name": "Хабаровск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        48.468,
+        135.052,
+        48.484,
+        135.078
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "627b91c55386623a0bb84adcf366ca259f73fc2c41c5c330e0de299eec50bb4d",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "ulyanovsk",
+      "city_name": "Ульяновск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.306,
+        48.387,
+        54.322,
+        48.413
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "476b8498c438c15b2d267dcf60e85a114c1ffbc92a7e2946ddb710bba1c2f098",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "irkutsk",
+      "city_name": "Иркутск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        52.274,
+        104.274,
+        52.29,
+        104.3
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "c32eb2c0815d8755d4d69b02d6d3fc5d181accf023efbda6e690099022b13aab",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "vladivostok",
+      "city_name": "Владивосток",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        43.108,
+        131.87,
+        43.124,
+        131.896
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "94eb972e244e90388dbddd8fde6137e2a97a61cb2f7145467a1b65893972b33b",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "yaroslavl",
+      "city_name": "Ярославль",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        57.618,
+        39.88,
+        57.634,
+        39.906
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "6ba52e05a9358b8fedd58d152b8d9145270386d38c936f54c177f59479463e15",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "stavropol",
+      "city_name": "Ставрополь",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        45.036,
+        41.957,
+        45.052,
+        41.983
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "b27ed88f26fe51cdcb1cb2e93073d236eef66e0d194551395eaed4706a62ba3a",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "naberezhnye-chelny",
+      "city_name": "Набережные Челны",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        55.698,
+        52.292,
+        55.712,
+        52.312
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "6f53495b00feea0b0a179b2a04ade888dae1e66661755e0fcd3d10441d54f947",
+      "supplementary_extracts": [
+        {
+          "scope": "district",
+          "bbox": [
+            55.747,
+            52.419,
+            55.761,
+            52.439
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "c4980695dba84caba1131e3f4329abe8d79808337015c23449eb4851da9a6d1a",
+          "eligible_objects": 27,
+          "boundary_verified": false
+        },
+        {
+          "scope": "small_city_centre_block",
+          "bbox": [
+            55.732,
+            52.4,
+            55.748,
+            52.426
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "6a23548a2d5dd0304cdbaf7fbd3b2244e4b0541bdf3be1f56e3198292e583f6c",
+          "eligible_objects": 69,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 28
+    },
+    {
+      "city_id": "tomsk",
+      "city_name": "Томск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        56.477,
+        84.938,
+        56.493,
+        84.964
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "3028fb187ba0d9fde1c526e4c842d5bc3865e0ed99956780d895465721c631b3",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "balashikha",
+      "city_name": "Балашиха",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        55.788,
+        37.948,
+        55.802,
+        37.968
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "8a75579dd3425b7e96e4149261e25f97786de2b4434cb07369bcec02b975749e",
+      "supplementary_extracts": [
+        {
+          "scope": "small_city_centre_block",
+          "bbox": [
+            55.79,
+            37.925,
+            55.806,
+            37.951
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "7ab968394f5c1b8e8fcba26f099c63b28d4dd37eff85710de0153d39477369e8",
+          "eligible_objects": 62,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 23
+    },
+    {
+      "city_id": "kemerovo",
+      "city_name": "Кемерово",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        55.347,
+        86.075,
+        55.363,
+        86.101
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "fb5ccf9b3feec291125c0d99135b8f6ed326fd8d22dd7db1f58aeceaac06e78c",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "orenburg",
+      "city_name": "Оренбург",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        51.76,
+        55.085,
+        51.776,
+        55.111
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "c3e905a41d0107dd07625dac4c9129201d651c36cd294e22d7ae66c81252a660",
+      "supplementary_extracts": [],
+      "objects": 29
+    },
+    {
+      "city_id": "novokuznetsk",
+      "city_name": "Новокузнецк",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        53.749,
+        87.123,
+        53.765,
+        87.149
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "0daffc91c1689544359dd5422db4e61b60bc0dcc39b64d5cf6d655e8ae8daffd",
+      "supplementary_extracts": [],
+      "objects": 25
+    },
+    {
+      "city_id": "ryazan",
+      "city_name": "Рязань",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.622,
+        39.725,
+        54.638,
+        39.751
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "3bec79caef5e8a7336b36803059c3abb82e27d32fe5eea70ae38895ca4ab04bf",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "sochi",
+      "city_name": "Сочи",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        43.573,
+        39.71,
+        43.587,
+        39.73
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "6c2f5ef5574b28cb6f134b9e71dccdd84422f6181344af8a782e0765188e00b3",
+      "supplementary_extracts": [
+        {
+          "scope": "district",
+          "bbox": [
+            43.56,
+            39.727,
+            43.574,
+            39.747
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "2c81df8a9a0947ddc3a4d4a5eaa80a18abf4ced982c1de6dac05f9c7ae4896ce",
+          "eligible_objects": 80,
+          "boundary_verified": false
+        },
+        {
+          "scope": "small_city_centre_block",
+          "bbox": [
+            43.581,
+            39.711,
+            43.597,
+            39.737
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "f95cda3edd980793c39930312b1612f2291f6854f3b67661f1c19097db808e8e",
+          "eligible_objects": 225,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 28
+    },
+    {
+      "city_id": "kaliningrad",
+      "city_name": "Калининград",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.702,
+        20.497,
+        54.718,
+        20.523
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "d2b8114a46a814a6fb30f8144558807fab7f6986e8e70d9fe452f9c3c7cf3c48",
+      "supplementary_extracts": [],
+      "objects": 21
+    },
+    {
+      "city_id": "cheboksary",
+      "city_name": "Чебоксары",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        56.134,
+        47.234,
+        56.15,
+        47.26
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "60e66c6efb007c17da77cf68c288f696e99e13cc25d59fac8ce53aaf9d933b49",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "penza",
+      "city_name": "Пенза",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        53.182,
+        45.007,
+        53.198,
+        45.033
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "281a7af07afacc805bbabfff631eb68def45031f53e3707eb15824f316a8bb76",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "lipetsk",
+      "city_name": "Липецк",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        52.6,
+        39.586,
+        52.616,
+        39.612
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "c8b2f5e027f0396ec0705da0d93f7e602522c27cbb6980e3197b400b9ba4bb4b",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "kirov",
+      "city_name": "Киров",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        58.595,
+        49.654,
+        58.611,
+        49.68
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "63688d742c80da7da1b95a63f4ff52bb081c57dfaf4d4e08b4b303a0a987b4c8",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "astrakhan",
+      "city_name": "Астрахань",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        46.341,
+        48.019,
+        46.357,
+        48.045
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "f59cc49832f6c32dfe7edd2aa69a0468ba4afdd1579b2e636cff82498a71c10e",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "tula",
+      "city_name": "Тула",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.186,
+        37.606,
+        54.202,
+        37.632
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "eb045bd06759a90ebb6b1692b90e3a2c7bb56683fba8589fb98cdffd1e9042d3",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "kursk",
+      "city_name": "Курск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        51.729,
+        36.179,
+        51.745,
+        36.205
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "f6aa12c459a266c148448d37e729051a8a9bff04d8ebe4c7e1dcc322dfed49b9",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "surgut",
+      "city_name": "Сургут",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        61.246,
+        73.382,
+        61.262,
+        73.408
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "7a1f2fe1cab4adddf7926323f384b55ca9fb41934b9d2aaca296a2ad5a8917e0",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "tver",
+      "city_name": "Тверь",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        56.85,
+        35.893,
+        56.866,
+        35.919
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "c5d81f818130d716564ac16acc55f41e4cf0573b540f3a52303a95cf3f63f29b",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "magnitogorsk",
+      "city_name": "Магнитогорск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        53.401,
+        58.966,
+        53.417,
+        58.992
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "fbcaf6c7067691a2e43d6084e90cdb2f7cc19b62bd0f139520dff36a135f010a",
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            53.378369369369366,
+            58.927614839323,
+            53.43963063063063,
+            59.030385160677
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/ural_federal_district/chelyabinsk_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "fc089fa0d51954b4a475352881ec54575edc2531b3da75c7628727fb268ab3ff",
+          "eligible_objects": 185,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 27
+    },
+    {
+      "city_id": "bryansk",
+      "city_name": "Брянск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        53.235,
+        34.351,
+        53.251,
+        34.377
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "85865cf4a260a3100c080b65d91bf128d4f716b8f74989b8574bf647bd87a9c9",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "ivanovo",
+      "city_name": "Иваново",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        56.998,
+        40.96,
+        57.014,
+        40.986
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "5a8a6732cb3c09a4a2eac3982a50ca6010f14d3ad1586a686f3788546debc60a",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "yakutsk",
+      "city_name": "Якутск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        62.024,
+        129.718,
+        62.04,
+        129.744
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "dfb50b6f8781de1ba865a684bce9f6cfa6f22c4f229c1f55ebfe2e7bdc25e086",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "vladimir",
+      "city_name": "Владимир",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        56.121,
+        40.394,
+        56.137,
+        40.42
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "95d2355e3d319c28d88c68d3c9132e07a855bb8772bb3328be68c874df2ccedd",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "belgorod",
+      "city_name": "Белгород",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        50.589,
+        36.576,
+        50.605,
+        36.602
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "1ce3d77a49e12ea68aee288b2fd8301b097f113c3219b291aa067078c1051ab1",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "nizhny-tagil",
+      "city_name": "Нижний Тагил",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        57.902,
+        59.961,
+        57.918,
+        59.987
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "9d05f028ead30225193553e12110600fc76227a3946e3c265ee236f197847bc6",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "kaluga",
+      "city_name": "Калуга",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.506,
+        36.24,
+        54.522,
+        36.266
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "be9dbfcf80cd55448a522a3ba33991e564ea9e4208bb87b8556ad686e1422a3e",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "smolensk",
+      "city_name": "Смоленск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.774,
+        32.032,
+        54.79,
+        32.058
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "574091843fe4a568cb757994f3ccc7dc504128ec1c2d17f12093ab6ba695094f",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "chita",
+      "city_name": "Чита",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        52.026,
+        113.489,
+        52.042,
+        113.515
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "c9c3ec2396a5f45d9c784fe9e0a6560442756eb471d4fb378cab080ffa642449",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "arkhangelsk",
+      "city_name": "Архангельск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        64.536,
+        40.513,
+        64.552,
+        40.539
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "aeec43da104e016a60d7423e2b9906689a02fed7189f61006176a9982ba177b1",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "vologda",
+      "city_name": "Вологда",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        59.213,
+        39.876,
+        59.229,
+        39.902
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "b34cb6d4b003d7d8bd56783c356546d99879c22049e9dad51b9a992230592708",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "murmansk",
+      "city_name": "Мурманск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        68.962,
+        33.062,
+        68.978,
+        33.088
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "ca5760b7a621feb090f02aa6f75970d785423b1c89dad549a10d58bde012921f",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "petrozavodsk",
+      "city_name": "Петрозаводск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        61.779,
+        34.347,
+        61.795,
+        34.373
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "78399501e4d1c59c0a859af76669b54f4dfc035ffea3f5bf2ceb1660d566bb56",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "ulan-ude",
+      "city_name": "Улан-Удэ",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        51.825,
+        107.571,
+        51.841,
+        107.597
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "fcb2cec79facf78fd717850c6082e4fa08c637c2d3740d854fcd7b6be91fe48f",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "grozny",
+      "city_name": "Грозный",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        43.31,
+        45.681,
+        43.326,
+        45.707
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "f96ed6d32e243109f28e77745d443bbe1c2b06b74fac1f66cc49c9476aa573e5",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "vladikavkaz",
+      "city_name": "Владикавказ",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        43.016,
+        44.669,
+        43.032,
+        44.695
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "74d08904fa49f7cac614d24f97f3c6f59d205dd0b75815fba13a161d6feba28e",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "novorossiysk",
+      "city_name": "Новороссийск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        44.713,
+        37.763,
+        44.729,
+        37.789
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "1b57a48ba56275fff7a4928094137d85b44614ddbd81ed9879e69c0dd2d1f7c5",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "yoshkar-ola",
+      "city_name": "Йошкар-Ола",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        56.625,
+        47.883,
+        56.641,
+        47.909
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "1d3344c363bd18b63c5ee5f3bbd3852c36d8c5be88aebc5698c802094b848d57",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "saransk",
+      "city_name": "Саранск",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        54.175,
+        45.17,
+        54.191,
+        45.196
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "4b259ee702bdcb9aaddc6a9b54c46da27779712e9c32fcf6c793e5680729fa56",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "kostroma",
+      "city_name": "Кострома",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        57.759,
+        40.913,
+        57.775,
+        40.939
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "4fee04bafa65bc8250a7c5a332b5bf9bc3d0dd3898d489b17ac030fc46eb3bdb",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "pskov",
+      "city_name": "Псков",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        57.809,
+        28.324,
+        57.825,
+        28.35
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "3e2a089ed7c8fe983620322600c4b6720e36c18e79e3c682fb32d28844e3fa57",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "veliky-novgorod",
+      "city_name": "Великий Новгород",
+      "scope": "small_city_centre_block",
+      "boundary_verified": false,
+      "bbox": [
+        58.513,
+        31.263,
+        58.529,
+        31.289
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "5cb52e79a19a5bfc4e5e10305867ab5a1492ebf644339f457ae50ab0a3d63b2e",
+      "supplementary_extracts": [],
+      "objects": 27
+    },
+    {
+      "city_id": "podolsk",
+      "city_name": "Подольск",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        55.424,
+        37.533,
+        55.438,
+        37.557
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "34916e47e0e7a592a48c5694b17eb4c4910d1e7f6976cb74a7e9d621a545c0f4",
+      "eligible_objects": 66,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "volzhsky",
+      "city_name": "Волжский",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        48.75836936936937,
+        44.719507810433655,
+        48.819630630630634,
+        44.81249218956634
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/southern_federal_district/volgograd_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "c36a7ee9b2f5711a7a3ab954bf0ab90e5af9dc274b9c14abc781b3584a8d9db2",
+      "eligible_objects": 220,
+      "supplementary_extracts": [
+        {
+          "scope": "small_city_centre_block",
+          "bbox": [
+            48.782,
+            44.754,
+            48.796,
+            44.778
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "6fc956024f33caadfb2b6045c9c060e43e3b6ee47f8364629c52dc50884635af",
+          "eligible_objects": 14,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 33
+    },
+    {
+      "city_id": "kurgan",
+      "city_name": "Курган",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        55.434,
+        65.329,
+        55.448,
+        65.353
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "8ba56e3308ef8347a3d49f7c6f86de46ee194219a5035cc365125cd6c8118780",
+      "eligible_objects": 53,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "cherepovets",
+      "city_name": "Череповец",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        59.119,
+        37.896,
+        59.133,
+        37.92
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "55e54025282371379082678d176dc615e14c583a3afb383fae1a4716ca10724e",
+      "eligible_objects": 31,
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            59.095369369369365,
+            37.848308833885646,
+            59.15663063063063,
+            37.967691166114356
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/vologda_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "13a270bf67bcd6becda6c1c4c311d8beb08b015e530c61ae583edf67fa9f9a2c",
+          "eligible_objects": 229,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 30
+    },
+    {
+      "city_id": "nizhnevartovsk",
+      "city_name": "Нижневартовск",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        60.932,
+        76.556,
+        60.946,
+        76.58
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "c0bdb19e05e73a1bccb560b070bea784868e0798bbfaf08afd854749f98a786a",
+      "eligible_objects": 31,
+      "supplementary_extracts": [],
+      "objects": 30
+    },
+    {
+      "city_id": "oryol",
+      "city_name": "Орёл",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        52.963,
+        36.058,
+        52.977,
+        36.082
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "c230ca0d328c6bfeb79ff270a7e2455c58e7cfec2470b2a428595cec500f070c",
+      "eligible_objects": 89,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "sterlitamak",
+      "city_name": "Стерлитамак",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        53.598369369369365,
+        55.89834731720223,
+        53.65963063063063,
+        56.001652682797776
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/bashkortostan_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "7709fc04b7ceed958e5a6ee5969b639fff506dd704976b084431265155962ad3",
+      "eligible_objects": 182,
+      "supplementary_extracts": [
+        {
+          "scope": "small_city_centre_block",
+          "bbox": [
+            53.622,
+            55.938,
+            53.636,
+            55.962
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "79c8dc5e7391bad0aae307afe606e2a565181364c5ff711befb9b8b228269702",
+          "eligible_objects": 9,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 33
+    },
+    {
+      "city_id": "mytishchi",
+      "city_name": "Мытищи",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        55.905,
+        37.722,
+        55.919,
+        37.746
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "fae17bbfb430bc9817adf2513f82725539cc51051e6b86408528bbe912df88cd",
+      "eligible_objects": 42,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "khimki",
+      "city_name": "Химки",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        55.884,
+        37.434,
+        55.898,
+        37.458
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "4e16578f07861d00436dc0708c65f6688291546eb6a421e775353ab463f25ff8",
+      "eligible_objects": 43,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "tambov",
+      "city_name": "Тамбов",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        52.715,
+        41.442,
+        52.729,
+        41.466
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "50918e140fe60971bdb8cfacbf648b1d8cd2785405d39fd89efe10d58249a740",
+      "eligible_objects": 107,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "nalchik",
+      "city_name": "Нальчик",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        43.47,
+        43.594,
+        43.484,
+        43.618
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "001efb94d9cbc819d62784662f190105eaa26b38a95f2741db91a2215ce3e39d",
+      "eligible_objects": 77,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "nizhnekamsk",
+      "city_name": "Нижнекамск",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        55.632,
+        51.806,
+        55.646,
+        51.83
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "ba7fef223ba5f81175b0e138fc6aba5ae50f0868dfbba077380693da8c64244a",
+      "eligible_objects": 30,
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            55.60836936936937,
+            51.763729364831896,
+            55.669630630630635,
+            51.8722706351681
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/tatarstan_republic-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "df0ba6d62c533e32aff5bab783f56bc84a88325c8441e7faa0289a5c94fbbc6e",
+          "eligible_objects": 147,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 29
+    },
+    {
+      "city_id": "taganrog",
+      "city_name": "Таганрог",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        47.208,
+        38.913,
+        47.222,
+        38.937
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "1125a118d4ce19f388bc6bdcebb01e5673a0103c63fcea44a1879df55d616f52",
+      "eligible_objects": 107,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "blagoveshchensk",
+      "city_name": "Благовещенск",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        50.249,
+        127.522,
+        50.263,
+        127.546
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "2542b5d24e2bee1be0c586c953edf8c651a5c4ba814ed3eb159a5059acbefbe3",
+      "eligible_objects": 32,
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            50.22536936936937,
+            127.4860916178903,
+            50.28663063063063,
+            127.58190838210972
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/amur_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "4d02e9064d0c56fdf1eefc8f411f140a174e6486d7973555931551ce075bc85e",
+          "eligible_objects": 200,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 29
+    },
+    {
+      "city_id": "lyubertsy",
+      "city_name": "Люберцы",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        55.671,
+        37.883,
+        55.685,
+        37.907
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "f1a21f891f2545e28893758790cc7712c78a6e7248f8e00c7427dd1fb6f97406",
+      "eligible_objects": 75,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "komsomolsk-na-amure",
+      "city_name": "Комсомольск-на-Амуре",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        50.51836936936937,
+        136.95779452501918,
+        50.57963063063063,
+        137.05420547498082
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/khabarovsk_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "3aa546a658ae39c3769344e1fdbf6043b9558a28fc4fd345c332bcb2e3040e72",
+      "eligible_objects": 215,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "korolyov",
+      "city_name": "Королёв",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        55.891369369369365,
+        37.771333780847954,
+        55.95263063063063,
+        37.88066621915205
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/moscow_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "cc76d55258d7800d01aa5dcc37278032823edb23056d55334789f7efd0cc2529",
+      "eligible_objects": 156,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "engels",
+      "city_name": "Энгельс",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        51.47136936936937,
+        46.07079316519234,
+        51.532630630630635,
+        46.16920683480765
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/saratov_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "89aec63d7914ebb1c9871e02d8a02d27226bb1a03c24124f4d7d21f841dd273e",
+      "eligible_objects": 118,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "bratsk",
+      "city_name": "Братск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        56.12036936936937,
+        101.56600844466863,
+        56.181630630630636,
+        101.67599155533136
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/irkutsk_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "88973f402eae12bc234ef440b19954a4198031c152e629be25b3a0139bf4b4a8",
+      "eligible_objects": 53,
+      "supplementary_extracts": [
+        {
+          "scope": "small_city_centre_block",
+          "bbox": [
+            56.144,
+            101.609,
+            56.158,
+            101.633
+          ],
+          "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_api_bbox_xml",
+          "response_sha256": "3182951002abeb176df809973609b838d5b144e16d858c6f3ba7966a5d1ee4c1",
+          "eligible_objects": 12,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 33
+    },
+    {
+      "city_id": "shakhty",
+      "city_name": "Шахты",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        47.702,
+        40.204,
+        47.716,
+        40.228
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "db6afc03ec7d2e7fa868b932dcd82d0c49c1fe14aa21c00ed5acfea914ef3b2f",
+      "eligible_objects": 51,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "syktyvkar",
+      "city_name": "Сыктывкар",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        61.63736936936937,
+        50.773457377128196,
+        61.69863063063063,
+        50.902542622871806
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/komi_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "5bb713fb846f08f285b974eed82458cdb6843723ed65d5fe7923975d7434e08a",
+      "eligible_objects": 225,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "angarsk",
+      "city_name": "Ангарск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        52.513369369369364,
+        103.83763326481761,
+        52.57463063063063,
+        103.9383667351824
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/irkutsk_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "9381f3d6fa3db8c7cb0fc70a71ea62adec1033bbbb9bacbd241692d77a5221e2",
+      "eligible_objects": 130,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "stary-oskol",
+      "city_name": "Старый Оскол",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        51.26736936936937,
+        37.786012145758235,
+        51.328630630630634,
+        37.88398785424177
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/belgorod_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "ccfb3694aeba04e7f75e1cb0ab6ddd7b3c7c47e467e0f0252a65be97a722d963",
+      "eligible_objects": 118,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "dzerzhinsk",
+      "city_name": "Дзержинск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        56.20636936936937,
+        43.407885035384304,
+        56.267630630630634,
+        43.5181149646157
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/nizhny_novgorod_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "8f4137f909d6e5fee34adfbace555a783118be666b4be010ccf23de22cbf603b",
+      "eligible_objects": 86,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "krasnogorsk",
+      "city_name": "Красногорск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        55.79136936936937,
+        37.28147437242305,
+        55.852630630630635,
+        37.39052562757695
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/moscow_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "d392187044c42d53c5ced4c55252d0d2ca895ced7f633882acc22e27306ce3a4",
+      "eligible_objects": 358,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "odintsovo",
+      "city_name": "Одинцово",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        55.64636936936937,
+        37.223676657528905,
+        55.70763063063063,
+        37.33232334247109
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/moscow_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "494267f2bb003acdc9dd441ccbda10dcbc30180b65ac182a9094865e23e2ec92",
+      "eligible_objects": 113,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "orsk",
+      "city_name": "Орск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        51.196369369369364,
+        58.42608775798769,
+        51.25763063063063,
+        58.523912242012315
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/orenburg_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "110d8df9db27a8841d4e2d4bf5fefc22c88486892241ea3c5421d466d9e47697",
+      "eligible_objects": 100,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "abakan",
+      "city_name": "Абакан",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        53.690369369369364,
+        91.39023438948021,
+        53.75163063063063,
+        91.49376561051977
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/khakassia_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "aa8532d5ae8ca9dbb2a84ded5e770a24a91aca3856e77c887c8bbb4783871f04",
+      "eligible_objects": 210,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "yuzhno-sakhalinsk",
+      "city_name": "Южно-Сахалинск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        46.92836936936937,
+        142.69312137092655,
+        46.989630630630636,
+        142.78287862907345
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/sakhalin_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "6da60f9399d7f2839e418643da829d72a52d40d5d0126178e2aa77903d4fec5a",
+      "eligible_objects": 288,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "biysk",
+      "city_name": "Бийск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        52.50636936936937,
+        85.1616412952672,
+        52.56763063063063,
+        85.2623587047328
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/altai_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "bc12011358e7a4a7c6c289ac333570678fada76f5f8de368489109ed576487be",
+      "eligible_objects": 72,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "rybinsk",
+      "city_name": "Рыбинск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        58.01736936936937,
+        38.79911993244878,
+        58.078630630630634,
+        38.914880067551216
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/yaroslavl_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "7bf4980491a0723fde36c7460b4160f4f5f2291a2f1ee6872d94436996d750ae",
+      "eligible_objects": 171,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "petropavlovsk-kamchatsky",
+      "city_name": "Петропавловск-Камчатский",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        52.98936936936937,
+        158.59607932371176,
+        53.050630630630636,
+        158.69792067628822
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/kamchatka_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "1309a8f1a0f16c24349de274f05759341237e1f08382fef019fdd8076a4b92cc",
+      "eligible_objects": 109,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "kamensk-uralsky",
+      "city_name": "Каменск-Уральский",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        56.41,
+        61.907,
+        56.424,
+        61.931
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "46ca21b8562f85e3c32f4e658631bedf2fb882c926ab895d8186290d977e853f",
+      "eligible_objects": 23,
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            56.38636936936937,
+            61.863624530116184,
+            56.447630630630634,
+            61.97437546988381
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/ural_federal_district/sverdlovsk_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "0fc066e34de89de6f652491b1dda2bf1284f9b647b1b95b0409fb3ba35522d0e",
+          "eligible_objects": 122,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 22
+    },
+    {
+      "city_id": "miass",
+      "city_name": "Миасс",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        55.039,
+        60.096,
+        55.053,
+        60.12
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "97a5e11f848dbb047ed557f5c19362b22b16ae6b171b9f57acfd3817344a7a19",
+      "eligible_objects": 20,
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            55.01536936936937,
+            60.054535806407536,
+            55.07663063063063,
+            60.16146419359246
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/ural_federal_district/chelyabinsk_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "94268d52f85dcfd94840f0399d1aa36ce6efe7145108a5ac6c21d081ed88cc24",
+          "eligible_objects": 82,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 19
+    },
+    {
+      "city_id": "zlatoust",
+      "city_name": "Златоуст",
+      "boundary_verified": false,
+      "scope": "small_city_centre_block",
+      "bbox": [
+        55.164,
+        59.653,
+        55.178,
+        59.677
+      ],
+      "endpoint": "https://api.openstreetmap.org/api/0.6/map",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_api_bbox_xml",
+      "response_sha256": "aa9bd39a0252b5239c1443fd9b0a952a8bec5bff811a36384730318d7069e8c6",
+      "eligible_objects": 27,
+      "supplementary_extracts": [
+        {
+          "scope": "regional_extract_bbox",
+          "bbox": [
+            55.14036936936937,
+            59.611368290815626,
+            55.20163063063063,
+            59.71863170918437
+          ],
+          "endpoint": "https://download.openstreetmap.fr/extracts/russia/ural_federal_district/chelyabinsk_oblast-latest.osm.pbf",
+          "checked_on": "2026-11-29",
+          "status": "ok",
+          "method": "osm_pbf_extract",
+          "derived_sha256": "85e19912d21bd52b94509959db9bdfcfa2596fdf2ff467b2463fbcd083500e66",
+          "eligible_objects": 74,
+          "boundary_verified": false
+        }
+      ],
+      "objects": 26
+    },
+    {
+      "city_id": "pyatigorsk",
+      "city_name": "Пятигорск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        44.007369369369364,
+        43.02439111348524,
+        44.06863063063063,
+        43.10960888651476
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/stavropol_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "a2d2018c41c2d83c09dc15da5ef7021ddbe3c717027bb84ac8fd012f5a93c5af",
+      "eligible_objects": 321,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "kislovodsk",
+      "city_name": "Кисловодск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        43.869369369369366,
+        42.67448999601263,
+        43.93063063063063,
+        42.759510003987366
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/stavropol_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "e58a702132965571caa43785502cc88aee74cbbed05a0e410764c7334d33b401",
+      "eligible_objects": 289,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "derbent",
+      "city_name": "Дербент",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        42.02736936936937,
+        48.24874479684726,
+        42.08863063063063,
+        48.331255203152736
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/dagestan_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "dd28f7cbfa02a68c536afc6b7e10ca46fa3f1157be8aab360aabba47ed840439",
+      "eligible_objects": 131,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "kolomna",
+      "city_name": "Коломна",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        55.07236936936937,
+        38.70345958088077,
+        55.133630630630634,
+        38.81054041911923
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/moscow_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "2e21fbfed71ccafc1e848d9f07b13c583690e3430c27f4dbfce4261683318807",
+      "eligible_objects": 220,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "sergiev-posad",
+      "city_name": "Сергиев Посад",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        56.278369369369365,
+        38.074781193331155,
+        56.33963063063063,
+        38.18521880666885
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/moscow_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "793884e716ce5024dcdfd4d8593b8cbf07ce52d632d4725be339c551fa64f670",
+      "eligible_objects": 177,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "suzdal",
+      "city_name": "Суздаль",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        56.38936936936937,
+        40.39362016285813,
+        56.450630630630634,
+        40.50437983714187
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/vladimir_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "095d2eebe9e5921341e6ebfec3988c0f755ca51e568114e5ccd6566a7ed26c33",
+      "eligible_objects": 187,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "vyborg",
+      "city_name": "Выборг",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        60.68136936936937,
+        28.67238625623375,
+        60.742630630630636,
+        28.79761374376625
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/leningrad_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "b4dd14321794a7223324f1183235f5c50b4ecee940cc9dff6cfdd41176c76c0d",
+      "eligible_objects": 371,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "sortavala",
+      "city_name": "Сортавала",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        61.67236936936937,
+        30.62738415639243,
+        61.733630630630635,
+        30.75661584360757
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/karelia_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "92be109ec3f02875c8fb2dd3f16553a744d32786ff939a388a2f7ee2d8faa11a",
+      "eligible_objects": 111,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "torzhok",
+      "city_name": "Торжок",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        57.01136936936937,
+        34.904696189184676,
+        57.072630630630634,
+        35.01730381081532
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/tver_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "1204bcc8000a126dc32b274eca1edf13915e96d3afe281b49a866ff2d10f4dda",
+      "eligible_objects": 100,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "murom",
+      "city_name": "Муром",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        55.54536936936937,
+        41.99481647056978,
+        55.60663063063063,
+        42.10318352943022
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/vladimir_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "4d41027647fbe04c80432aa40d481346e6722266e8eae83ff984477aee15ac1e",
+      "eligible_objects": 194,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "uglich",
+      "city_name": "Углич",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        57.49636936936937,
+        38.264949319682685,
+        57.557630630630634,
+        38.37905068031732
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/yaroslavl_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "006f6de3655e0087730f3574ff2f2f5cf501eb945a30eefa623f12be3c49c5aa",
+      "eligible_objects": 75,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "rostov-veliky",
+      "city_name": "Ростов Великий",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        57.15436936936937,
+        39.35747843917773,
+        57.215630630630635,
+        39.47052156082227
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/yaroslavl_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "191d8696a2e87b16336a6785d9bc523e3e77a3d37930bc53171df9062bb32b50",
+      "eligible_objects": 117,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "pereslavl-zalessky",
+      "city_name": "Переславль-Залесский",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        56.70636936936937,
+        38.79815390684332,
+        56.767630630630634,
+        38.90984609315668
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/yaroslavl_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "63cb4cb52cecc15f5416878cd814696a20941d988b57796dabd6e35d1c553daa",
+      "eligible_objects": 162,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "gelendzhik",
+      "city_name": "Геленджик",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        44.531369369369365,
+        38.03500913286587,
+        44.59263063063063,
+        38.12099086713413
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/southern_federal_district/krasnodar_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "3c6a29177abb7783176d5b932a0ede4ac5c4889f721d4e0e57e00fed69831ef5",
+      "eligible_objects": 326,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "anapa",
+      "city_name": "Анапа",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        44.86436936936937,
+        37.270760913850545,
+        44.925630630630636,
+        37.357239086149455
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/southern_federal_district/krasnodar_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "ffa937b334901f44289454832198267b40d71aa84580f7ab321f40f010d89e03",
+      "eligible_objects": 288,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "gorno-altaysk",
+      "city_name": "Горно-Алтайск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        51.92636936936937,
+        85.91229534026591,
+        51.98763063063063,
+        86.0117046597341
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/altai_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "a6c478ad0df855d187d22a080c1ff7134de28d9b4ca38036724837ea8cb25540",
+      "eligible_objects": 62,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "izborsk",
+      "city_name": "Изборск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        57.66395495495496,
+        27.776680653373777,
+        57.754045045045046,
+        27.945319346626224
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/pskov_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "0601c01a92c6c11f9b86f1e61432880236972f3fa254c3da27b22b8b73e9accd",
+      "eligible_objects": 51,
+      "supplementary_extracts": [],
+      "objects": 19
+    },
+    {
+      "city_id": "sviyazhsk",
+      "city_name": "Свияжск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        55.741369369369366,
+        48.59954433527786,
+        55.80263063063063,
+        48.708455664722145
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/tatarstan_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "22842980fac87ad7757818631620215848b440ec038fd6c7f7a416ec648adf4c",
+      "eligible_objects": 48,
+      "supplementary_extracts": [],
+      "objects": 19
+    },
+    {
+      "city_id": "listvyanka",
+      "city_name": "Листвянка",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        51.80795495495496,
+        104.79607395743555,
+        51.898045045045045,
+        104.94192604256445
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/irkutsk_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "ab145276d28ea91286dc9be40c639159f38ca211930f0feea1ce58d05ba1dc31",
+      "eligible_objects": 68,
+      "supplementary_extracts": [],
+      "objects": 19
+    },
+    {
+      "city_id": "ruskeala",
+      "city_name": "Рускеала",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        61.900954954954955,
+        30.485221329773626,
+        61.99104504504504,
+        30.676778670226373
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/karelia_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "8426a23cd639209fe31c00c8f6269fb94556949a6e5b0755efe63ded7e5705e8",
+      "eligible_objects": 29,
+      "supplementary_extracts": [],
+      "objects": 17
+    },
+    {
+      "city_id": "dombay",
+      "city_name": "Домбай",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        43.245954954954954,
+        41.560114777793274,
+        43.33604504504504,
+        41.683885222206726
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/karachay_cherkess_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "cf6a5575297cf8f1182fa95f3efb333536e2f3735d252b1fccdbd11fe910eef2",
+      "eligible_objects": 58,
+      "supplementary_extracts": [],
+      "objects": 19
+    },
+    {
+      "city_id": "arkhyz",
+      "city_name": "Архыз",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        43.516954954954954,
+        41.2208370995718,
+        43.60704504504504,
+        41.3451629004282
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/karachay_cherkess_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "551317761b2f0af3cbe7d05ff3958b057ce1618b7c652975e8fd843cfd7860b6",
+      "eligible_objects": 107,
+      "supplementary_extracts": [],
+      "objects": 19
+    },
+    {
+      "city_id": "teriberka",
+      "city_name": "Териберка",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        69.11795495495495,
+        35.020366021311624,
+        69.20804504504504,
+        35.27363397868837
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/murmansk_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "6310b4085eae34d86fe9c2cd6c3972ec1c3849e81f2c3f61aba74f9371fbf985",
+      "eligible_objects": 45,
+      "supplementary_extracts": [],
+      "objects": 19
+    },
+    {
+      "city_id": "kizhi",
+      "city_name": "Кижи",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        62.022954954954955,
+        35.1288368880305,
+        62.11304504504504,
+        35.321163111969504
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/karelia_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "d98853b4e3bac2246f1d9658debdb75f50dd0a75196f72c6b3b6eb89fb26346b",
+      "eligible_objects": 38,
+      "supplementary_extracts": [],
+      "objects": 16
+    },
+    {
+      "city_id": "khuzhir",
+      "city_name": "Хужир",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        53.16436936936937,
+        107.29187170032826,
+        53.22563063063063,
+        107.39412829967175
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/irkutsk_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "a7e3e4fb1b7b5873c27cafa8607a5e7d9a9bdff5a8358aa117e22e406598ba0d",
+      "eligible_objects": 43,
+      "supplementary_extracts": [],
+      "objects": 19
+    },
+    {
+      "city_id": "arshan",
+      "city_name": "Аршан",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        51.88136936936937,
+        102.37734516401248,
+        51.94263063063063,
+        102.47665483598753
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/buryatia_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "b7f0c3e23b58410e8f03cbd925ab59fd322e1cfeaef81666053e216cb183ddb7",
+      "eligible_objects": 25,
+      "supplementary_extracts": [],
+      "objects": 19
+    },
+    {
+      "city_id": "belokurikha",
+      "city_name": "Белокуриха",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        51.964369369369365,
+        84.93325316502892,
+        52.02563063063063,
+        85.03274683497109
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/altai_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "737f72bdc9783f643edeb817f46354ef84a8413d23d49254d6bd10706f7344a1",
+      "eligible_objects": 61,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "kirovsk",
+      "city_name": "Кировск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        67.58236936936937,
+        33.593575216924215,
+        67.64363063063062,
+        33.754424783075784
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/murmansk_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "5998072178e08a2e52f8fc578bf70f3098a1d9b7839f056ec9daebce6f55e17d",
+      "eligible_objects": 52,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "svetlogorsk",
+      "city_name": "Светлогорск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        54.91336936936937,
+        20.101671538205217,
+        54.974630630630635,
+        20.208328461794785
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/kaliningrad_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "d9bc7132a08677f9bd9833424653666962b652a4cbc5293cb9ca85320ee58edb",
+      "eligible_objects": 109,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "zelenogradsk",
+      "city_name": "Зеленоградск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        54.92836936936937,
+        20.421651631482764,
+        54.989630630630636,
+        20.52834836851724
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/kaliningrad_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "6516986207f9962654494b49d1a6d78e3667c5db4186533ca36c49174a5512ee",
+      "eligible_objects": 149,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "kungur",
+      "city_name": "Кунгур",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        57.39936936936937,
+        56.90010060157264,
+        57.46063063063063,
+        57.01389939842736
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/perm_krai-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "2a69459f6f2356dec5774e52d58827c0aeaa6f05de94a85a803d00fa411fac3e",
+      "eligible_objects": 85,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "yelabuga",
+      "city_name": "Елабуга",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        55.72736936936937,
+        51.9985638852911,
+        55.788630630630635,
+        52.1074361147089
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/tatarstan_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "2caae4345ee88ae65b7a9274d5f723b75af7730f440fed4892a1a4f0a3c197cd",
+      "eligible_objects": 107,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "bolgar",
+      "city_name": "Болгар",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        54.943369369369364,
+        48.97863170623382,
+        55.00463063063063,
+        49.08536829376617
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/volga_federal_district/tatarstan_republic-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "e8ecc0243b620f1fc1fe38bace35e08205a1831e0725ce47589719dd81abe320",
+      "eligible_objects": 76,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "tobolsk",
+      "city_name": "Тобольск",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        58.16736936936937,
+        68.19687575780021,
+        58.22863063063063,
+        68.31312424219978
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/ural_federal_district/tyumen_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "fd5aeb534d72a35228d25597fc6e56ce835358fe41c30e2b3ce3513073e6ba33",
+      "eligible_objects": 244,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "veliky-ustyug",
+      "city_name": "Великий Устюг",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        60.72836936936937,
+        46.242294529430886,
+        60.78963063063063,
+        46.36770547056911
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/vologda_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "9201ce60db2b255d39f65992cee2253aad3b928aafc31307d449485a03e07dbe",
+      "eligible_objects": 97,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "tutaev",
+      "city_name": "Тутаев",
+      "boundary_verified": false,
+      "scope": "regional_extract_bbox",
+      "bbox": [
+        57.84136936936937,
+        39.47240332682903,
+        57.90263063063063,
+        39.58759667317097
+      ],
+      "endpoint": "https://download.openstreetmap.fr/extracts/russia/central_federal_district/yaroslavl_oblast-latest.osm.pbf",
+      "checked_on": "2026-11-29",
+      "status": "ok",
+      "method": "osm_pbf_extract",
+      "derived_sha256": "9f83e3b151d68dd85fc4128deac467e7c957519792a0b95150dc505dbf58292f",
+      "eligible_objects": 70,
+      "supplementary_extracts": [],
+      "objects": 33
+    },
+    {
+      "city_id": "port-baikal",
+      "city_name": "Порт Байкал",
+      "boundary_verified": false,
+      "scope": "not_collected",
+      "status": "not_collected",
+      "checked_on": "2026-11-29",
+      "objects": 0,
+      "note": "Для первого наполнения использованы координаты из паспортов и путеводителей. Отдельная выборка OpenStreetMap не проводилась."
+    },
+    {
+      "city_id": "slyudyanka",
+      "city_name": "Слюдянка",
+      "boundary_verified": false,
+      "scope": "not_collected",
+      "status": "not_collected",
+      "checked_on": "2026-11-29",
+      "objects": 0,
+      "note": "Для первого наполнения использованы координаты из паспортов и путеводителей. Отдельная выборка OpenStreetMap не проводилась."
+    },
+    {
+      "city_id": "bolshoye-goloustnoye",
+      "city_name": "Большое Голоустное",
+      "boundary_verified": false,
+      "scope": "not_collected",
+      "status": "not_collected",
+      "checked_on": "2026-11-29",
+      "objects": 0,
+      "note": "Для первого наполнения использованы координаты из паспортов и путеводителей. Отдельная выборка OpenStreetMap не проводилась."
+    },
+    {
+      "city_id": "peschanaya-bay",
+      "city_name": "Бухта Песчаная",
+      "boundary_verified": false,
+      "scope": "not_collected",
+      "status": "not_collected",
+      "checked_on": "2026-11-29",
+      "objects": 0,
+      "note": "Для первого наполнения использованы координаты из паспортов и путеводителей. Отдельная выборка OpenStreetMap не проводилась."
+    },
+    {
+      "city_id": "ust-barguzin",
+      "city_name": "Усть-Баргузин",
+      "boundary_verified": false,
+      "scope": "not_collected",
+      "status": "not_collected",
+      "checked_on": "2026-11-29",
+      "objects": 0,
+      "note": "Для первого наполнения использованы координаты из паспортов и путеводителей. Отдельная выборка OpenStreetMap не проводилась."
+    },
+    {
+      "city_id": "verkhnyaya-pyshma",
+      "city_name": "Верхняя Пышма",
+      "boundary_verified": false,
+      "scope": "not_collected",
+      "status": "not_collected",
+      "checked_on": "2026-11-29",
+      "objects": 0,
+      "note": "Координаты первого набора карточек взяты из путеводителей и материалов учреждений."
+    },
+    {
+      "city_id": "yalutorovsk",
+      "city_name": "Ялуторовск",
+      "boundary_verified": false,
+      "scope": "not_collected",
+      "status": "not_collected",
+      "checked_on": "2026-11-29",
+      "objects": 0,
+      "note": "Координаты первого набора карточек взяты из путеводителей и материалов учреждений."
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "id": "russia-must-see",
+  "title": "Места, ради которых стоит путешествовать по России",
+  "selection_note": "Редакционная подборка. Включены знаковые культурные объекты и природные места, ради которых стоит запланировать отдельную остановку или поездку.",
+  "checked_on": "2026-11-29",
+  "items": [
+    {
+      "id": "moscow-kremlin",
+      "name": "Московский Кремль и Красная площадь",
+      "region": "Москва",
+      "visit_type": "city_visit",
+      "why_visit": "Ансамбль в центре Москвы с Соборной площадью, Оружейной палатой и главной исторической площадью страны.",
+      "visit_note": "Музейные сеансы, входы и возможные ограничения на Красной площади проверяйте отдельно.",
+      "place_id": "moscow-culture-4200",
+      "sources": [
+        "https://kreml.ru/ru",
+        "https://whc.unesco.org/en/list/545/"
+      ]
+    },
+    {
+      "id": "tretyakov",
+      "name": "Третьяковская галерея в Лаврушинском переулке",
+      "region": "Москва",
+      "visit_type": "city_visit",
+      "why_visit": "Одна из ключевых коллекций русского искусства, от древнерусской живописи до работ рубежа XIX–XX веков.",
+      "visit_note": "У галереи несколько зданий. Сверьте адрес нужной экспозиции.",
+      "place_id": "moscow-culture-10078",
+      "sources": [
+        "https://www.tretyakovgallery.ru/"
+      ]
+    },
+    {
+      "id": "hermitage",
+      "name": "Государственный Эрмитаж и Дворцовая площадь",
+      "region": "Санкт-Петербург",
+      "visit_type": "city_visit",
+      "why_visit": "Зимний дворец и собрание мирового искусства в исторических интерьерах.",
+      "visit_note": "Выберите музейный комплекс и сеанс до поездки.",
+      "place_id": "saint-petersburg-zimniy-dvorets-gosudarstvennyy-ermitazh",
+      "sources": [
+        "https://www.hermitagemuseum.org/explore/complexes/1"
+      ]
+    },
+    {
+      "id": "peterhof",
+      "name": "Петергоф и Нижний парк",
+      "region": "Санкт-Петербург",
+      "visit_type": "day_trip",
+      "why_visit": "Дворцово-парковый ансамбль с каскадами фонтанов на берегу Финского залива.",
+      "visit_note": "Запланируйте отдельный выезд и проверьте сезон фонтанов.",
+      "place_id": "saint-petersburg-peterhof-lower-park",
+      "sources": [
+        "https://peterhofmuseum.ru/objects/peterhof/nizhniy_park/info"
+      ]
+    },
+    {
+      "id": "suzdal",
+      "name": "Суздальский кремль и музей деревянного зодчества",
+      "region": "Владимирская область",
+      "visit_type": "city_visit",
+      "why_visit": "Белокаменный собор, старинные палаты и перенесённые в музей деревянные постройки.",
+      "visit_note": "Сверьте билеты и часы работы каждого комплекса.",
+      "place_id": "suzdal-suzdal-kremlin",
+      "sources": [
+        "https://vladmuseum.ru/ru/excursion/seansy/"
+      ]
+    },
+    {
+      "id": "vladimir",
+      "name": "Успенский собор во Владимире",
+      "region": "Владимирская область",
+      "visit_type": "city_visit",
+      "why_visit": "Один из ключевых белокаменных храмов домонгольской Руси.",
+      "visit_note": "Уточните часы доступа в собор и расписание служб.",
+      "place_id": "vladimir-guide-941bb359006873",
+      "sources": [
+        "https://whc.unesco.org/en/list/633/"
+      ]
+    },
+    {
+      "id": "sergiev-posad",
+      "name": "Троице-Сергиева лавра",
+      "region": "Московская область",
+      "visit_type": "city_visit",
+      "why_visit": "Монастырский ансамбль с храмами нескольких столетий в Сергиевом Посаде.",
+      "visit_note": "Сверьте правила посещения действующего монастыря и доступ к экспозициям.",
+      "place_id": "sergiev-posad-guide-e8fc5e0d95cbe5",
+      "sources": [
+        "https://whc.unesco.org/en/list/657/",
+        "https://sp-mz.ru/"
+      ]
+    },
+    {
+      "id": "novgorod",
+      "name": "Новгородский кремль",
+      "region": "Новгородская область",
+      "visit_type": "city_visit",
+      "why_visit": "Древний Детинец на Волхове с Софийским собором и памятником Тысячелетию России.",
+      "visit_note": "Музейные объекты и входы внутри крепости работают по своим графикам.",
+      "place_id": "veliky-novgorod-guide-778f9064d84500",
+      "sources": [
+        "https://novgorodmuseum.ru/muzei/novgorodskij-kreml"
+      ]
+    },
+    {
+      "id": "nizhny",
+      "name": "Нижегородский кремль",
+      "region": "Нижегородская область",
+      "visit_type": "city_visit",
+      "why_visit": "Крепость на высоком берегу рядом со слиянием Оки и Волги.",
+      "visit_note": "Если хотите пройти по крепостной стене, заранее проверьте открытые участки.",
+      "place_id": "nizhny-novgorod-culture-11254",
+      "sources": [
+        "https://ngiamz.ru/nizhegorodskiy-kreml"
+      ]
+    },
+    {
+      "id": "kazan",
+      "name": "Казанский кремль",
+      "region": "Татарстан",
+      "visit_type": "city_visit",
+      "why_visit": "Крепостной ансамбль с Благовещенским собором, мечетью Кул-Шариф и музеями.",
+      "visit_note": "Проверьте график конкретных экспозиций и правила посещения храмов.",
+      "place_id": "kazan-kazanskiy-kreml",
+      "sources": [
+        "https://www.kazan-kremlin.ru/"
+      ]
+    },
+    {
+      "id": "mamayev",
+      "name": "Мамаев курган",
+      "region": "Волгоградская область",
+      "visit_type": "city_visit",
+      "why_visit": "Мемориальный ансамбль Сталинградской битвы с монументом «Родина-мать зовёт!».",
+      "visit_note": "Заложите время на подъём и сверяйте информацию об отдельных площадках музея-заповедника.",
+      "place_id": "volgograd-culture-10083",
+      "sources": [
+        "https://stalingrad-battle.ru/"
+      ]
+    },
+    {
+      "id": "kaliningrad-cathedral",
+      "name": "Кафедральный собор на острове Канта",
+      "region": "Калининградская область",
+      "visit_type": "city_visit",
+      "why_visit": "Готический собор и органный зал в исторической части Калининграда.",
+      "visit_note": "Органные концерты и посещение музея планируйте по афише.",
+      "place_id": "kaliningrad-osm-node-5204125122",
+      "sources": [
+        "https://new.sobor-kaliningrad.ru/about/"
+      ]
+    },
+    {
+      "id": "curonian-spit",
+      "name": "Куршская коса",
+      "region": "Калининградская область",
+      "visit_type": "day_trip",
+      "why_visit": "Дюнный ландшафт между Балтийским морем и Куршским заливом.",
+      "visit_note": "Сверьте правила въезда и открытые экотропы перед выездом из Зеленоградска.",
+      "place_id": null,
+      "sources": [
+        "https://park-kosa.ru/vnimaniyu-gostej-naczionalnogo-parka",
+        "https://whc.unesco.org/en/list/994/"
+      ]
+    },
+    {
+      "id": "kizhi",
+      "name": "Кижский погост",
+      "region": "Карелия",
+      "visit_type": "day_trip",
+      "why_visit": "Ансамбль деревянного зодчества на острове в Онежском озере.",
+      "visit_note": "Заранее сверьте сезонное расписание трансфера и условия музейного посещения.",
+      "place_id": "kizhi-osm-way-79717101",
+      "sources": [
+        "https://site.kizhi.karelia.ru/info/about/kizhi-island"
+      ]
+    },
+    {
+      "id": "ruskeala",
+      "name": "Рускеала и Мраморный каньон",
+      "region": "Карелия",
+      "visit_type": "day_trip",
+      "why_visit": "Бывшие мраморные выработки с прогулочными маршрутами у воды.",
+      "visit_note": "Уточните расписание транспорта и отдельно проверьте доступ к экскурсиям.",
+      "place_id": "ruskeala-osm-node-1279096640",
+      "sources": [
+        "https://ruskeala.ru/"
+      ]
+    },
+    {
+      "id": "teriberka",
+      "name": "Побережье Баренцева моря в Териберке",
+      "region": "Мурманская область",
+      "visit_type": "day_trip",
+      "why_visit": "Тундровый берег с бухтами и Батарейским водопадом.",
+      "visit_note": "Проверьте дорогу, погоду и порядок посещения природного парка.",
+      "place_id": "teriberka-guide-04d86405975acd",
+      "sources": [
+        "https://oopt-murman.ru/spaces/1"
+      ]
+    },
+    {
+      "id": "solovki",
+      "name": "Соловецкие острова и монастырь",
+      "region": "Архангельская область",
+      "visit_type": "expedition",
+      "why_visit": "Архипелаг Белого моря с монастырским ансамблем и историческими экспозициями.",
+      "visit_note": "Согласуйте транспорт на остров и обратно, а также часы и условия конкретных экскурсий.",
+      "place_id": null,
+      "sources": [
+        "https://solovky.ru/ru/excursii1",
+        "https://whc.unesco.org/en/list/632/"
+      ]
+    },
+    {
+      "id": "derbent",
+      "name": "Нарын-Кала и старый Дербент",
+      "region": "Дагестан",
+      "visit_type": "city_visit",
+      "why_visit": "Цитадель и исторические кварталы у Каспия.",
+      "visit_note": "Сверьте режим музея-заповедника и доступность отдельных площадок.",
+      "place_id": "derbent-guide-50c63f057c377c",
+      "sources": [
+        "https://derbentmuseum.ru/",
+        "https://whc.unesco.org/en/list/1070/"
+      ]
+    },
+    {
+      "id": "sulak",
+      "name": "Сулакский каньон",
+      "region": "Дагестан",
+      "visit_type": "day_trip",
+      "why_visit": "Панорамы глубокого каньона реки Сулак с высоких берегов.",
+      "visit_note": "Выберите конкретную оборудованную смотровую и заранее уточните подъезд.",
+      "place_id": null,
+      "sources": [
+        "https://kavkaz.travel/attractions/3"
+      ]
+    },
+    {
+      "id": "kislovodsk",
+      "name": "Национальный парк «Кисловодский»",
+      "region": "Ставропольский край",
+      "visit_type": "city_visit",
+      "why_visit": "Курортный парк с Долиной роз, источниками и пешими маршрутами разной нагрузки.",
+      "visit_note": "Подбирайте терренкур по длине и набору высоты, сверяйте сообщения администрации.",
+      "place_id": "kislovodsk-rose-valley",
+      "sources": [
+        "https://kispark.ru/places/",
+        "https://base.garant.ru/414260887/"
+      ]
+    },
+    {
+      "id": "elbrus",
+      "name": "Приэльбрусье и поляна Азау",
+      "region": "Кабардино-Балкария",
+      "visit_type": "day_trip",
+      "why_visit": "Горные панорамы с канатных дорог на склонах Эльбруса.",
+      "visit_note": "Сверьте погоду, работу подъёмников и условия посещения высокогорья.",
+      "place_id": null,
+      "sources": [
+        "https://resort-elbrus.ru/pravila-kurorta"
+      ]
+    },
+    {
+      "id": "white-tower",
+      "name": "Белая башня на Уралмаше",
+      "region": "Свердловская область",
+      "visit_type": "city_visit",
+      "why_visit": "Бывшая водонапорная башня и один из символов уральского конструктивизма.",
+      "visit_note": "Для посещения внутри проверьте афишу и запись.",
+      "place_id": "yekaterinburg-white-tower",
+      "sources": [
+        "https://podelniki.com/towersearch"
+      ]
+    },
+    {
+      "id": "tobolsk",
+      "name": "Тобольский кремль",
+      "region": "Тюменская область",
+      "visit_type": "city_visit",
+      "why_visit": "Каменный кремль над нижним городом с музеями в исторических зданиях.",
+      "visit_note": "Выберите корпуса музея-заповедника и уточните их график.",
+      "place_id": "tobolsk-osm-node-1419266194",
+      "sources": [
+        "https://www.tiamz.ru/novosti.html"
+      ]
+    },
+    {
+      "id": "kras-stolby",
+      "name": "Красноярские Столбы",
+      "region": "Красноярский край",
+      "visit_type": "day_trip",
+      "why_visit": "Скальные массивы и лесные маршруты рядом с Красноярском.",
+      "visit_note": "Выберите открытый маршрут с утверждённым паспортом и проверьте правила выбранной зоны.",
+      "place_id": null,
+      "sources": [
+        "https://kras-stolby.ru/posetitelyam/marshruty/"
+      ]
+    },
+    {
+      "id": "teletskoye",
+      "name": "Телецкое озеро и водопад Корбу",
+      "region": "Республика Алтай",
+      "visit_type": "expedition",
+      "why_visit": "Горное озеро в составе объекта Всемирного наследия и водопад на охраняемом берегу.",
+      "visit_note": "Для Корбу нужен отдельный водный трансфер. Сверьте погоду, рейсы и правила заповедника.",
+      "place_id": null,
+      "sources": [
+        "https://whc.unesco.org/en/list/768/",
+        "https://www.altzapovednik.ru/visit/visit-glavnoe.aspx"
+      ]
+    },
+    {
+      "id": "baikal-olkhon",
+      "name": "Байкал, Ольхон и мыс Бурхан",
+      "region": "Иркутская область",
+      "visit_type": "expedition",
+      "why_visit": "Островные пейзажи Байкала и скала Шаманка у Хужира.",
+      "visit_note": "Планируйте переправу с учётом сезона и оформляйте разрешение для маршрутов на территории нацпарка.",
+      "place_id": "khuzhir-osm-node-275654924",
+      "sources": [
+        "https://whc.unesco.org/en/list/754/",
+        "https://baikal-1.ru/tourism/entrance-pass/"
+      ]
+    },
+    {
+      "id": "lena-pillars",
+      "name": "Ленские столбы",
+      "region": "Саха (Якутия)",
+      "visit_type": "expedition",
+      "why_visit": "Протяжённые скальные обрывы вдоль Лены.",
+      "visit_note": "Подтвердите открытие нужного маршрута и способ проезда. Доступ зависит от сезона.",
+      "place_id": null,
+      "sources": [
+        "https://lena-pillars.ru/documents/departmental-acts/",
+        "https://lena-pillars.ru/press/news/6294/"
+      ]
+    },
+    {
+      "id": "geysers",
+      "name": "Долина гейзеров",
+      "region": "Камчатский край",
+      "visit_type": "expedition",
+      "why_visit": "Гейзеры и термальный ландшафт Кроноцкого заповедника.",
+      "visit_note": "Вертолётный вылет зависит от погоды. Посещение организуют с разрешением и сопровождением заповедника.",
+      "place_id": null,
+      "sources": [
+        "https://kronoki.ru/ru/visit/information-for-all/excursions/147.html"
+      ]
+    },
+    {
+      "id": "khalaktyrsky",
+      "name": "Халактырский пляж",
+      "region": "Камчатский край",
+      "visit_type": "day_trip",
+      "why_visit": "Тихоокеанский берег с чёрным вулканическим песком.",
+      "visit_note": "Заранее проверьте состояние подъездной дороги и погоду.",
+      "place_id": "petropavlovsk-kamchatsky-khalaktyrsky-beach",
+      "sources": [
+        "https://visitkamchatka.ru/activities/khalaktyrskiy-plyazh/"
+      ]
+    },
+    {
+      "id": "vladivostok",
+      "name": "Токаревский маяк",
+      "region": "Приморский край",
+      "visit_type": "city_visit",
+      "why_visit": "Морская панорама Владивостока у входа в пролив Босфор Восточный.",
+      "visit_note": "Проверяйте прилив и проход по косе.",
+      "place_id": "vladivostok-guide-0b4403ec6fc070",
+      "sources": [
+        "https://visit-primorye.ru/news/rukovoditel-agentstva-po-turizmu-arsenij-krepskij-o-tom-chto-stoit-posmotret-poprobovat-i-sdelat-v-primore"
+      ]
+    }
+  ]
+}
