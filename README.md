@@ -1,5 +1,113 @@
 # travel-planner
 
+Travel Planner помогает самостоятельно спланировать путешествие. Выбери город и даты, подбери места по интересам или возьми готовый маршрут за основу. Поездку можно сохранить в аккаунте, а гид может подготовить и опубликовать собственную программу.
+
+Интерфейс написан на React и TypeScript, сборку выполняет Vite. Сервер работает на Python 3.13 и FastAPI, данные хранятся в PostgreSQL 18.
+
+[Ручное тестирование](TESTING.md) · [Документация фронтенда](frontend/README.md) · [Запуск только бэкенда](#локальный-запуск) · [Проверки бэкенда](#проверки)
+
+## Запуск всего приложения на Windows
+
+Для первого запуска нужны два окна PowerShell. В первом будет работать FastAPI, во втором — Vite. Для основного сценария с выбором интересов по категориям Ollama и OSRM не обязательны.
+
+### 1. Подготовь компьютер
+
+Установи [Git для Windows](https://git-scm.com/download/win), [Docker Desktop](https://www.docker.com/products/docker-desktop/), [uv](https://docs.astral.sh/uv/getting-started/installation/) и [Node.js 24 с npm](https://nodejs.org/en/download). Запусти Docker Desktop и дождись готовности движка. Python 3.13 при необходимости скачает uv. PostgreSQL запустится в Docker.
+
+Открой новое окно PowerShell. Проверь, что каждая команда выводит версию.
+
+```powershell
+git --version
+docker compose version
+uv --version
+node --version
+npm.cmd --version
+```
+
+### 2. Скачай main и запусти сервер — окно №1
+
+Выполняй команды по очереди. Если команда завершилась ошибкой, сохрани её текст и остановись на этом шаге.
+
+```powershell
+Set-Location $HOME
+git clone --branch main https://github.com/ecocoo/travel-planner.git travel-planner
+Set-Location travel-planner
+git branch --show-current
+git rev-parse --short HEAD
+```
+
+Если GitHub запросит вход, авторизуйся в браузере с аккаунтом, которому доступен проект. Две последние команды покажут ветку и версию. Если папка уже существует, не удаляй её. Для повторного запуска своей тестовой копии см. раздел 4.
+
+Используй только локальную тестовую базу. Если команда ниже выводит True, в PowerShell уже задан адрес базы, который переопределит настройки проекта. Перед продолжением убери его только из текущего окна командой `Remove-Item Env:DATABASE_URL`.
+
+```powershell
+Test-Path Env:DATABASE_URL
+```
+
+В новой копии проекта из папки с compose.yaml выполни следующие команды.
+
+```powershell
+uv sync --python 3.13 --group dev
+Copy-Item .env.example .env
+docker compose up -d --wait db
+uv run alembic -c backend/alembic.ini upgrade head
+uv run travel-import
+uv run uvicorn backend.app.main:app --loop asyncio:SelectorEventLoop --reload
+```
+
+При импорте версии `9b65f84` ожидаются 147 городов, 7488 мест и 395 шаблонов. Последняя команда оставит сервер работающим. **Не закрывай окно.** Открой [проверку готовности](http://127.0.0.1:8000/health/ready). Ожидается ответ HTTP 200. Если видишь 503, проверь запуск базы и миграции.
+
+Если занят порт 5432, открой `.env` в Блокноте, поменяй `POSTGRES_PORT` на 5433 и замени порт в `DATABASE_URL` на 5433. Сохрани файл и повтори команды начиная с `docker compose up`.
+
+### 3. Запусти сайт — окно №2
+
+Открой второе окно PowerShell и выполни команды по очереди.
+
+```powershell
+Set-Location "$HOME\travel-planner\frontend"
+npm.cmd ci
+npm.cmd run build
+npm.cmd test
+npm.cmd run dev
+```
+
+Ожидается успешная сборка и 13 пройденных тестов для версии `9b65f84`. Оставь окно открытым. Перейди по адресу **Local** из вывода Vite, обычно [http://localhost:5173](http://localhost:5173). В дальнейшем используй тот же адрес, чтобы браузер сохранил гостевую сессию.
+
+### 4. Остановка и повторный запуск
+
+Нажми Ctrl+C в обоих окнах. В первом окне из корня проекта выполни `docker compose stop db`. Тестовые данные сохранятся.
+
+Для обновления чистой копии main в первом окне проверь, что используешь тестовую базу, как в разделе 2. Затем выполни команды ниже.
+
+```powershell
+Set-Location "$HOME\travel-planner"
+git switch main
+git pull --ff-only origin main
+git rev-parse --short HEAD
+uv sync --python 3.13 --group dev
+docker compose up -d --wait db
+uv run alembic -c backend/alembic.ini upgrade head
+uv run travel-import
+uv run uvicorn backend.app.main:app --loop asyncio:SelectorEventLoop --reload
+```
+
+Во втором окне повтори раздел 3.
+
+## Автоматические тесты
+
+В папке `frontend` команда `npm.cmd run build` проверяет типы и собирает приложение, а `npm.cmd test` запускает модульные тесты без сервера. Для [браузерных тестов Playwright](frontend/README.md) нужна отдельная тестовая база с импортированным каталогом. Сценарий создаёт записи и оставляет их в базе.
+
+Для проверки сервера из корня проекта выполни `uv run pytest -q -m "not integration"`. Настройка интеграционных тестов описана в разделе [Проверки](#проверки).
+
+## Если сайт не открывается
+
+- Если PowerShell не находит команду, проверь установку соответствующей программы и открой новое окно терминала.
+- Если Docker не отвечает, запусти Docker Desktop и проверь состояние базы командой `docker compose ps` из корня проекта.
+- Если интерфейс открылся, но города не загружаются, проверь [готовность API](http://127.0.0.1:8000/health/ready) и результат `uv run travel-import`. По умолчанию Vite отправляет запросы на порт 8000. Для другого адреса настрой `API_PROXY_TARGET` по [инструкции фронтенда](frontend/README.md).
+- Если порт 5173 занят, открой адрес из строки Local в терминале Vite.
+
+## Техническая документация бэкенда
+
 Бэкенд планировщика самостоятельных путешествий. Python 3.13, uv, FastAPI, PostgreSQL 18, асинхронный SQLAlchemy Core и Alembic. Код организован по слоям шаблона [Common](https://github.com/mikryukoff/Common.git).
 
 ## Текущий функционал
