@@ -7,7 +7,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test:e2e": "node tests/journey.cjs",
-    "test:rebuild-names": "node tests/rebuild-names.cjs"
+    "test:rebuild-names": "node tests/rebuild-names.cjs",
+    "test:guide-avatar": "node tests/guide-avatar.cjs"
   },
   "type": "module",
   "private": true,
