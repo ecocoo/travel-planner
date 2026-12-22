@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Search } from 'lucide-react'
 import { api, list, query, enc, useAction, useLoad, type S, type Trip, type Place } from './client'
 import { useNames, usePlanner } from './store'
-import { addDays, count, days, date, homeCity, initials, period, safeUrl, stops, today } from './model'
+import { addDays, count, days, date, homeCity, period, safeUrl, stops, today } from './model'
 import { fromPlace, point, program, serialize, tripDays } from './itinerary'
 import {
   Empty,
@@ -15,6 +15,7 @@ import {
   DateField,
   CitySelect,
   Heading,
+  Avatar,
 } from './ui/Common'
 import { MapView, type Bounds } from './ui/Map'
 import { Itinerary } from './ui/Itinerary'
@@ -495,6 +496,7 @@ export function RouteDetail({ template = false }: { template?: boolean }) {
     { category } = useNames(),
     { user } = usePlanner()
   const r = state.data
+  const guide = useLoad<S['GuideProfile']>(r && 'author_id' in r ? '/guides/' + enc(r.author_id) : '')
   if (!r)
     return state.error?.status === 404 ? (
       <Empty title="Маршрут недоступен">
@@ -536,7 +538,7 @@ export function RouteDetail({ template = false }: { template?: boolean }) {
         <div className="panel stack">
           {pub ? (
             <Link className="actions" to={'/author/' + r.author_id}>
-              <span className="avatar">{initials(r.author_name)}</span>
+              <Avatar key={r.author_id} name={r.author_name} url={guide.data?.photo_url} big={false} />
               <div>
                 <h3>{r.author_name}</h3>
                 <small className="purple">Местный гид · профиль автора</small>

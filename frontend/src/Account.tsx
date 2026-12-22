@@ -14,8 +14,8 @@ import {
   type Guide,
 } from './client'
 import { useNames, usePlanner } from './store'
-import { initials, period, safeUrl, today } from './model'
-import { Heading, Empty, ErrorBox, Loading, Cover, Multi, Notice, Modal } from './ui/Common'
+import { period, safeUrl, today } from './model'
+import { Heading, Empty, ErrorBox, Loading, Cover, Multi, Notice, Modal, Avatar } from './ui/Common'
 import { RouteCard } from './Explore'
 export function Auth({ register = false }: { register?: boolean }) {
   const [visible, toggle] = useState(false),
@@ -151,20 +151,6 @@ export function Recovery({ code = false }: { code?: boolean }) {
         Вернуться ко входу
       </Link>
     </section>
-  )
-}
-function Avatar({ name, url }: { name: string; url?: string | null }) {
-  const [failed, set] = useState('')
-  return safeUrl(url) && failed !== url ? (
-    <img
-      className="avatar big"
-      src={safeUrl(url)}
-      referrerPolicy="no-referrer"
-      alt={name}
-      onError={() => set(url!)}
-    />
-  ) : (
-    <span className="avatar big">{initials(name)}</span>
   )
 }
 export function Profile({ logout }: { logout: () => void }) {
