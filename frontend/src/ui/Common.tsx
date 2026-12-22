@@ -3,8 +3,23 @@ import { Link } from 'react-router-dom'
 import { Info, X, CalendarDays } from 'lucide-react'
 import { usePlanner } from '../store'
 import { Failure } from '../client'
-import { date, safeUrl } from '../model'
+import { date, initials, safeUrl } from '../model'
 import { CityArt } from './CityArt'
+export function Avatar({ name, url, big = true }: { name: string; url?: string | null; big?: boolean }) {
+  const [failed, set] = useState('')
+  const className = big ? 'avatar big' : 'avatar'
+  return safeUrl(url) && failed !== url ? (
+    <img
+      className={className}
+      src={safeUrl(url)}
+      referrerPolicy="no-referrer"
+      alt={name}
+      onError={() => set(url!)}
+    />
+  ) : (
+    <span className={className}>{initials(name)}</span>
+  )
+}
 export function Modal({
   title,
   children,
