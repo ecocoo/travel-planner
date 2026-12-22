@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react'
+import { useEffect, useState, type FormEvent } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { api, enc, list, useAction, useLoad, type S, type Trip, type Plan } from './client'
 import { useNames, usePlanner } from './store'
@@ -169,11 +169,29 @@ function Settings({ initial, origin }: { initial: string; origin?: Trip }) {
     [text, write] = useState('')
   const [prefs, update] = useState<S['TravelPreferences']>(origin?.preferences ?? {})
   const [picker, pick] = useState<'preferred_places' | 'excluded_places'>(),
-    [names, name] = useState<Record<string, string>>({})
+    [names, name] = useState<Record<string, string | null>>({})
   const [preview, result] = useState<Plan>(),
     [created, remember] = useState(origin)
   const act = useAction(),
     n = countDays(start, end)
+  // A saved trip stores place IDs rather than display names.
+  useEffect(() => {
+    const controller = new AbortController()
+    const ids = new Set([
+      ...(origin?.preferences?.preferred_places ?? []),
+      ...(origin?.preferences?.excluded_places ?? []),
+    ])
+    const rememberName = (id: string, value: string | null) => {
+      if (!controller.signal.aborted)
+        name((current) => (current[id] ? current : { ...current, [id]: value }))
+    }
+    for (const id of ids) {
+      api<S['PlaceDetail']>('/places/' + enc(id), 'GET', undefined, controller.signal)
+        .then((place) => rememberName(id, place.name || null))
+        .catch(() => rememberName(id, null))
+    }
+    return () => controller.abort()
+  }, [origin])
   if (!cities.some((c) => c.id === id))
     return (
       <Empty title="Направление недоступно">
@@ -353,9 +371,10 @@ function Settings({ initial, origin }: { initial: string; origin?: Trip }) {
                         key={p}
                         type="button"
                         className="chip"
+                        title={names[p] === null ? p : undefined}
                         onClick={() => assign({ [k]: prefs[k]?.filter((v) => v !== p) })}
                       >
-                        {names[p] || p} ×
+                        {names[p] ?? (names[p] === null ? 'Место недоступно' : 'Загрузка названия…')} ×
                       </button>
                     ))}
                     <button
@@ -463,7 +482,7 @@ function Settings({ initial, origin }: { initial: string; origin?: Trip }) {
           close={() => pick(undefined)}
           choose={(p) => {
             const other = picker === 'preferred_places' ? 'excluded_places' : 'preferred_places'
-            name({ ...names, [p.id]: p.name })
+            name((current) => ({ ...current, [p.id]: p.name }))
             assign({
               [picker]: [...new Set([...(prefs[picker] || []), p.id])],
               [other]: prefs[other]?.filter((v) => v !== p.id),
